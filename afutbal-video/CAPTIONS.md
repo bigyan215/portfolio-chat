@@ -294,6 +294,18 @@ Which year was your favourite Messi? 👇
 
 📷 Wikimedia Commons: Josep Tomàs, Bryan Berlin (CC BY-SA 4.0); Darz Mol (CC BY-SA 2.5 es); Christopher Johnson (CC BY-SA 2.0); Danilo Borges/copa2014.gov.br (CC BY 3.0 br); Кирилл Венедиктов (CC BY-SA 3.0). Photos cropped. Cake and stadium made with AI.
 
+## Album collage post (owner's photos; the second size is for the story)
+
+From a baby in Rosario to champion of the world. 🎂 Happy 40th, Leo.
+
+Which photo is your favourite? 👇
+
+#Messi #HappyBirthdayMessi #Messi40 #Argentina #AFutbal
+
+📷 Add the photographer or source of each photo if you know it. Stadium made with AI.
+
+(Not for the caption: this one, 30, 31 and 32 use the owner's uploads, probably press and family photos, which Instagram could remove. The collage above uses free photos, except the 2022 trophy photo.)
+
 ## 30-forty-candles
 
 One candle for every year. 🕯️ Watch him grow up in 32 seconds.
@@ -302,9 +314,9 @@ What do you wish him today? 👇
 
 #Messi #HappyBirthdayMessi #Messi40 #GOAT #AFutbal
 
-📷 Wikimedia Commons: Josep Tomàs, Bryan Berlin (CC BY-SA 4.0); Tiago "Cata" Luiz (CC BY 2.0); Christopher Johnson (CC BY-SA 2.0); Danilo Borges/copa2014.gov.br (CC BY 3.0 br); Кирилл Венедиктов, Pablo D. Flores (CC BY-SA 3.0). Photos cropped. Cake and stadium made with AI.
+📷 Wikimedia Commons: Josep Tomàs, Bryan Berlin (CC BY-SA 4.0), photos cropped. Add the source of the other photos if you know it. Cake and stadium made with AI.
 
-🎵 "Inspired" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+🎵 "Happy Birthday to You" (public domain), our own arrangement
 
 ## 31-gift-list
 
@@ -314,6 +326,18 @@ Messi turns 40 today. If you could give him one gift, what would it be? 👇
 
 #Messi #HappyBirthdayMessi #Messi40 #Football #AFutbal
 
-📷 Wikimedia Commons: galkiux, Tiago "Cata" Luiz (CC BY 2.0); Christopher Johnson (CC BY-SA 2.0); Bryan Berlin (CC BY-SA 4.0). Photos cropped. Gift box and stadium made with AI.
+📷 Wikimedia Commons: Tiago "Cata" Luiz (CC BY 2.0), photo cropped. Add the source of the other photos if you know it. Gift box and stadium made with AI.
 
-🎵 "Happy Alley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+🎵 "Happy Alley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/ Ending: "Happy Birthday to You" (public domain), our own arrangement.
+
+## 32-photo-album
+
+This baby turns 40 today. 📖 The last page of the album is still being written.
+
+Which page is your favourite? 👇
+
+#Messi #HappyBirthdayMessi #Messi40 #GOAT #AFutbal
+
+📷 Add the photographer or source of each photo if you know it.
+
+🎵 "Happy Birthday to You" (public domain), our own arrangement

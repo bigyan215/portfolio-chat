@@ -69,6 +69,7 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 13 | Camera tours one photo, five details | 28 | Shirts on a rail, guess the goals |
 | 14 | A trophy weighed and measured | 29 | Narrated biography |
 | 30 | Forty candles, a real photo at each age | 31 | Gift boxes: he already has them all |
+| 32 | Family photo album, pages turning, last page blank | | |
 
 Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a train line map, a recipe card, a courtroom verdict.
 
@@ -95,3 +96,4 @@ Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. A
 - Put the true year on every photo, and write "24 June 2027" alone: a birth date and a second date side by side reads like an obituary.
 - Generated pictures (Higgsfield) are for things without people: cake, gift box, empty stadium. Ask for a dark empty area where the headline goes, and for lid and box as separate pieces so they can move. Say in the caption that they were made with AI.
 - Higgsfield results are served from `d8j0ntlcm91z4.cloudfront.net`; the environment must allow that host. In December 2026 a 2k image cost 0.75 credits and a 5 second video 35, so check the balance first.
+- Birthday music: `python3 music/birthday.py` writes a light music-box "Happy Birthday to You" (public domain melody, our own arrangement) for reels 30 and 32, and puts its last line on the end of 31. Run it after `pick.py`. The line "happy birthday to you" starts on beat 48, so put the big moment there.
