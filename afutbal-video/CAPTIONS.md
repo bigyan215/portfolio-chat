@@ -326,7 +326,7 @@ Messi turns 40 today. If you could give him one gift, what would it be? 👇
 
 #Messi #HappyBirthdayMessi #Messi40 #Football #AFutbal
 
-📷 Wikimedia Commons: Tiago "Cata" Luiz (CC BY 2.0), photo cropped. Add the source of the other photos if you know it. Gift box and stadium made with AI.
+📷 Add the photographer or source of each photo if you know it. Gift box and stadium made with AI.
 
 🎵 "Happy Alley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/ Ending: "Happy Birthday to You" (public domain), our own arrangement.
 
