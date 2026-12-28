@@ -1,0 +1,11 @@
+// Spot the ball: three real frames with the ball painted out, then the clip plays on.
+(()=>{const id='23-wheres-the-ball',L=18.8,Q=10.6,R=[['miami',10.5,14.6,.385,.589,46,[90,30],[[.18,.54],0,[.6,.64],[.84,.53]],'Easy one','Leagues Cup, 2026'],['runs',11,13.7,.537,.577,34,[-20,75],[0,[.40,.67],[.7,.52],[.62,.67]],'Harder','v Egypt, 2026'],['england',14.5,18.7,.538,.303,58,[60,120],[[.32,.185],[.73,.44],0,[.6,.62]],'The hard one','v England, 2026']];
+REELS[id]={title:'Where is the ball?',full:1,hits:R.flatMap((_,i)=>[...[4,5,6,7,8,9].map(k=>[i*L+k,'tick']),[i*L+Q,'goal']]),
+cuts:R.flatMap(([c,a,e],i)=>[[i*L,i*L+Q+1.4,c,a,a+.001],[i*L+Q+1.4,i<2?(i+1)*L:65,c,a,lerp(a,e,1.2)]]),
+draw(b){const i=Math.min(2,Math.floor(b/L)),t=b-i*L,[c,,,u,v,r,off,o,lab,where]=R[i],at=foot(id,b),B=at(u,v);
+  if(t<Q){const k=document.createElement('canvas'),n=r*2;k.width=k.height=n;const q=k.getContext('2d');q.drawImage(g.canvas,B[0]+off[0]-r,B[1]+off[1]-r+DROP,n,n,0,0,n,n);q.globalCompositeOperation='destination-in';const G=q.createRadialGradient(r,r,r*.6,r,r,r);G.addColorStop(0,'#000');G.addColorStop(1,'transparent');q.fillStyle=G;q.fillRect(0,0,n,n);g.drawImage(k,B[0]-r,B[1]-r);}
+  shade(1150,.8);
+  if(t<Q+1.4)o.forEach((d,k)=>{const y=!d,p=y?B:at(...d),a=y?1:1-P(t,Q,.4),s=i?back(P(t,.4+k*.25,.7)):1;if(a<=0||s<=0)return;g.save();g.globalAlpha=a;scaled(p[0],p[1],s*(y?pop(t,Q,.35):1),()=>{g.lineWidth=9;g.strokeStyle=y&&t>=Q?GOLD:WHITE;g.beginPath();g.arc(0,0,72,0,7);g.stroke();if(t<Q||!y||1){g.fillStyle=y&&t>=Q?GOLD:WHITE;g.beginPath();g.arc(58,-58,36,0,7);g.fill();T('ABCD'[k],58,-39,54,INK)}});g.restore()});
+  if(t<Q){if(!i){T('Where is the ball?',540,1385,104,WHITE)}else rise(b,i*L+.2,'Where is the ball?',540,1385,104,WHITE);T(`${i+1} of 3. ${lab}`,540,1465,54,GOLD,{w:700});const p=1-P(t,3,Q-3);g.fillStyle='rgba(255,255,255,.25)';g.beginPath();g.roundRect(90,1505,900,18,9);g.fill();g.fillStyle=GOLD;g.beginPath();g.roundRect(90,1505,Math.max(18,900*p),18,9);g.fill()}
+  else{rise(b,i*L+Q,`It was ${'ABCD'[o.indexOf(0)]}`,540,1395,130,GOLD,{end:i<2?(i+1)*L:56.4});rise(b,i*L+Q+.4,where,540,1475,54,WHITE,{w:700,end:i<2?(i+1)*L:56.4})}
+  stripe();outro(b,['How many did','you get?'],'Honest scores only',NAVY,'side');}};})();

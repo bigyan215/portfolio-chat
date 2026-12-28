@@ -1,0 +1,280 @@
+# Captions
+
+Keep the music line: it is the condition of the free licence.
+Goal and trophy totals are as of December 2026.
+
+## 01-13-touches
+
+13 touches. 11 seconds. One teenager. 🐐
+Getafe, 18 April 2007. Is it his best goal ever?
+
+#Messi #Barcelona #Getafe #GOAT #AFutbal
+
+🎵 "Latin Industries" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 02-91-in-a-year
+
+91 goals in 2012. Higher than Müller. Higher than Pelé. 🏗️
+Who could ever beat it? Name one player.
+
+#Messi #91goals #Barcelona #FootballRecords #AFutbal
+
+🎵 "Raving Energy" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 03-eight-golden-balls
+
+Eight Ballons d’Or. Nobody else has more than five. ✨
+Which year did he deserve it most?
+
+#Messi #BallonDor #GOAT #AFutbal
+
+🎵 "Deadly Roulette" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 04-departure-board
+
+Seven goals, seven stops, one World Cup. 🛫🏆
+Which one was the biggest? Comment the opponent.
+
+#Messi #Qatar2022 #WorldCup #Argentina #AFutbal
+
+🎵 "Industrial Cinematic" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 05-clasico-race
+
+Three legends. Two stopped at 18. 👀
+Will anyone reach 26?
+
+#ElClasico #Messi #Ronaldo #DiStefano #AFutbal
+
+🎵 "Crunk Knight" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 06-the-napkin
+
+No paper, so they signed Messi on a napkin. ✍️
+Best deal in football history?
+
+#Messi #Barcelona #FootballStories #AFutbal
+
+🎵 "Backbay Lounge" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 07-skyline
+
+672 goals. 672 lit windows. One club. 🌃
+Which season was peak Messi?
+
+#Messi #FCBarcelona #672 #AFutbal
+
+🎵 "Ethernight Club" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 08-trophy-room
+
+48 trophies, one cabinet. 🏆
+Which one meant the most?
+
+#Messi #Trophies #GOAT #AFutbal
+
+🎵 "Funky Chunk" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 09-heartbeat
+
+Lost four finals. Quit. Came back. Won four. ❤️‍🩹
+Which final hurt you the most?
+
+#Messi #Argentina #CopaAmerica #WorldCup #AFutbal
+
+🎵 "The Descent" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 10-quiz
+
+Only real Messi fans get 3 out of 3. 🧠
+Be honest in the comments.
+
+#Messi #FootballQuiz #Trivia #AFutbal
+
+🎵 "Tech Live" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 11-the-final
+
+3-3. A hat-trick. Penalties. 🇦🇷🇫🇷
+Best final of all time?
+
+#WorldCupFinal #Messi #Mbappe #Qatar2022 #AFutbal
+
+🎵 "Urban Gauntlet" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 12-road-to-1000
+
+937 down. 63 to go. He is 39. 🛣️
+Does he get to 1,000?
+
+#Messi #1000goals #InterMiami #AFutbal
+
+🎵 "Miami Nights - Extended Theme" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 13-one-photo
+
+One photo, five details. 📸
+Which one had you never noticed?
+
+#Messi #Argentina #Qatar2022 #WorldCup #AFutbal
+
+🎵 "Super Power Cool Dude" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 14-the-trophy
+
+Win the World Cup and you still don't get to keep this. 🏆
+Who lifts it in 2030?
+
+#WorldCup #WorldCupTrophy #Messi #Maradona #AFutbal
+
+🎵 "Killers" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 15-five-world-cups
+
+2006. 2010. 2014. 2018. Then this. 🇦🇷
+Where were you that night?
+
+#Messi #Argentina #WorldCupFinal #Qatar2022 #AFutbal
+
+🎵 "Hiding Your Reality" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 16-number-17
+
+Watch number 17. 👀
+Barcelona 3-0 Bayern, May 2015. Best finish of his career?
+
+#Messi #Barcelona #ChampionsLeague #Boateng #AFutbal
+
+🎵 "The Complex" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 17-92nd-minute
+
+England led 1-0 with five minutes left. Then Messi made two goals. 🇦🇷
+Best comeback of 2026?
+
+#Messi #Argentina #England #WorldCup2026 #AFutbal
+
+🎵 "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 18-goal-18
+
+He missed a penalty that night. He still scored World Cup goals 17 and 18. 🐐
+Would you have given up?
+
+#Messi #Argentina #WorldCup2026 #Dallas #AFutbal
+
+🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
+
+(Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 1:35.5.)
+
+## 19-birthday
+
+Five goals at 38. A birthday. Three more at 39. 🎂
+Which was his best World Cup: 2014, 2022 or 2026?
+
+#Messi #Argentina #WorldCup2026 #39 #AFutbal
+
+🎵 "No Frills Comparsa" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 20-three-in-a-row
+
+2024. 2025. 2026. Nobody else has three. 🏆🏆🏆
+Will he make it four?
+
+#Messi #InterMiami #MLS #MVP #AFutbal
+
+🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
+
+(Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 0:37.9.)
+
+## 21-treble
+
+58 goals. 57 games. 3 trophies. 🔵🔴
+Was 2014-15 his best season ever?
+
+#Messi #Barcelona #Treble #ChampionsLeague #AFutbal
+
+🎵 "Welcome to the Show" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 22-lost-the-first
+
+They lost the first game. You know the rest. 🇦🇷
+After Saudi Arabia, did you still believe?
+
+#Messi #Argentina #Qatar2022 #WorldCup #AFutbal
+
+🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
+
+(Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 1:57.1.)
+
+## 23-wheres-the-ball
+
+We took the ball out. A, B, C or D? 👀⚽
+Round 3 is the hard one. Post your score out of 3.
+
+#Messi #SpotTheBall #FootballQuiz #WorldCup2026 #AFutbal
+
+🎵 "Level Up" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 24-a-or-b
+
+No names. Just numbers. Be honest: who did you pick first, A or B? 🅰️🅱️
+And what did we leave out?
+
+#Messi #Ronaldo #MessiVsRonaldo #GOAT #AFutbal
+
+🎵 "Exotic Battle" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 25-pause-it
+
+Pause it 3 times. Comment what you got. ⏸️
+No second tries. Send it to the friend with the worst luck.
+
+#Messi #PauseGame #FootballGame #Barcelona #AFutbal
+
+🎵 "Who Likes to Party" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 26-keep-one
+
+One stays. Three are gone forever. 1, 2, 3 or 4? 🗑️
+Tell us why.
+
+#Messi #Argentina #WorldCup2026 #Qatar2022 #AFutbal
+
+🎵 "Voltaic" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 27-47-seconds
+
+First game: sent off after 47 seconds. Last game: a goal, two assists and tears. 🇦🇷
+Send this to someone who had a bad first day.
+
+#Messi #Argentina #GraciasLeo #Motivation #AFutbal
+
+🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
+
+(Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 1:25.9.)
+
+## 28-same-left-foot
+
+5 shirts, 3 numbers. How close were your guesses? 👕
+30, 19 or 10: which one is Messi to you?
+
+#Messi #Barcelona #PSG #InterMiami #AFutbal
+
+🎵 "Beachfront Celebration" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 29. The biography (2:45)
+
+His teammates thought he was mute. 🇦🇷
+
+From a street in Rosario to champion of the world: the story of Lionel Messi, in under three minutes.
+
+What is your first Messi memory? Tell us below. 👇
+
+#Messi #LionelMessi #Rosario #Argentina #AFutbal
+
+📷 Wikimedia Commons: Bryan Berlin (CC BY-SA 4.0); Josep Tomàs (CC BY-SA 4.0); Christopher Johnson (CC BY-SA 2.0); Danilo Borges (CC BY 3.0 br, CC BY 3.0); Belgrano (Public domain); Pablo D. Flores (CC BY-SA 3.0); TitiNicola (CC BY-SA 4.0); Кирилл Венедиктов (CC BY-SA 3.0); PitchdGroundhopping (CC BY-SA 4.0); JaflaumS05 (CC BY-SA 4.0); Alhzeiia (CC BY-SA 2.0); Darz Mol (CC BY-SA 2.5 es); funnydae (CC BY 2.0); galkiux (CC BY-SA 2.0); Fanny Schertzer (CC BY-SA 3.0); Francisco Javier Gutierrez Zuñiga (CC BY-SA 2.0); Agência Brasil (CC BY 3.0 br); Voltmetro (CC BY-SA 4.0); Daniel Basil (CC BY 3.0 br); Rob / BBM Explorer (CC BY 2.0); Sarmad Yaseen (CC BY-SA 4.0); Liondartois (CC BY-SA 4.0); Djawed_vlog (CC BY 3.0); Sebas (CC BY 3.0); Adriel Rivera (CC BY-SA 4.0); Wilfredo Rodríguez (Wilfredor) (CC0); Py4nf (CC BY 4.0). Photos cropped and animated.
+
+🎵 "Despair and Triumph" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+Narration: computer voice.
