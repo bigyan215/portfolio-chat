@@ -1,5 +1,5 @@
 """Downloads the chosen tracks and finds, for each, its exact tempo and the strongest 64-beat stretch.
-Writes tracks.json. All tracks: Kevin MacLeod (incompetech.com), CC BY 4.0, credit required."""
+Writes tracks.json. With ids (python3 music/pick.py 29-new-reel) it fetches and analyses only those and keeps the rest. All tracks: Kevin MacLeod (incompetech.com), CC BY 4.0, credit required."""
 import json, subprocess, pathlib, urllib.parse, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
@@ -36,7 +36,10 @@ def one(kv):
     conf = max(mag) / np.median(mag)
     return rid, dict(title=title, file=f.name, url=url, bpm=round(b, 3), start=round(float(bars[best]), 3), seconds=round(64 * beat, 2), beat_confidence=round(float(conf), 1),
         credit=f'"{title}" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/')
-with ThreadPoolExecutor(4) as ex: r = dict(ex.map(one, PICK.items()))
+ids = sys.argv[1:]; known = json.loads((D / "tracks.json").read_text()) if ids else {}
+lost = [i for i in ids if i not in PICK and i not in OWN]
+if lost: sys.exit(f"not in PICK: {lost}")
+with ThreadPoolExecutor(4) as ex: r = known | dict(ex.map(one, [(k, v) for k, v in PICK.items() if not ids or k in ids]))
 for k, s in OWN.items():
     r[k] = dict(title="Headlights", file="headlights.mp3", url="", bpm=100.0, start=s, seconds=38.4, beat_confidence=None, credit="Alok & Alan Walker, Headlights (feat. KIDDO)")
 r = dict(sorted(r.items()))

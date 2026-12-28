@@ -1,0 +1,94 @@
+# Sources and checked facts
+
+Collected December 2026. Every other link found is in `all-links.md`.
+
+How far to trust this: most facts were taken from search summaries of the linked pages. Only Wikipedia's Messi biography, Wikipedia's list of his Argentina goals and ESPN's retirement story were opened in full. Totals for a living player change, so look them up again.
+
+Contents: Messi life, records, World Cups, disputed, rival figures, trophy, Instagram, music, photos, tools
+
+## Life
+
+| Fact | Source |
+|---|---|
+| Born 24 June 1987, Rosario. Grandoli first, then Newell's. Grandmother Celia. Growth hormone deficiency at ten. Teammates in Barcelona thought he was mute | [Wikipedia](https://en.wikipedia.org/wiki/Lionel_Messi) |
+| Napkin contract, 14 December 2000, Carles Rexach. Sold in May 2024 for £762,400, about $965,000 | [NPR](https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin), [CBS](https://cbssports.com/soccer/news/lionel-messis-barcelona-contract-napkin-sells-for-965000-at-auction) |
+| Barcelona first-team debut v Porto, 16 November 2003 (friendly). First goal 1 May 2005 v Albacete | [Wikipedia](https://en.wikipedia.org/wiki/Lionel_Messi) |
+| Argentina debut v Hungary, 17 August 2005, sent off | [Perfil](https://www.perfil.com/noticias/efemerides/el-fallido-debut-de-lionel-messi-en-la-seleccion-argentina-la-insolita-expulsion-a-los-47-segundos-que-inicio-la-leyenda-a50.phtml), [El Gráfico](https://www.elgrafico.com.ar/articulo/lionel-messi/102485/la-historia-del-debut-de-lionel-messi-en-la-seleccion-argentina) |
+| Retired from Argentina in 2026. Farewell 3-0 v Benin, Monumental, 6 October 2026: a penalty and two assists. 126 goals in 208 games | [Fox](https://www.foxsports.com/stories/soccer/messi-caps-argentina-farewell-with-a-penalty-and-2-assists-in-a-30-win-over-benin), [Al Jazeera](https://www.aljazeera.com/sports/2026/10/7/lionel-messis-last-game-for-argentina-ends-in-triumph-and-tears), [match page](https://en.wikipedia.org/wiki/Argentina_v_Benin), [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/articles/lionel-messi-retires-from-argentina), [ESPN](https://www.espn.com/soccer/story/_/id/49266819/lionel-messi-argentina-international-retirement-world-cup-copa-america) |
+
+## Records and clubs
+
+| Fact | Source |
+|---|---|
+| 91 goals in 2012, past Müller's 85 (1972) | [FC Barcelona](https://www.fcbarcelona.com/en/football/first-team/news/1670444/stat-of-the-day-91-messis-goals-in-a-calendar-year), [ESPN](https://www.espn.com/soccer/story/_/id/37387746/recapping-messi-record-breaking-2012) |
+| Barcelona: 672 goals in 778 games, 35 trophies | [FC Barcelona](https://www.fcbarcelona.com/en/news/2208549/the-most-decorated-player-in-barca-history), [records](https://www.fcbarcelona.com/en/news/2070529/leo-messi-fc-barcelonas-historic-record-breaker) |
+| 26 Clásico goals. Di Stéfano and Ronaldo 18 each | [FC Barcelona](https://www.fcbarcelona.com/en/news/700800/lionel-messi-the-boss-of-el-clasico/amp) |
+| Getafe solo goal, 18 April 2007 | [FC Barcelona](https://www.fcbarcelona.com/en/news/769781/10-years-since-messis-historic-goal-against-getafe), [SI](https://www.si.com/soccer/2019/04/18/anatomy-goal-12-years-lionel-messis-stunning-solo-goat-goal-against-getafe) |
+| Boateng goal: 6 May 2015, Barcelona 3-0 Bayern, 77th and 80th minutes | [Al Jazeera](https://www.aljazeera.com/sports/2015/5/7/messis-magic-helps-barcelona-overpower-bayern) |
+| 2014-15: 58 goals in 57 games, treble | [Sportskeeda](https://www.sportskeeda.com/football/ranking-lionel-messi-s-top-5-seasons-ss-tl/4), [NBC](https://nbcsports.com/soccer/news/2014-15-barcelona-becomes-8th-team-in-history-to-win-european-treble) |
+| Eight Ballons d'Or: 2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023 | [SI](https://www.si.com/soccer/lionel-messi-ballon-dor-history-total-nominations-wins-vote-record) |
+| Shirts: 30, 19, then 10 at Barcelona; 30 at PSG | [FC Barcelona](https://www.fcbarcelona.com/en/news/792815/messis-best-goals-before-taking-the-number-10), [Goal](https://www.goal.com/en/news/why-does-messi-wear-no-30-psg/blta5407755655341bf) |
+| MLS MVP 2024, 2025, 2026: first to win three in a row | [MLS](https://www.mlssoccer.com/news/inter-miami-lionel-messi-wins-historic-third-landon-donovan-mls-mvp-award), [Inter Miami](https://www.intermiamicf.com/news/leo-messi-named-2026-landon-donovan-mls-most-valuable-player) |
+| Champions League goals without qualifying: Ronaldo 140, Messi 129 | [UEFA](https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000--champions-league-all-time-top-scorers-cristiano-ronaldo-lionel-messi-robert-lewandowski/) |
+
+## World Cups and Copa América
+
+| Fact | Source |
+|---|---|
+| World Cup goals: 2006 1, 2010 0, 2014 4, 2018 1, 2022 7, 2026 8. Total 21 | [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/articles/lionel-messi-fifa-world-cup-goals), [World Cup Stats](https://www.worldcupstats.app/world-cup/players/lionel-messi) |
+| 2022 final, 18 December: 3-3, Argentina won 4-2 on penalties. Messi scored twice, Mbappé three | [NPR](https://www.npr.org/2022/12/18/1143933269/world-cup-final-argentina-france-messi-mbappe), [Wikipedia](https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final) |
+| The black cloak he wore is a bisht, given by the Emir of Qatar | [Al Jazeera](https://www.aljazeera.com/news/2022/12/19/why-was-messi-wearing-a-bisht-at-world-cup-ceremony) |
+| 2026: two goals v Austria in Dallas, 22 June, after missing a penalty | [Al Jazeera](https://www.aljazeera.com/sports/2026/6/22/lionel-messi-scores-brace-as-argentina-beat-austria-2-0-at-world-cup-2026) |
+| 2026 semi-final v England: comeback from 1-0 down late on | [Al Jazeera](https://www.aljazeera.com/amp/sports/liveblog/2026/7/15/england-vs-argentina-live-fifa-world-cup-2026-semifinal) |
+| 2026 final, 19 July: lost 0-1 to Spain | [ESPN](https://www.espn.com/soccer/story/_/id/49405653/lionel-messi-argentina-spain-2026-world-cup-final), [NBC](https://www.nbcnewyork.com/world-cup/spain-argentina-final-messi-yamal-score/6527556/) |
+| 2021 Copa América final, 10 July, Maracanã: Argentina 1-0 Brazil, his first senior title with Argentina | [NPR](https://www.npr.org/2021/07/11/1015105606/lionel-messi-sends-argentina-to-victory-over-brazil-in-copa-america-final) |
+
+## Disputed or weak: word around these
+
+- **All-time World Cup top scorer**: Messi took the record in 2026 and Mbappé later passed him with 22. Never call Messi the current record holder without checking.
+- **Trophy total**: sites say 47, 48 or 49. [SI's list](https://www.si.com/soccer/how-many-trophies-does-lionel-messi-have-breakdown-career-titles) was used for 48.
+- **Career goals**: 937 in December 2026 comes from [a fan-run tracker](https://messiandronaldo.com/messi-goals).
+- **Red card on debut**: mostly 43 to 47 seconds after coming on, one report says about two minutes.
+- **Getafe goal**: "11 seconds" has a single source.
+- **From memory, never confirmed**: details of his missed penalty in the 2016 final, 43 league goals in 2014-15, the names of the captains in reel 14.
+
+## Trophy
+
+About 36.5 cm (some say 36 or 36.8), 6.175 kg, 18-carat gold with malachite, by Silvio Gazzaniga, first used in 1974: [FourFourTwo](https://www.fourfourtwo.com/competition/the-world-cup-trophy-everything-you-need-to-know), [Fox](https://www.foxsports.com/stories/soccer/fifa-world-cup-trophy-10-facts).
+
+## Rival figures
+
+Ronaldo's World Cup goals: [ronaldo.fyi](https://ronaldo.fyi/world-cup-2026), [World Cup Stats](https://www.worldcupstats.app/player/cristiano-ronaldo). Calendar-year ranking: [SI](https://www.si.com/soccer/players-most-goals-calendar-year-ranked).
+
+## Instagram
+
+All of this is second-hand marketing advice, not from Meta.
+
+| Topic | What it said | Source |
+|---|---|---|
+| Ranking | Watch time first, sends to friends close behind | [SocialPilot](https://www.socialpilot.co/de/blog/instagram-reels-algorithm), [Later](https://later.com/blog/instagram-algorithm/amp), [Hootsuite](https://blog.hootsuite.com/instagram-algorithm/) |
+| Length | Past 3 minutes a reel is unlikely to be recommended to non-followers. Best reach 90 s to 3 min in one study, best engagement 45 to 60 s in another | [Buffer](https://buffer.com/resources/instagram-reels-length), [Klap](https://klap.app/blog/instagram-reels-length) |
+| Safe area | Guides disagree. Most careful: keep the top 14% and bottom 35% clear | [Hopper HQ](https://www.hopperhq.com/blog/instagram-reel-size/), [ContentStudio](https://contentstudio.io/blog/instagram-reel-size) |
+| Formats | Quizzes and guessing games are a 2026 trend | [Typito](https://typito.com/blog/quiz-reels-trend-report-boost-engagement/) |
+
+## Music
+
+- [incompetech.com](https://incompetech.com/music/royalty-free/faq.html): Kevin MacLeod, CC BY 4.0, free for commercial use with credit. The whole catalogue as data: `https://incompetech.com/music/royalty-free/pieces.json`. Tracks used so far, with tempo and credit line: `music/tracks.json` in the engine. Biography: "Despair and Triumph".
+- Football edits mostly use phonk and Brazilian funk ("Montagem Templario", "Imitadora Funk", "ABYS5"). These are copyrighted. The owner can add them inside Instagram.
+- Headlights (Alok & Alan Walker feat. KIDDO): the owner's file, a commercial song.
+
+Credit line: `🎵 "TITLE" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/`
+
+## Photos and places
+
+[Wikimedia Commons: Lionel Messi](https://commons.wikimedia.org/wiki/Category:Lionel_Messi). The 37 photos in the biography, with photographer, licence and page, are in the engine's `bio/CREDITS.md`. They include his childhood home and street, Newell's stadium, Camp Nou, the Maracanã, Lusail, Miami and the Monumental, and can be used again with the same credit. No free photo of the October 2026 farewell was found.
+
+## Tools
+
+| Tool | For | Licence and source |
+|---|---|---|
+| Kokoro voice | narration | Apache 2.0, [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) |
+| ISNet model | cut-outs | [rembg releases](https://github.com/danielgatis/rembg/releases) |
+| world-atlas, topojson-client | map | Natural Earth, public domain, from npm |
+| Montserrat, Inter, Caveat, Roboto Mono | type | open fonts, licences in the engine's `assets/` |
+| Playwright, ffmpeg | drawing and export | |

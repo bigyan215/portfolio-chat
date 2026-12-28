@@ -1,0 +1,87 @@
+# Reels: 30-40 seconds
+
+Contents: how it works, steps, drawing kit, what makes people stop, layout, used ideas, clips
+
+## How it works
+
+Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 40 seconds and every cut lands on the music. All timing in the code is in beats, not seconds. Frames are drawn on a 1080x1920 canvas in Chromium at 30 fps and piped to ffmpeg.
+
+## Steps (run in the engine folder)
+
+1. Copy `assets/reel-template.js` from this skill to `reels/<nn-name>.js` and set the same id inside.
+2. Add `"<nn-name>": ("Track Title", bpm)` to `PICK` in `music/pick.py`, then `python3 music/pick.py <nn-name>`. It downloads the track, finds the exact tempo and strongest 64 beats, and adds it to `music/tracks.json`. A `beat_confidence` below 4 (earlier tracks were 4 to 24) means cuts may miss the beat: choose another track.
+3. `node stills.js <nn-name>` writes `out/check-<nn-name>.jpg`. Pass beats to look closer: `node stills.js <nn-name> 8 8.5 9`.
+4. `node build.js <nn-name>` writes the MP4, already levelled to -14 LUFS. Give several ids to build three at a time.
+5. The first time on a new machine, tracks of older reels are not there. Only fetch what you build: `python3 music/pick.py <id>`.
+
+## Drawing kit
+
+| In `lib.js` | Use |
+|---|---|
+| `T(text,x,y,size,color,{w,a,max})` | text that shrinks to fit |
+| `rise(b,at,text,x,y,size,color,{end})` | line rises in at beat `at`, leaves at `end` |
+| `hook(b,[lines],sub,end)` | opening text, visible from the first frame |
+| `P(b,at,length)`, `out` `io` `inn` `back` | progress 0-1 and easing |
+| `pop`, `scaled`, `ball`, `shield`, `rnd`, `mix` | bump on a beat, scaling, football, shield, repeatable random, colour blend |
+| `stripe()`, `outro(b,[question],prompt,ground,how)` | brand stripe, sign-off from beat 56.4 |
+
+`photos.js` adds `IMG.team`, `IMG.trophy`, `IMG.emblem`, `IMG.wordmark`, `cam` (window on a photo) and `soft` (blurred copy). `clips.js` adds `foot` (footage), `backdrop`, `shade`, `cap`, `ring`, `flash`, `board` (scoreboard) and `jersey`.
+
+Sounds in `hits`: goal, thud, touch, tick, whoosh, flap, write, flat. Use few: they mark story beats.
+
+## Brand
+
+Navy `#0a1b38`, ink `#071225`, sky `#74aade`, gold `#e9b92e`, white, red `#e0564f`. Fonts: Mont (headlines), Int (small text), Hand, Mono. Sky and white stripe on top, winged emblem in the corner, outro with emblem, question and AFUTBAL wordmark. Gold is for the number or word that matters.
+
+## What makes people stop, stay and share
+
+Guides to Instagram's ranking agree on watch time and sends to friends (`sources.md`), so design for those:
+
+- The first frame is the cover. The hook must be readable at beat 0, in under seven words.
+- Give a reason to stay: a count that is not finished, a guess before the reveal, a frozen moment.
+- Put the biggest moment late, around beats 40 to 52, on the song's drop.
+- End with a question that has more than one defensible answer.
+- Best performers to try first: guess before reveal, pause the video, A or B, keep one and delete three.
+
+## Layout
+
+Instagram covers the bottom of the screen. Keep key text above about y 1500 and within x 70 to 1010. Scenes are drawn 70 px lower automatically so headlines survive the profile-grid crop. The top right corner belongs to the emblem.
+
+## Used ideas: do not repeat the visual
+
+| # | Idea | # | Idea |
+|---|---|---|---|
+| 0 | 21 World Cup goals fill the shape of a 10 | 15 | Photo stays blurred until 2022 |
+| 1 | Camera follows the ball, Getafe 2007 | 16 | One goal frozen three times, defender's side |
+| 2 | Tower of 91 goals into space | 17 | Last 5 minutes with a live scoreboard |
+| 3 | Golden clock, a year per tick | 18 | Celebration lands on the song's drop |
+| 4 | Airport departure board | 19 | Tournament split by his birthday |
+| 5 | Three balls race up a chart | 20 | Trophy gallery, one per year |
+| 6 | Contract handwritten on a napkin | 21 | Three chapters, running goal count |
+| 7 | City skyline, a goal per window | 22 | Small screen, seven lights |
+| 8 | Trophy cabinet fills | 23 | Spot the ball |
+| 9 | Heart monitor flatlines and revives | 24 | Player A or B, names hidden |
+| 10 | Quiz with a shrinking ring | 25 | Pause to get your card |
+| 11 | Match as a tug of war | 26 | Keep one, delete three |
+| 12 | Night drive past milestones | 27 | First game against last game |
+| 13 | Camera tours one photo, five details | 28 | Shirts on a rail, guess the goals |
+| 14 | A trophy weighed and measured | 29 | Narrated biography |
+
+Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a train line map, a recipe card, a courtroom verdict.
+
+## The owner's clips
+
+`setup.sh <engine> clip <name> <video>` turns a new upload into frames. Make a contact sheet first and note the seconds worth using. In `cuts`, end the last cut after beat 58: the footage is still on screen while the outro floods in, and a missing frame stops the build.
+
+| Clip | Content | Useful seconds |
+|---|---|---|
+| bayern | Boateng goal, 2015 | 0-15 |
+| england | 2026 semi-final | 21.2-22.9 fists, 31.5-35 on shoulders |
+| dallas | v Austria 2026 | 6-11.4 run, 12.4-18 celebration |
+| miami | Inter Miami | 10-15 goal, 16-21 celebration |
+| mvp | MVP gallery | all |
+| barca | Barcelona | 1.8-4.9 and 45-47 celebration, 82-86 cup final run |
+| qatar | 2022 World Cup | 91-92 v Mexico, 476-483 trophy. Low quality, another editor's mark: show small |
+| runs, crowd | 2026 dribbles, fans | all |
+
+Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. Already used from 37.89, 85.89, 95.49 and 117.09 s. Use it for some reels, not all.

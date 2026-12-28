@@ -1,12 +1,14 @@
 # AFutbal reels
 
+The whole workflow, with sources, is saved as a skill in `.claude/skills/afutbal-video`.
+
 ## The series: 28 Messi reels
 
 Each is 1080x1920 and exactly 64 beats long, so any track between 96 and 128 bpm gives 30 to 40 seconds.
 
 - `reels/*.js`: one file per reel, timed in beats
 - `lib.js`: brand colours, type, ball, shield, sign-off
-- `music/pick.py`: downloads the tracks and finds tempo and best section (`music/tracks.json`)
+- `music/pick.py`: downloads the tracks and finds tempo and best section (`music/tracks.json`); give an id to add one reel
 - `node build.js all` (or an id such as `03`): writes the MP4s to `out/`
 - `node stills.js 03`: contact sheet for checking
 - `photos.js`: loads the page's photos and logos from `out/photos/` (`team.jpg`, `trophy.jpg`, `emblem.png`, `wordmark.png`). They are not in git because the repo is public; reels 13 to 15 need them, the rest fall back to the drawn shield
