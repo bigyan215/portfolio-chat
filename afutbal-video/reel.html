@@ -1,0 +1,126 @@
+<!doctype html><meta charset="utf-8"><title>AFutbal reel</title>
+<style>
+@font-face{font-family:Mont;src:url(assets/montserrat.woff2);font-weight:100 900}
+@font-face{font-family:Int;src:url(assets/inter.woff2);font-weight:100 900}
+body{margin:0;background:#000}canvas{display:block}
+</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W=1080,H=1920,NAVY='#0a1b38',INK='#071225',SKY='#74aade',GOLD='#e9b92e',WHITE='#fff';
+const c=document.getElementById('c'),g=c.getContext('2d');
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t;
+const prog=(t,a,d)=>clamp((t-a)/d),out=x=>1-Math.pow(1-x,4),inn=x=>x*x*x;
+const back=x=>1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2);
+let R,shots;
+
+// 21 slots that spell "10": 7 for the 1 (bottom up), 14 round the 0 (clockwise)
+const P=128,BR=55,X0=540-(4.9*P)/2,Y0=660,slots=[];
+for(let r=6;r>=0;r--)slots.push([X0,Y0+r*P]);
+{const zx=X0+1.9*P;[[1,0],[2,0],[3,1],[3,2],[3,3],[3,4],[3,5],[2,6],[1,6],[0,5],[0,4],[0,3],[0,2],[0,1]].forEach(([a,b])=>slots.push([zx+a*P,Y0+b*P]))}
+const ZC=[X0+3.4*P,Y0+3*P];
+
+function init(d){R=d;shots=[];let i=0;
+  for(const s of d.scenes)for(const t of s.goals)shots.push({t,i:i++,champ:s.champion});}
+
+function text(s,x,y,size,color,{w=800,f='Mont',a='center',al=1,ls=0}={}){
+  if(al<=0)return;g.save();g.globalAlpha*=al;g.font=`${w} ${size}px ${f}`;g.letterSpacing=ls+'px';
+  g.textAlign=a;g.fillStyle=color;g.fillText(s,x,y);g.restore();}
+// text rising out of a clipped line
+function rise(s,x,y,size,color,p,o={}){if(p<=0)return;g.save();g.beginPath();g.rect(0,y-size*.95,W,size*1.25);g.clip();
+  text(s,x,y+(1-out(p))*size*1.25,size,color,o);g.restore();}
+
+function poly(cx,cy,r,rot,n=5){g.beginPath();for(let k=0;k<n;k++){const a=rot+k*2*Math.PI/n;g.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a))}g.closePath();}
+function ball(x,y,r,rot,col,dark=INK){
+  g.save();g.translate(x,y);g.rotate(rot);g.beginPath();g.arc(0,0,r,0,7);g.fillStyle=col;g.fill();g.clip();
+  g.fillStyle=dark;g.strokeStyle=dark;g.lineWidth=r*.07;g.lineJoin='round';
+  poly(0,0,r*.36,-Math.PI/2);g.fill();
+  for(let k=0;k<5;k++){const a=-Math.PI/2+k*2*Math.PI/5,b=a+Math.PI/5;
+    const at=(q,t)=>[q*r*Math.cos(t),q*r*Math.sin(t)];
+    g.beginPath();g.moveTo(...at(.36,a));g.lineTo(...at(.68,a));g.moveTo(...at(.68,a));g.lineTo(...at(.82,b));g.lineTo(...at(.68,a+2*Math.PI/5));g.moveTo(...at(.82,b));g.lineTo(...at(1,b));g.stroke();
+    poly(r*.98*Math.cos(a),r*.98*Math.sin(a),r*.34,a+Math.PI);g.fill();}
+  g.beginPath();g.arc(0,0,r*.95,0,7);g.strokeStyle=col;g.lineWidth=r*.1;g.stroke();
+  g.restore();}
+
+function shield(cx,cy,s){ // traced from the AFutbal logo, 1050x1280 space
+  g.save();g.translate(cx,cy);g.scale(s,s);g.translate(-528,-640);
+  const sh=new Path2D('M528 54Q340 178 63 231Q58 340 60 430C66 800 230 1080 528 1228C826 1080 990 800 996 430Q998 340 993 231Q716 178 528 54Z');
+  g.fillStyle=INK;g.fill(sh);g.save();g.clip(sh);g.fillStyle='#5facE4';
+  g.fill(new Path2D('M60 770C200 470 560 290 962 296C640 350 250 480 128 800Z'));g.restore();
+  g.fillStyle='#fff';g.fill(new Path2D('M528 132L877 862L781 943L787 865L528 314L268 865L274 943L170 862Z'));
+  g.strokeStyle='#cc9e1f';g.lineWidth=24;g.lineJoin='miter';g.stroke(sh);
+  ball(528,598,112,0,'#cc9e1f');g.lineWidth=9;g.beginPath();g.arc(528,598,118,0,7);g.stroke();g.restore();}
+
+function draw(t){
+  const s=R.scenes.find(s=>t>=s.start&&t<s.end),pay=R.payoff,cta=R.cta,champ=R.scenes.find(s=>s.champion);
+  g.globalAlpha=1;g.fillStyle=NAVY;g.fillRect(0,0,W,H);
+  // the title year floods the frame sky blue, growing from the last filled slot
+  const flood=t>=champ.start&&t<champ.end+.5;
+  if(flood){const k=out(prog(t,champ.start,.6)),e=inn(prog(t,champ.end,.45));
+    g.fillStyle=SKY;g.beginPath();if(e>0)g.rect(0,H*e,W,H);else g.arc(540,1050,k*1300,0,7);g.fill();}
+  const sky=t>=champ.start+.12&&t<champ.end+.22;
+  const fg=sky?INK:WHITE,ac=sky?INK:SKY,num=sky?INK:GOLD;
+  // flag stripe from the page's existing reels
+  g.fillStyle=SKY;g.fillRect(0,0,W,48);g.fillStyle=WHITE;g.fillRect(0,18,W,16);
+
+  const ctaP=prog(t,cta.start,.5),gridA=1-prog(t,cta.start-.05,.3);
+  // impact shake
+  let shake=0;for(const h of shots)if(t>=h.t&&t<h.t+.25)shake=Math.max(shake,(1-(t-h.t)/.25)*(h.champ?9:5));
+
+  if(gridA>0){g.save();g.globalAlpha=gridA;g.translate(0,Math.sin(t*70)*shake);
+    const done=shots.filter(h=>t>=h.t).length;
+    slots.forEach(([x,y],i)=>{const h=shots[i];const a=Math.sin(Math.PI*prog(t,.3+i*.06,.6));
+      if(t<h.t){g.beginPath();g.arc(x,y,BR*(1+.12*a),0,7);g.strokeStyle=sky?'rgba(7,18,37,.38)':'rgba(116,170,222,'+(.5+.5*a)+')';g.lineWidth=4;g.stroke();}});
+    slots.forEach(([x,y],i)=>{const h=shots[i];if(t<h.t)return;
+      const q=t-h.t,rp=prog(q,0,.55);
+      if(rp<1){g.beginPath();g.arc(x,y,BR+rp*95,0,7);g.strokeStyle=sky?WHITE:GOLD;g.lineWidth=9*(1-rp);g.globalAlpha=gridA*(1-rp);g.stroke();g.globalAlpha=gridA;}
+      const wave=t>=pay.start?Math.sin(Math.PI*prog(t,pay.start+.2+i*.05,.5)):0;
+      const sq=q<.3?1+.3*Math.sin(q/.3*Math.PI)*(1-q/.3):1;
+      ball(x,y,BR*sq*(1+.2*wave),wave*1.2,h.champ?(sky?WHITE:GOLD):(sky?INK:SKY),h.champ?INK:(sky?SKY:INK));});
+    // running total lives inside the zero
+    if(t>=R.scenes[0].start&&t<pay.start+.2){const last=shots[done-1],q=last?t-last.t:9,k=q<.25?1+.22*(1-q/.25):1;
+      g.save();g.translate(ZC[0],ZC[1]);g.scale(k,k);text(String(done),0,50,150,fg,{al:1-prog(t,pay.start,.2)});
+      text(done===1?'goal':'goals',0,112,42,ac,{w:600,f:'Int',al:1-prog(t,pay.start,.2)});g.restore();}
+    // shots in flight
+    const fly=(x,y,k,col,dark,seed,al=1)=>{const sx=seed%2?1240:-160,sy=1500-(seed*173%500),mx=lerp(sx,x,.45),my=Math.min(y,sy)-260;
+      const at=u=>[(1-u)**2*sx+2*u*(1-u)*mx+u*u*x,(1-u)**2*sy+2*u*(1-u)*my+u*u*y];
+      for(let n=9;n>0;n--){const u=k-n*.028;if(u<=0)continue;const [a,b]=at(u);g.globalAlpha=gridA*al*.05*(10-n);g.beginPath();g.arc(a,b,BR*(1-n*.06),0,7);g.fillStyle=col;g.fill();}
+      g.globalAlpha=gridA*al;const [a,b]=at(k);ball(a,b,BR*lerp(1.7,1,k),k*9,col,dark);g.globalAlpha=gridA;};
+    for(const h of shots){const k=(t-(h.t-.5))/.5;if(k>0&&k<1)fly(...slots[h.i],k,h.champ?WHITE:(sky?INK:SKY),h.champ?INK:(sky?SKY:INK),h.i+1);}
+    // the scoreless tournament: the ball hits the slot and drops away
+    for(const m of R.scenes)if(m.miss){const [x,y]=slots[shots.filter(h=>h.t<m.miss).length],k=(t-(m.miss-.5))/.5,q=t-m.miss;
+      if(k>0&&k<1)fly(x+BR,y-BR,k,SKY,INK,1);
+      else if(q>=0&&q<1.1)ball(x+BR+q*430,y-BR-520*q+1700*q*q,BR,9+q*7,SKY);}
+    g.restore();}
+
+  // hook
+  if(t<R.scenes[0].start){const o=inn(prog(t,2.7,.3)),y=-o*620;g.save();g.translate(0,y);
+    text(R.hook[0],540,290,122,WHITE);text(R.hook[1],540,418,112,WHITE);
+    text(R.hook[2],540,510,50,GOLD,{w:700});g.restore();}
+
+  // tournament header
+  if(s){const i=R.scenes.indexOf(s),prev=i?R.scenes[i-1].year:'    ',p=prog(t,s.start,.45);
+    g.save();g.beginPath();g.rect(0,190,W,215);g.clip();g.font='800 220px Mont';const dw=138;
+    [...s.year].forEach((ch,k)=>{const x=80+dw*(k+.5),pp=out(clamp(p*1.5-k*.12));
+      if(ch===prev[k])text(ch,x,378,220,fg);
+      else{text(prev[k],x,378-pp*230,220,fg);text(ch,x,378+(1-pp)*230,220,fg);}});
+    g.restore();
+    const n=s.goals.filter(x=>t>=x).length,last=s.goals[n-1],q=last!=null?t-last:9,k=q<.22?1+.2*(1-q/.22):1;
+    g.save();g.translate(880,378);g.scale(k,k);text((s.goals.length?'+':'')+n,0,0,150,num,{al:prog(t,s.goals[0]??s.miss,.05)});g.restore();
+    rise(s.host,86,466,54,ac,prog(t,s.start+.1,.4),{a:'left',w:700});
+    const rt=(s.goals.at(-1)??s.miss)+.15;
+    rise(s.result,86,544,54,num,prog(t,rt,.4),{a:'left',w:700});}
+
+  // payoff
+  if(t>=pay.start&&gridA>0){g.save();g.globalAlpha=gridA;
+    rise(pay.lines[0],540,300,124,WHITE,prog(t,pay.start+.05,.5));
+    rise(pay.lines[1],540,430,112,GOLD,prog(t,pay.start+.5,.5));
+    rise(pay.sub,540,520,44,SKY,prog(t,pay.start+1,.5),{w:600,f:'Int'});g.restore();}
+
+  // call to action
+  if(ctaP>0){const p=prog(t,cta.start+.15,.5);
+    if(p>0)shield(540,640,.5*Math.max(0,back(p)));
+    rise(cta.lines[0],540,1130,100,WHITE,prog(t,cta.start+.3,.45));
+    rise(cta.lines[1],540,1246,100,WHITE,prog(t,cta.start+.4,.45));
+    rise(cta.sub,540,1350,58,GOLD,prog(t,cta.start+.7,.45),{w:700});
+    rise('AFUTBAL',540,1490,60,SKY,prog(t,cta.start+.9,.45),{ls:6});}
+}
+</script>

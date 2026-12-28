@@ -1,0 +1,14 @@
+{
+  "fps": 30, "duration": 30,
+  "hook": ["Every Messi", "World Cup goal", "21 goals. 6 tournaments."],
+  "scenes": [
+    {"year": "2006", "host": "Germany", "result": "Quarter-finals", "start": 3, "end": 5.5, "goals": [4]},
+    {"year": "2010", "host": "South Africa", "result": "Quarter-finals", "start": 5.5, "end": 8, "goals": [], "miss": 6.5},
+    {"year": "2014", "host": "Brazil", "result": "Runners-up, Golden Ball", "start": 8, "end": 11.5, "goals": [9, 9.5, 10, 10.5]},
+    {"year": "2018", "host": "Russia", "result": "Round of 16", "start": 11.5, "end": 14, "goals": [12.5]},
+    {"year": "2022", "host": "Qatar", "result": "Champions, Golden Ball", "start": 14, "end": 18.5, "champion": true, "goals": [15, 15.25, 15.5, 15.75, 16, 16.25, 16.5]},
+    {"year": "2026", "host": "USA, Canada, Mexico", "result": "Runners-up, Silver Ball", "start": 18.5, "end": 23, "goals": [19.5, 19.75, 20, 20.25, 20.5, 20.75, 21, 21.25]}
+  ],
+  "payoff": {"start": 23, "lines": ["21 goals.", "One number 10."], "sub": "34 World Cup matches, 2006 to 2026"},
+  "cta": {"start": 27, "lines": ["Which World Cup", "was his best?"], "sub": "Comment the year"}
+}
