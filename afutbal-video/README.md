@@ -13,6 +13,15 @@ Each is 1080x1920 and exactly 64 beats long, so any track between 96 and 128 bpm
 - `clips.js`: match footage for reels 16 to 23 and 26. Extract each clip to `out/clips/<name>/00000.jpg` at 30 fps; clips and the Headlights mp3 (`music/headlights.mp3`) are not in git
 - `CAPTIONS.md`: ready-to-post captions with music credits
 
+## The biography
+
+`bio/` makes a narrated life of Messi in under three minutes, timed in seconds from the voice. Pictures come from Wikimedia Commons ([credits](bio/CREDITS.md)); photos, footage, music and output stay in `out/` and are not in git.
+
+1. `python3 bio/voice.py <Kokoro model folder> am_michael`: records `bio/script.json`.
+2. `node bio/map.js <folder with world-atlas and topojson-client>`: map outlines.
+3. `node bio/build.js stills 24`: contact sheets. `node bio/build.js info > out/bio/info.json`, then `python3 bio/mix.py`: sound.
+4. `node bio/build.js render <part> <parts>` for each part, then join the parts with `out/bio/mix.wav` in ffmpeg.
+
 ## First reel: 21 World Cup goals
 
 1080x1920, 30 seconds. 21 goals fill 21 slots that spell his number 10.
