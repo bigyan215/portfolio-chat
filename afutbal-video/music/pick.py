@@ -9,9 +9,10 @@ PICK = {"01-13-touches": ("Latin Industries", 122), "02-91-in-a-year": ("Raving 
  "07-skyline": ("Ethernight Club", 117), "08-trophy-room": ("Funky Chunk", 115), "09-heartbeat": ("The Descent", 103),
  "10-quiz": ("Tech Live", 124), "11-the-final": ("Urban Gauntlet", 116), "12-road-to-1000": ("Miami Nights - Extended Theme", 105),
  "13-one-photo": ("Super Power Cool Dude", 110), "14-the-trophy": ("Killers", 105), "15-five-world-cups": ("Hiding Your Reality", 107),
- "16-number-17": ("The Complex", 104), "17-92nd-minute": ("Final Battle of the Dark Wizards", 112), "19-birthday": ("No Frills Comparsa", 115), "21-treble": ("Welcome to the Show", 124)}
+ "16-number-17": ("The Complex", 104), "17-92nd-minute": ("Final Battle of the Dark Wizards", 112), "19-birthday": ("No Frills Comparsa", 115), "21-treble": ("Welcome to the Show", 124),
+ "23-wheres-the-ball": ("Level Up", 114), "24-a-or-b": ("Exotic Battle", 124), "25-pause-it": ("Who Likes to Party", 117), "26-keep-one": ("Voltaic", 120), "28-same-left-foot": ("Beachfront Celebration", 120)}
 # Supplied by the page owner (commercial song, not Creative Commons): headlights.mp3 at 100 bpm, drops at 52.29 and 109.89 s.
-OWN = {"18-goal-18": 95.49, "20-three-in-a-row": 37.89, "22-lost-the-first": 117.09}
+OWN = {"18-goal-18": 95.49, "20-three-in-a-row": 37.89, "22-lost-the-first": 117.09, "27-47-seconds": 85.89}
 SR = 22050; HOP = 256
 def one(kv):
     rid, (title, bpm) = kv; f = D / (rid + ".mp3")

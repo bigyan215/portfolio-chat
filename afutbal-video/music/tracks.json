@@ -218,5 +218,65 @@
   "seconds": 38.4,
   "beat_confidence": null,
   "credit": "Alok & Alan Walker, Headlights (feat. KIDDO)"
+ },
+ "23-wheres-the-ball": {
+  "title": "Level Up",
+  "file": "23-wheres-the-ball.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Level%20Up.mp3",
+  "bpm": 114.02,
+  "start": 116.775,
+  "seconds": 33.68,
+  "beat_confidence": 9.0,
+  "credit": "\"Level Up\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "24-a-or-b": {
+  "title": "Exotic Battle",
+  "file": "24-a-or-b.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exotic%20Battle.mp3",
+  "bpm": 124.0,
+  "start": 43.448,
+  "seconds": 30.97,
+  "beat_confidence": 12.1,
+  "credit": "\"Exotic Battle\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "25-pause-it": {
+  "title": "Who Likes to Party",
+  "file": "25-pause-it.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Who%20Likes%20to%20Party.mp3",
+  "bpm": 117.0,
+  "start": 89.195,
+  "seconds": 32.82,
+  "beat_confidence": 9.0,
+  "credit": "\"Who Likes to Party\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "26-keep-one": {
+  "title": "Voltaic",
+  "file": "26-keep-one.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voltaic.mp3",
+  "bpm": 120.04,
+  "start": 160.392,
+  "seconds": 31.99,
+  "beat_confidence": 7.1,
+  "credit": "\"Voltaic\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "27-47-seconds": {
+  "title": "Headlights",
+  "file": "headlights.mp3",
+  "url": "",
+  "bpm": 100.0,
+  "start": 85.89,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Alok & Alan Walker, Headlights (feat. KIDDO)"
+ },
+ "28-same-left-foot": {
+  "title": "Beachfront Celebration",
+  "file": "28-same-left-foot.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Beachfront%20Celebration.mp3",
+  "bpm": 120.0,
+  "start": 88.432,
+  "seconds": 32.0,
+  "beat_confidence": 7.8,
+  "credit": "\"Beachfront Celebration\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
  }
 }

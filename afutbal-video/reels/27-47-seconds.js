@@ -1,0 +1,15 @@
+// First game, last game. The red card falls in the quiet part of the song, the World Cup on its drop (beat 40).
+(()=>{const id='27-47-seconds',C=22;REELS[id]={title:'47 seconds',full:1,hits:[[8,'whoosh'],...[10,12,14,16,18,20].map(k=>[k,'tick']),[C,'thud'],[40,'goal'],[47.5,'whoosh']],
+draw(b){bg(INK);
+  if(b<C){const sec=47*P(b,8,C-8),a=b<8?0:sec/60*Math.PI*2,y=b<8?1010:900;g.save();const G=g.createRadialGradient(540,y,50,540,y,800);G.addColorStop(0,'#1b3f7c');G.addColorStop(1,INK);g.fillStyle=G;g.fillRect(0,-70,W,H);
+    g.lineWidth=16;g.strokeStyle='#2b4676';g.beginPath();g.arc(540,y,330,0,7);g.stroke();for(let i=0;i<60;i++){const q=i*Math.PI/30-Math.PI/2,l=i%5?18:40;g.strokeStyle=i<=sec&&b>=8?GOLD:'#5d76a4';g.lineWidth=i%5?5:9;g.beginPath();g.moveTo(540+Math.cos(q)*300,y+Math.sin(q)*300);g.lineTo(540+Math.cos(q)*(300-l),y+Math.sin(q)*(300-l));g.stroke()}
+    g.strokeStyle=GOLD;g.lineWidth=16;g.lineCap='round';g.beginPath();g.arc(540,y,330,-Math.PI/2,-Math.PI/2+a+.001);g.stroke();g.restore();
+    T(b<8?'0:47':`0:${String(Math.floor(sec)).padStart(2,'0')}`,540,y+42,150,WHITE);
+    if(b<8){const e=inn(P(b,7.4,.6));g.save();g.translate(0,-e*900);T("Messi's first game",540,260,104,WHITE);T('for Argentina',540,375,104,WHITE);T('lasted 47 seconds.',540,500,104,GOLD);g.restore()}
+    [[8.2,12.6,'He is 18.','Budapest, 17 August 2005'],[12.8,17.2,'He comes on.','A defender grabs his shirt'],[17.4,C,'He swings an arm.','The referee is watching']].forEach(([s,e,x,u])=>{rise(b,s,x,540,300,116,WHITE,{end:e});rise(b,s+.4,u,540,405,60,SKY,{w:700,end:e})})}
+  else if(b<30){const p=back(P(b,C,.7));bg('#0c1424');g.save();g.translate(540,820);g.rotate(-.12+.05*(1-p));g.scale(Math.max(.01,p),Math.max(.01,p));g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=60;g.fillStyle='#d42a35';g.beginPath();g.roundRect(-230,-330,460,660,36);g.fill();g.restore();
+    rise(b,C+.8,'Sent off.',540,320,130,WHITE,{end:30});rise(b,C+1.8,'That is not how',540,1330,72,WHITE,{w:700,end:30});rise(b,C+2.1,'legends start.',540,1420,72,WHITE,{w:700,end:30})}
+  else if(b<40){const k=P(b,30.3,9.2),n=Math.round(lerp(1,172,io(k)));rise(b,30.1,'He kept coming back.',540,320,92,WHITE,{end:40});for(let i=0;i<172;i++){const x=120+(i%14)*64.6,y=470+Math.floor(i/14)*64;ball(x,y,i<n?25:7,0,i===0?'#d42a35':i<n?GOLD:'#2b4676')}rise(b,30.6,`${Math.max(1,n-1)} game${n>2?'s':''} later`,540,1400,96,GOLD,{end:40});}
+  else if(b<47.5){const k=(b-40)/7.5;cam(IMG.team,540,300,lerp(3.1,2.67,out(k)),0,-70,W,H);shade(1010,.75);cap(b,40.1,47.5,'World champion','18 December 2022',{s:110});flash(b,40,.9)}
+  else{cam(soft('team',22),540,300,lerp(2.67,3,P(b,47.5,9)),0,-70,W,H);g.fillStyle='rgba(5,12,26,.7)';g.fillRect(0,-70,W,H);rise(b,47.6,'His last game',540,450,116,WHITE);rise(b,48,'Buenos Aires, 6 October 2026',540,545,56,SKY,{w:700});rise(b,49.2,'1 goal.',540,760,130,GOLD);rise(b,50.4,'2 assists.',540,900,130,GOLD);rise(b,51.6,'He left in tears.',540,1040,92,WHITE);rise(b,53,'208 games, 126 goals',540,1190,62,WHITE,{w:700})}
+  stripe();outro(b,['What would you tell','that 18-year-old?'],'Send this to someone who needs it',NAVY,'circle');}};})();

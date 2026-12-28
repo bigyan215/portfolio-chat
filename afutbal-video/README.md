@@ -1,6 +1,6 @@
 # AFutbal reels
 
-## The series: 22 Messi reels
+## The series: 28 Messi reels
 
 Each is 1080x1920 and exactly 64 beats long, so any track between 96 and 128 bpm gives 30 to 40 seconds.
 
@@ -10,7 +10,7 @@ Each is 1080x1920 and exactly 64 beats long, so any track between 96 and 128 bpm
 - `node build.js all` (or an id such as `03`): writes the MP4s to `out/`
 - `node stills.js 03`: contact sheet for checking
 - `photos.js`: loads the page's photos and logos from `out/photos/` (`team.jpg`, `trophy.jpg`, `emblem.png`, `wordmark.png`). They are not in git because the repo is public; reels 13 to 15 need them, the rest fall back to the drawn shield
-- `clips.js`: match footage for reels 16 to 22. Extract each clip to `out/clips/<name>/00000.jpg` at 30 fps; clips and the Headlights mp3 (`music/headlights.mp3`) are not in git
+- `clips.js`: match footage for reels 16 to 23 and 26. Extract each clip to `out/clips/<name>/00000.jpg` at 30 fps; clips and the Headlights mp3 (`music/headlights.mp3`) are not in git
 - `CAPTIONS.md`: ready-to-post captions with music credits
 
 ## First reel: 21 World Cup goals

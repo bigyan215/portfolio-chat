@@ -206,3 +206,59 @@ After Saudi Arabia, did you still believe?
 🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
 
 (Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 1:57.1.)
+
+## 23-wheres-the-ball
+
+We took the ball out. A, B, C or D? 👀⚽
+Round 3 is the hard one. Post your score out of 3.
+
+#Messi #SpotTheBall #FootballQuiz #WorldCup2026 #AFutbal
+
+🎵 "Level Up" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 24-a-or-b
+
+No names. Just numbers. Be honest: who did you pick first, A or B? 🅰️🅱️
+And what did we leave out?
+
+#Messi #Ronaldo #MessiVsRonaldo #GOAT #AFutbal
+
+🎵 "Exotic Battle" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 25-pause-it
+
+Pause it 3 times. Comment what you got. ⏸️
+No second tries. Send it to the friend with the worst luck.
+
+#Messi #PauseGame #FootballGame #Barcelona #AFutbal
+
+🎵 "Who Likes to Party" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 26-keep-one
+
+One stays. Three are gone forever. 1, 2, 3 or 4? 🗑️
+Tell us why.
+
+#Messi #Argentina #WorldCup2026 #Qatar2022 #AFutbal
+
+🎵 "Voltaic" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 27-47-seconds
+
+First game: sent off after 47 seconds. Last game: a goal, two assists and tears. 🇦🇷
+Send this to someone who had a bad first day.
+
+#Messi #Argentina #GraciasLeo #Motivation #AFutbal
+
+🎵 Alok & Alan Walker, Headlights (feat. KIDDO)
+
+(Not for the caption: this is a commercial song. To use Instagram's own copy, mute the reel's audio and start Headlights at 1:25.9.)
+
+## 28-same-left-foot
+
+5 shirts, 3 numbers. How close were your guesses? 👕
+30, 19 or 10: which one is Messi to you?
+
+#Messi #Barcelona #PSG #InterMiami #AFutbal
+
+🎵 "Beachfront Celebration" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
