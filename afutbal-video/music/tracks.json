@@ -118,5 +118,35 @@
   "seconds": 36.57,
   "beat_confidence": 8.3,
   "credit": "\"Miami Nights - Extended Theme\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "13-one-photo": {
+  "title": "Super Power Cool Dude",
+  "file": "13-one-photo.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Super%20Power%20Cool%20Dude.mp3",
+  "bpm": 110.0,
+  "start": 189.79,
+  "seconds": 34.91,
+  "beat_confidence": 12.0,
+  "credit": "\"Super Power Cool Dude\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "14-the-trophy": {
+  "title": "Killers",
+  "file": "14-the-trophy.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Killers.mp3",
+  "bpm": 104.98,
+  "start": 3.358,
+  "seconds": 36.58,
+  "beat_confidence": 8.2,
+  "credit": "\"Killers\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "15-five-world-cups": {
+  "title": "Hiding Your Reality",
+  "file": "15-five-world-cups.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hiding%20Your%20Reality.mp3",
+  "bpm": 106.98,
+  "start": 71.744,
+  "seconds": 35.89,
+  "beat_confidence": 6.2,
+  "credit": "\"Hiding Your Reality\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
  }
 }

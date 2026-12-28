@@ -7,7 +7,8 @@ D = pathlib.Path(__file__).parent
 PICK = {"01-13-touches": ("Latin Industries", 122), "02-91-in-a-year": ("Raving Energy", 122), "03-eight-golden-balls": ("Deadly Roulette", 104),
  "04-departure-board": ("Industrial Cinematic", 110), "05-clasico-race": ("Crunk Knight", 104), "06-the-napkin": ("Backbay Lounge", 120),
  "07-skyline": ("Ethernight Club", 117), "08-trophy-room": ("Funky Chunk", 115), "09-heartbeat": ("The Descent", 103),
- "10-quiz": ("Tech Live", 124), "11-the-final": ("Urban Gauntlet", 116), "12-road-to-1000": ("Miami Nights - Extended Theme", 105)}
+ "10-quiz": ("Tech Live", 124), "11-the-final": ("Urban Gauntlet", 116), "12-road-to-1000": ("Miami Nights - Extended Theme", 105),
+ "13-one-photo": ("Super Power Cool Dude", 110), "14-the-trophy": ("Killers", 105), "15-five-world-cups": ("Hiding Your Reality", 107)}
 SR = 22050; HOP = 256
 def one(kv):
     rid, (title, bpm) = kv; f = D / (rid + ".mp3")

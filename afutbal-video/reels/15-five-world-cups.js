@@ -1,0 +1,12 @@
+// The photo stays out of focus while the World Cups go wrong, and only sharpens in 2022.
+(()=>{const Y=[[7.5,'2006',19,'Quarter-final','Lost to Germany',44],[16,'2010',23,'Quarter-final','Lost to Germany again',34],[24.5,'2014',27,'The final','Lost to Germany again',24],[33,'2018',31,'Last 16','Lost to France',15]],F=49.5;
+REELS['15-five-world-cups']={title:'The photo that took five World Cups',full:1,hits:[...Y.flatMap(y=>[[y[0],'whoosh'],[y[0]+3.4,'thud']]),[41.5,'whoosh'],[44,'touch'],[45.5,'touch'],[47,'touch'],[F,'goal']],draw(b){bg(INK);let i=-1;Y.forEach((y,k)=>{if(b>=y[0])i=k});const r=i<0?56:Y[i][5],last=b>=41.5;
+  const s=lerp(2.67,3.1,P(b,0,F)),cx=540;
+  if(b<F){cam(soft('team',last?9:r),cx,300,s,0,-70,W,H);if(i>=0){const a=P(b,last?41.5:Y[i][0],1);if(a<1){g.globalAlpha=1-a;cam(soft('team',last?15:i?Y[i-1][5]:56),cx,300,s,0,-70,W,H);g.globalAlpha=1;}}
+    g.fillStyle='rgba(7,18,37,.62)';g.fillRect(0,-70,W,H);
+    const e=inn(P(b,6.9,.6));if(e<1){g.save();g.translate(0,-e*1300);T('This photo took',540,620,112,WHITE);T('him 16 years.',540,745,132,GOLD);T('Watch it come into focus',540,850,56,SKY,{w:700});g.restore();}
+    Y.forEach(([a,yr,age,rd,l],k)=>{const end=Y[k+1]?.[0]??41.5;if(b<a||b>=end)return;rise(b,a+.1,yr,540,620,290,WHITE,{end});rise(b,a+.7,'Messi, '+age,540,740,72,SKY,{end,w:700});rise(b,a+2,rd,540,920,84,WHITE,{end});rise(b,a+3.4,l,540,1040,84,'#ff8a80',{end});});
+    if(last){rise(b,41.6,'2022',540,620,290,GOLD);rise(b,42.2,'Messi, 35',540,740,72,SKY,{w:700});rise(b,44,'The final',540,920,84,WHITE);rise(b,45.5,'France again',540,1040,84,WHITE);rise(b,47,'3-3. Penalties.',540,1160,84,WHITE);}
+    if(b>7)for(let n=0;n<5;n++){const x=540+(n-2)*120,yy=1340,done=n<4&&b>=Y[n][0]+3.4;g.lineWidth=8;g.lineCap='round';g.strokeStyle=done?'#ff8a80':'rgba(255,255,255,.45)';if(done){g.beginPath();g.moveTo(x-22,yy-22);g.lineTo(x+22,yy+22);g.moveTo(x+22,yy-22);g.lineTo(x-22,yy+22);g.stroke();}else{g.beginPath();g.arc(x,yy,28,0,7);g.stroke();}}}
+  else{cam(IMG.team,540,300,lerp(3.1,2.67,out(P(b,F,6))),0,-70,W,H);fade(820,1160,'rgba(7,18,37,0)','rgba(7,18,37,.88)');g.fillStyle='rgba(7,18,37,.88)';g.fillRect(0,1160,W,H);rise(b,F+.8,'World champion.',540,1230,112,GOLD);rise(b,F+1.4,'At the fifth attempt.',540,1335,74,WHITE,{w:700});const f=1-P(b,F,1);if(f>0){g.fillStyle=`rgba(255,255,255,${f})`;g.fillRect(0,-70,W,H);}}
+  stripe();outro(b,['Where were you','that night?'],'Tell us below',SKY,'bars');}};})();

@@ -110,3 +110,30 @@ Does he get to 1,000?
 #Messi #1000goals #InterMiami #AFutbal
 
 🎵 "Miami Nights - Extended Theme" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 13-one-photo
+
+One photo, five details. 📸
+Which one had you never noticed?
+
+#Messi #Argentina #Qatar2022 #WorldCup #AFutbal
+
+🎵 "Super Power Cool Dude" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 14-the-trophy
+
+Win the World Cup and you still don't get to keep this. 🏆
+Who lifts it in 2030?
+
+#WorldCup #WorldCupTrophy #Messi #Maradona #AFutbal
+
+🎵 "Killers" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 15-five-world-cups
+
+2006. 2010. 2014. 2018. Then this. 🇦🇷
+Where were you that night?
+
+#Messi #Argentina #WorldCupFinal #Qatar2022 #AFutbal
+
+🎵 "Hiding Your Reality" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
