@@ -7,7 +7,7 @@ const P=(b,a,d)=>clamp((b-a)/d),out=x=>1-Math.pow(1-x,4),inn=x=>x*x*x,io=x=>x<.5
 const back=x=>1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2);
 const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 const mix=(a,b,t)=>{const h=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),A=h(a),B=h(b);return `rgb(${A.map((v,i)=>Math.round(lerp(v,B[i],t))).join()})`};
-const bg=c=>{g.globalAlpha=1;g.fillStyle=c;g.fillRect(0,0,W,H)};
+const bg=c=>{g.globalAlpha=1;g.fillStyle=c;g.fillRect(0,-70,W,H+70)};
 let striped=false;const stripe=()=>{striped=true};
 // One frame. Scenes sit 70px low so headlines survive Instagram's profile-grid crop; the top row is stretched up to fill.
 const DROP=70;function frame(id,b){const E=REELS[id].end||56.4;striped=false;g.setTransform(1,0,0,1,0,DROP);g.globalAlpha=1;REELS[id].draw(b);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;
