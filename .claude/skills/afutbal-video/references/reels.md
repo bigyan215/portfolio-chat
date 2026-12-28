@@ -25,6 +25,8 @@ Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 
 | `pop`, `scaled`, `ball`, `shield`, `rnd`, `mix` | bump on a beat, scaling, football, shield, repeatable random, colour blend |
 | `stripe()`, `outro(b,[question],prompt,ground,how)` | brand stripe, sign-off from beat 56.4 |
 
+A reel's own pictures go in `imgs: {name: 'path under out/'}` and are then `IMG.name`.
+
 `photos.js` adds `IMG.team`, `IMG.trophy`, `IMG.emblem`, `IMG.wordmark`, `cam` (window on a photo) and `soft` (blurred copy). `clips.js` adds `foot` (footage), `backdrop`, `shade`, `cap`, `ring`, `flash`, `board` (scoreboard) and `jersey`.
 
 Sounds in `hits`: goal, thud, touch, tick, whoosh, flap, write, flat. Use few: they mark story beats.
@@ -66,6 +68,7 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 12 | Night drive past milestones | 27 | First game against last game |
 | 13 | Camera tours one photo, five details | 28 | Shirts on a rail, guess the goals |
 | 14 | A trophy weighed and measured | 29 | Narrated biography |
+| 30 | Forty candles, a real photo at each age | 31 | Gift boxes: he already has them all |
 
 Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a train line map, a recipe card, a courtroom verdict.
 
@@ -85,3 +88,10 @@ Unused directions: a passport stamped per country, a chess board, a phone call l
 | runs, crowd | 2026 dribbles, fans | all |
 
 Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. Already used from 37.89, 85.89, 95.49 and 117.09 s. Use it for some reels, not all.
+
+## Birthday and event posts
+
+- `birthday/collage.js` draws the photo collage at 4:5 and 9:16. Change the list of prints for another player or year.
+- Put the true year on every photo, and write "24 June 2027" alone: a birth date and a second date side by side reads like an obituary.
+- Generated pictures (Higgsfield) are for things without people: cake, gift box, empty stadium. Ask for a dark empty area where the headline goes, and for lid and box as separate pieces so they can move. Say in the caption that they were made with AI.
+- Higgsfield results are served from `d8j0ntlcm91z4.cloudfront.net`; the environment must allow that host. In December 2026 a 2k image cost 0.75 credits and a 5 second video 35, so check the balance first.

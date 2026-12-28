@@ -278,3 +278,42 @@ What is your first Messi memory? Tell us below. 👇
 🎵 "Despair and Triumph" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 
 Narration: computer voice.
+
+# Messi's 40th birthday: post on Thursday 24 June 2027
+
+Check the news that week before posting: his club, his fitness, anything that changes the mood.
+
+## Collage post (use collage-story.png for the story)
+
+40 today. 🎂 Happy birthday, Leo.
+
+2005 to 2025, seven photos, one left foot.
+Which year was your favourite Messi? 👇
+
+#Messi #HappyBirthdayMessi #Messi40 #Argentina #AFutbal
+
+📷 Wikimedia Commons: Josep Tomàs, Bryan Berlin (CC BY-SA 4.0); Darz Mol (CC BY-SA 2.5 es); Christopher Johnson (CC BY-SA 2.0); Danilo Borges/copa2014.gov.br (CC BY 3.0 br); Кирилл Венедиктов (CC BY-SA 3.0). Photos cropped. Cake and stadium made with AI.
+
+## 30-forty-candles
+
+One candle for every year. 🕯️ Watch him grow up in 32 seconds.
+
+What do you wish him today? 👇
+
+#Messi #HappyBirthdayMessi #Messi40 #GOAT #AFutbal
+
+📷 Wikimedia Commons: Josep Tomàs, Bryan Berlin (CC BY-SA 4.0); Tiago "Cata" Luiz (CC BY 2.0); Christopher Johnson (CC BY-SA 2.0); Danilo Borges/copa2014.gov.br (CC BY 3.0 br); Кирилл Венедиктов, Pablo D. Flores (CC BY-SA 3.0). Photos cropped. Cake and stadium made with AI.
+
+🎵 "Inspired" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 31-gift-list
+
+What do you give a man who has everything? 🎁
+
+Messi turns 40 today. If you could give him one gift, what would it be? 👇
+
+#Messi #HappyBirthdayMessi #Messi40 #Football #AFutbal
+
+📷 Wikimedia Commons: galkiux, Tiago "Cata" Luiz (CC BY 2.0); Christopher Johnson (CC BY-SA 2.0); Bryan Berlin (CC BY-SA 4.0). Photos cropped. Gift box and stadium made with AI.
+
+🎵 "Happy Alley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/

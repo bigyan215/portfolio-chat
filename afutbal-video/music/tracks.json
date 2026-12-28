@@ -278,5 +278,25 @@
   "seconds": 32.0,
   "beat_confidence": 7.8,
   "credit": "\"Beachfront Celebration\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "30-forty-candles": {
+  "title": "Inspired",
+  "file": "30-forty-candles.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3",
+  "bpm": 120.0,
+  "start": 81.512,
+  "seconds": 32.0,
+  "beat_confidence": 20.5,
+  "credit": "\"Inspired\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "31-gift-list": {
+  "title": "Happy Alley",
+  "file": "31-gift-list.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Alley.mp3",
+  "bpm": 111.5,
+  "start": 8.535,
+  "seconds": 34.44,
+  "beat_confidence": 5.8,
+  "credit": "\"Happy Alley\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
  }
 }

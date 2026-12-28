@@ -1,8 +1,9 @@
 // Match footage. Frames (30 per second) sit in out/clips/<name>/00000.jpg; they are not in git.
+// A reel can also list imgs: {name: 'path under out/'}, loaded once as IMG.name.
 // A reel lists cuts: [from beat, to beat, clip, from second, to second, {x: focus 0-1 (or [start,end])}].
 module.exports=p=>p.evaluate(()=>{const C=new Map();window.CUT=null;
   const at=(R,b,L)=>{const c=(R.layers?R.layers[L||0]:R.cuts||[]).filter(c=>b>=c[0]&&b<c[1]).pop();if(!c)return null;const k=(b-c[0])/(c[1]-c[0]),f=lerp(c[3],c[4],k)*30;return {c,k,i:Math.floor(f+1e-6),r:f-Math.floor(f+1e-6)}};
-  window.prep=async(id,bs)=>{const R=REELS[id];if(!R.cuts&&!R.layers)return;const need=new Set();bs.forEach(b=>(R.layers||[0]).forEach((_,L)=>{const q=at(R,b,L);if(q){need.add(q.c[2]+'/'+q.i);need.add(q.c[2]+'/'+(q.i+1))}}));
+  window.prep=async(id,bs)=>{const R=REELS[id];for(const k in R.imgs||{})if(!IMG[k]){const m=new Image();m.src='out/'+R.imgs[k];await m.decode();IMG[k]=m}if(!R.cuts&&!R.layers)return;const need=new Set();bs.forEach(b=>(R.layers||[0]).forEach((_,L)=>{const q=at(R,b,L);if(q){need.add(q.c[2]+'/'+q.i);need.add(q.c[2]+'/'+(q.i+1))}}));
     for(const k of C.keys())if(!need.has(k))C.delete(k);
     await Promise.all([...need].filter(k=>!C.has(k)).map(async k=>{const [n,i]=k.split('/'),m=new Image();m.src=`out/clips/${n}/${i.padStart(5,'0')}.jpg`;try{await m.decode();C.set(k,m)}catch(e){}}))};
   const tiny=document.createElement('canvas');tiny.width=18;tiny.height=32;const tq=tiny.getContext('2d');
