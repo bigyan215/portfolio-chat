@@ -148,5 +148,75 @@
   "seconds": 35.89,
   "beat_confidence": 6.2,
   "credit": "\"Hiding Your Reality\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "16-number-17": {
+  "title": "The Complex",
+  "file": "16-number-17.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Complex.mp3",
+  "bpm": 104.02,
+  "start": 106.144,
+  "seconds": 36.92,
+  "beat_confidence": 6.8,
+  "credit": "\"The Complex\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "17-92nd-minute": {
+  "title": "Final Battle of the Dark Wizards",
+  "file": "17-92nd-minute.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Battle%20of%20the%20Dark%20Wizards.mp3",
+  "bpm": 111.98,
+  "start": 227.627,
+  "seconds": 34.29,
+  "beat_confidence": 8.1,
+  "credit": "\"Final Battle of the Dark Wizards\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "18-goal-18": {
+  "title": "Headlights",
+  "file": "headlights.mp3",
+  "url": "",
+  "bpm": 100.0,
+  "start": 95.49,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Alok & Alan Walker, Headlights (feat. KIDDO)"
+ },
+ "19-birthday": {
+  "title": "No Frills Comparsa",
+  "file": "19-birthday.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/No%20Frills%20Comparsa.mp3",
+  "bpm": 114.96,
+  "start": 59.937,
+  "seconds": 33.4,
+  "beat_confidence": 8.0,
+  "credit": "\"No Frills Comparsa\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "20-three-in-a-row": {
+  "title": "Headlights",
+  "file": "headlights.mp3",
+  "url": "",
+  "bpm": 100.0,
+  "start": 37.89,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Alok & Alan Walker, Headlights (feat. KIDDO)"
+ },
+ "21-treble": {
+  "title": "Welcome to the Show",
+  "file": "21-treble.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Welcome%20to%20the%20Show.mp3",
+  "bpm": 124.0,
+  "start": 18.446,
+  "seconds": 30.97,
+  "beat_confidence": 24.3,
+  "credit": "\"Welcome to the Show\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "22-lost-the-first": {
+  "title": "Headlights",
+  "file": "headlights.mp3",
+  "url": "",
+  "bpm": 100.0,
+  "start": 117.09,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Alok & Alan Walker, Headlights (feat. KIDDO)"
  }
 }

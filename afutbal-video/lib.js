@@ -10,9 +10,9 @@ const mix=(a,b,t)=>{const h=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),A=h(a
 const bg=c=>{g.globalAlpha=1;g.fillStyle=c;g.fillRect(0,0,W,H)};
 let striped=false;const stripe=()=>{striped=true};
 // One frame. Scenes sit 70px low so headlines survive Instagram's profile-grid crop; the top row is stretched up to fill.
-const DROP=70;function frame(id,b){striped=false;g.setTransform(1,0,0,1,0,DROP);g.globalAlpha=1;REELS[id].draw(b);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;
-  if(!REELS[id].full||b>=56.4)g.drawImage(g.canvas,0,DROP+1,W,1,0,0,W,DROP+1);if(striped&&b<57){g.fillStyle=SKY;g.fillRect(0,0,W,48);g.fillStyle=WHITE;g.fillRect(0,18,W,16);}
-  if(b<56.4&&window.IMG?.emblem){g.globalAlpha=.92;g.drawImage(IMG.emblem,936,64,112,94);g.globalAlpha=1;}}
+const DROP=70;function frame(id,b){const E=REELS[id].end||56.4;striped=false;g.setTransform(1,0,0,1,0,DROP);g.globalAlpha=1;REELS[id].draw(b);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;
+  if(!REELS[id].full||b>=E)g.drawImage(g.canvas,0,DROP+1,W,1,0,0,W,DROP+1);if(striped&&b<E+.6){g.fillStyle=SKY;g.fillRect(0,0,W,48);g.fillStyle=WHITE;g.fillRect(0,18,W,16);}
+  if(b<E&&window.IMG?.emblem){g.globalAlpha=.92;g.drawImage(IMG.emblem,936,64,112,94);g.globalAlpha=1;}}
 // text that shrinks to fit max
 function T(s,x,y,size,color,{w=800,f='Mont',a='center',al=1,ls=0,max=940}={}){
   if(al<=0||s==='')return;g.save();g.globalAlpha*=al;g.letterSpacing=ls+'px';g.font=`${w} ${size}px ${f}`;
