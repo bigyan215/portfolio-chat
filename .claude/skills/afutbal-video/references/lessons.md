@@ -30,3 +30,4 @@
 **The owner**
 - They mentioned a "master prompt" that was never received. If they paste it, follow it and add its rules here.
 - They like: drama, real places, real people, a clear winner or argument, their logo on every video.
+- If `check_video.py` flags a high peak, fix the sound alone, no new render: `ffmpeg -i in.mp4 -c:v copy -af "aresample=192000,alimiter=limit=0.72:attack=2:release=60:level=0,aresample=44100" -c:a aac -b:a 256k out.mp4`.

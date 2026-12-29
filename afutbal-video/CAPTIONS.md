@@ -365,6 +365,28 @@ Post your score out of 5 👇
 
 🎵 "Hand Trolley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 
+## 40-279-days
+
+9 March: Modrić stops Messi. 279 days later, they meet again. ⏳
+
+Who had the better 2022, Modrić or Messi? 👇
+
+#Messi #Modric #WorldCup #ChampionsLeague #AFutbal
+
+🎵 "Cognitive Dissonance" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 41-every-dot
+
+14,350 dots. One for every day, from his birth to his last Argentina match. 🟡
+
+Which day was his best? Give us the number 👇
+
+#Messi #Argentina #Barcelona #GOAT #AFutbal
+
+📷 2005 photo: Josep Tomàs (CC BY-SA 4.0). 2014 photo: Danilo Borges/copa2014.gov.br (CC BY 3.0 br). Both via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
+
+🎵 "Newer Wave" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
 # Messi's 40th birthday: post on Thursday 24 June 2027
 
 Check the news that week before posting: his club, his fitness, anything that changes the mood.

@@ -9,7 +9,7 @@ Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 
 ## Steps (run in the engine folder)
 
 1. Copy `assets/reel-template.js` from this skill to `reels/<nn-name>.js` and set the same id inside.
-2. Add `"<nn-name>": ("Track Title", bpm)` to `PICK` in `music/pick.py`, then `python3 music/pick.py <nn-name>`. It downloads the track, finds the exact tempo and strongest 64 beats, and adds it to `music/tracks.json`. A `beat_confidence` below 4 (earlier tracks were 4 to 24) means cuts may miss the beat: choose another track.
+2. Add `"<nn-name>": ("Track Title", bpm)` to `PICK` in `music/pick.py`, then `python3 music/pick.py <nn-name>`. It downloads the track, finds the exact tempo and strongest 64 beats, and adds it to `music/tracks.json`. A `beat_confidence` below 4 (earlier tracks were 4 to 24) means cuts may miss the beat: choose another track and delete `music/<nn-name>.mp3` first, or the old song is measured again.
 3. `node stills.js <nn-name>` writes `out/check-<nn-name>.jpg`. Pass beats to look closer: `node stills.js <nn-name> 8 8.5 9`.
 4. `node build.js <nn-name>` writes the MP4, already levelled to -14 LUFS. Give several ids to build three at a time.
 5. The first time on a new machine, tracks of older reels are not there. Only fetch what you build: `python3 music/pick.py <id>`.
@@ -73,6 +73,7 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 34 | Hat-trick as a recipe card | 35 | A season as a train line that closes before the final |
 | 36 | Court case, lost finals against trophies, gavel verdict | 37 | Passport, ten stamps for ten trophies in ten countries |
 | 38 | Career as a TV weather forecast over a satellite flight, space to stadium | 39 | Barber-shop quiz, guess the year by his hair |
+| 40 | One tackle, a day counter, the same two men again | 41 | A dot for every day of his life, photos open from their dots |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 
@@ -92,9 +93,10 @@ The owner asked for the real globe, so use satellite pictures for any map or pla
 | miami | Inter Miami | 10-15 goal, 16-21 celebration |
 | mvp | MVP gallery | all |
 | barca | Barcelona | 1.8-4.9 and 45-47 celebration, 82-86 cup final run |
-| qatar | 2022 World Cup | 91-92 v Mexico, 476-483 trophy. Low quality, another editor's mark: show small |
+| qatar | 2022 World Cup | 91-92 v Mexico, 322-353 semi-final v Croatia (322-322.8 with Modrić, 324-326 penalty, 341.6-347.1 Gvardiol run and assist), 476-483 trophy. Low quality, another editor's mark: show small |
 | runs, crowd | 2026 dribbles, fans | all |
 | camp19 | FC Barcelona's own video, home Champions League goals 2018-19. 688x384: show it full width at 16:9 with the club badge, never cropped to full height | PSV 0-38.6, Inter 39-54, Tottenham 55-71, Lyon 72-125 (Panenka 75.7-81.8), Man United 126-157, Liverpool 158-192.8 (face 178.2-179.9, free kick 182.4-188.8) |
+| modric | Modrić tackle on Messi, Real Madrid v PSG, 9 March 2022. Sharp, already vertical | 0-3.2 run, 3.3-4.95 tackle, 5.85-7.75 face, 8-13.8 replay from behind |
 
 Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. Already used from 37.89, 85.89, 95.49 and 117.09 s. Use it for some reels, not all.
 
