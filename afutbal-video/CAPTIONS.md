@@ -347,7 +347,7 @@ What is your forecast for 2027? 👇
 
 #Messi #Barcelona #Argentina #InterMiami #AFutbal
 
-🗺️ Map: Natural Earth
+🛰️ Satellite pictures: NASA Blue Marble. Contains modified Copernicus Sentinel data (2017-2025).
 
 🎵 "Radio Martini" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 

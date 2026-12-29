@@ -72,9 +72,13 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 32 | Family photo album, pages turning, last page blank | 33 | Wall calendar tears from goal 1 to goal 600, same date |
 | 34 | Hat-trick as a recipe card | 35 | A season as a train line that closes before the final |
 | 36 | Court case, lost finals against trophies, gavel verdict | 37 | Passport, ten stamps for ten trophies in ten countries |
-| 38 | Career as a TV weather forecast on a map | 39 | Barber-shop quiz, guess the year by his hair |
+| 38 | Career as a TV weather forecast over a satellite flight, space to stadium | 39 | Barber-shop quiz, guess the year by his hair |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
+
+## Real Earth instead of a drawn map
+
+The owner asked for the real globe, so use satellite pictures for any map or place. `tools/earth_data.py <place>` fetches Sentinel-2 city photos (10 m) and the 2020 cloud-free mosaic from AWS open data; `tools/earth_fly.py` renders a flight from space to each city as the clip `earth38`. For a new reel, change the places, beats and output name at the top of both files. The globe is NASA Blue Marble from Commons, 3840 px wide, saved as `out/earth/land.jpg` and `cloud8.jpg`. Do not use Google Earth captures: the site is blocked here and has its own terms. Credit in the caption: "NASA Blue Marble. Contains modified Copernicus Sentinel data (years)."
 
 ## The owner's clips
 
