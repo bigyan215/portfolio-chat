@@ -28,7 +28,7 @@ Script paths below are relative to this skill's folder.
 
 1. **Idea.** One idea per video that can be said in a sentence, with its own visual world. Check the list of used ideas in `references/reels.md`; the owner asked for each reel to be unique, so a new number on an old design does not count.
 2. **Facts.** Verify every number, date and quote shown on screen. Prefer the club, FIFA, UEFA or a match report over fan sites, and find two sources for anything surprising. Career totals go stale: search again for today's figure and write "as of <month year>" in the caption. If sources disagree, change the line so it does not depend on the number.
-3. **Music.** `python3 scripts/music_search.py --feel "driving,epic" --used <engine>/music/tracks.json`. Pick by mood for this idea, not whatever is first, and avoid tracks already used.
+3. **Music.** Use our own music by default: Facebook muted the owner's reels, because its scanner matches even free licensed tracks (Kevin MacLeod's are re-registered by strangers) and a credit line does not stop that. Add the reel to `SONG` and `NEW` in `music/own.py` (style, scale, key, drop beat, tempo), then `python3 music/own.py <id>`. `scripts/music_search.py` finds licensed tracks if the owner asks for one; say then that it can be muted.
 4. **Pictures.** Use the owner's files first, then Wikimedia Commons through `scripts/commons.py`, which records the author and licence with every download. Make a contact sheet (`scripts/sheet.py`) and look at the photos before choosing.
 5. **Build.** Follow the format's reference file.
 6. **Look.** Check a contact sheet of stills before rendering, and a second one taken from the finished MP4 (`scripts/sheet.py out.jpg video.mp4`). Look for covered faces, clipped or overlapping text, empty frames and misspelt names.
@@ -38,7 +38,7 @@ Script paths below are relative to this skill's folder.
 
 ## Rules that protect the page
 
-- **Rights.** Kevin MacLeod music and Commons photos are safe when credited. Match footage, press photos and commercial songs can be muted, blocked or removed by Instagram. Use them when the owner supplies them, but say which videos carry the risk and offer one without. For a commercial song, give the start time so the owner can mute the reel and add the song from Instagram's library.
+- **Rights.** Our own music and credited Commons photos are safest. Kevin MacLeod music is legal when credited but Facebook may still mute it. Match footage, press photos and commercial songs can be muted, blocked or removed by Instagram. Use them when the owner supplies them, but say which videos carry the risk and offer one without. For a commercial song, give the start time so the owner can mute the reel and add the song from Instagram's library.
 - **Real people.** Show real photos as they are: crop, colour, cut-out and movement are fine. Do not generate or alter a person's face, body or actions, and do not make a real person's voice say something. Relatives and other private people appear as drawn silhouettes. Label drawings "Illustration" where they could be taken for a real scene.
 - **Dates and places.** If a photo is from another match than the narration, label it with its true date.
 - **Finished reels stay as they are.** The owner asked for this. Make a new file rather than re-rendering an old one, unless they ask for a change.

@@ -1,5 +1,6 @@
 """python3 bio/mix.py -> out/bio/mix.wav: narration, the score timed so its peak meets "Champion of the world", and light original effects."""
-import json,subprocess,wave,pathlib,numpy as np
+import json,subprocess,sys,wave,pathlib,numpy as np
+OWN=sys.argv[1:]==["own"]   # "own": our own score from music/own_bio.py, written to mix-own.wav
 D=pathlib.Path(__file__).parent;B=D.parent/"out/bio";SR=48000;p=json.loads(subprocess.check_output(["node",str(D/"plan.js")]));at=p["at"];N=int(p["end"]*SR);info=json.loads((B/"info.json").read_text())
 def load(f):return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(f),"-ac","2","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(float)
 def env(x,n):return np.convolve(x,np.ones(n)/n,"same")
@@ -7,7 +8,7 @@ vo=np.zeros((N,2));talk=np.zeros(N//480+1)
 for l in p["L"]:
     v=load(B/"vo"/(l["id"]+".wav"));i=int(l["a"]*SR);vo[i:i+len(v)]+=v[:N-i];talk[i//480:(i+len(v))//480]=1
 m=np.abs(vo[:,0])>.02;vo*=10**(-17/20)/np.sqrt(np.mean(vo[m,0]**2))
-PEAK=161.0;off=int((PEAK-at["champion-0"])*SR);mu=load(B/"music.mp3");x=mu[off:off+N];x=np.pad(x,((0,N-len(x)),(0,0)))
+PEAK=161.0;off=int((PEAK-at["champion-0"])*SR);mu=load(B/("own.wav" if OWN else "music.mp3"));off=0 if OWN else off;x=mu[off:off+N];x=np.pad(x,((0,N-len(x)),(0,0)))
 # even out the score's very wide range by about half, then set it under or beside the voice
 e=env(np.array([np.sqrt(np.mean(x[i*480:(i+1)*480]**2)+1e-9) for i in range(N//480+1)]),500);lv=20*np.log10(e+1e-5);g=(-24-lv)*.7
 k=np.exp(-np.linspace(-3,3,90)**2);k/=k.sum();t=np.convolve(np.pad(talk,45,"edge"),k,"same")[45:-45][:len(g)]
@@ -29,7 +30,7 @@ for i in range(3):add(thump(),at["pain-4"]-.1+i*.95,.22);add(thump(),at["pain-4"
 add(thump(),at["pain-3"]+1.0,.6);[add(thump(),at["end-1"]-.2+i/1.5,.22) for i in range(1,5)]
 for i in range(4):add(boom(300,.12,40),at["qatar-2"]+.35+i*.4,.12)
 y=vo+mus+fx;f=int(2*SR);y[-f:]*=np.linspace(1,0,f)[:,None]**1.3;y=np.tanh(y*1.1);y*=.8/np.abs(y).max()
-with wave.open(str(B/"mix.wav"),"wb") as w:w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y*32767).astype("<i2").tobytes())
+with wave.open(str(B/("mix-own.wav" if OWN else "mix.wav")),"wb") as w:w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y*32767).astype("<i2").tobytes())
 db=lambda v:20*np.log10(np.sqrt(np.mean(v**2))+1e-9)
 for l in p["L"]:
     s=slice(int(l["a"]*SR),int((l["a"]+l["d"])*SR));print(l["id"],"voice over music dB",round(db(vo[s])-db(mus[s]+fx[s]),1),end=" | ")

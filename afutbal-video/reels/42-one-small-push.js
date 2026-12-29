@@ -1,0 +1,29 @@
+// Growing dominoes: a grandmother's few words tip the first small one, the last one is the World Cup.
+(()=>{const id='42-one-small-push',HH=[260,330,420,530,670,840,1080],WW=HH.map(h=>h*.66),GAP=HH.map(h=>h*.27),X=[];HH.forEach((h,i)=>X.push(i?X[i-1]+WW[i-1]+GAP[i-1]:0));
+const F=[10,16,22,28,34,39.4],AT=[4.4,11,17,23,29,35,40],END=48,TH=.29;
+const C=[['She tells the coach:','"Put him on."'],["He joins Newell's",'His home club in Rosario'],['He stops growing','A hormone problem, found at ten'],['Barcelona call him','He is 13, far from home'],['A contract on a napkin','14 December 2000'],['His first Barcelona goal','1 May 2005, aged 17'],['Champion of the world','18 December 2022']];
+const PH=[null,['newells',330,330,600],null,['smile',368,430,700],null,['m2005',430,470,720],['kiss',368,430,700]];
+const person=(x,y,h,c,dress)=>{g.fillStyle=c;g.beginPath();g.arc(x,y-h*.88,h*.115,0,7);g.fill();if(dress){g.beginPath();g.arc(x+h*.07,y-h*.97,h*.06,0,7);g.fill();g.beginPath();g.moveTo(x-h*.1,y-h*.75);g.quadraticCurveTo(x,y-h*.82,x+h*.1,y-h*.75);g.lineTo(x+h*.2,y-h*.16);g.lineTo(x-h*.2,y-h*.16);g.fill();g.fillRect(x-h*.09,y-h*.17,h*.06,h*.17);g.fillRect(x+h*.03,y-h*.17,h*.06,h*.17)}
+  else{g.beginPath();g.roundRect(x-h*.13,y-h*.76,h*.26,h*.4,h*.07);g.fill();g.fillRect(x-h*.11,y-h*.4,h*.09,h*.4);g.fillRect(x+h*.02,y-h*.4,h*.09,h*.4)}};
+const face=(i,w,h)=>{const u=w/100,gold=i===6;g.fillStyle=gold?GOLD:WHITE;g.beginPath();g.roundRect(0,-h,w,h,w*.07);g.fill();const m=w*.045,W1=w-2*m,H1=h-2*m;g.save();g.beginPath();g.roundRect(m,-h+m,W1,H1,w*.05);g.clip();
+  if(PH[i]){const [k,cx,cy,cw]=PH[i];cam(IMG[k],cx,cy,W1/cw,m,-h+m,W1,H1)}
+  else if(i===0){const G=g.createLinearGradient(0,-h,0,0);G.addColorStop(0,'#f6b45c');G.addColorStop(.7,'#e9785a');G.addColorStop(1,'#8c3d4f');g.fillStyle=G;g.fillRect(0,-h,w,h);g.fillStyle='rgba(255,240,200,.85)';g.beginPath();g.arc(w*.5,-h*.56,w*.2,0,7);g.fill();g.fillStyle='#3a1c2c';g.fillRect(0,-h*.13,w,h*.13);person(w*.38,-h*.12,h*.52,'#3a1c2c',1);person(w*.68,-h*.12,h*.3,'#3a1c2c');g.strokeStyle='#3a1c2c';g.lineWidth=u*3.4;g.beginPath();g.moveTo(w*.44,-h*.43);g.lineTo(w*.64,-h*.3);g.stroke();ball(w*.86,-h*.105,u*5,0,WHITE,'#3a1c2c')}
+  else if(i===2){g.fillStyle='#dcecf7';g.fillRect(0,-h,w,h);g.fillStyle='#24406f';for(let k=0;k<15;k++){const y=-h*.1-k*h*.055;g.fillRect(w*.12,y,w*(k%5?.09:.17),u*1.3)}g.fillRect(w*.11,-h*.9,u*1.6,h*.82);person(w*.62,-h*.09,h*.42,'#24406f');g.strokeStyle=RED;g.lineWidth=u*2;g.setLineDash([u*4,u*3]);g.beginPath();g.moveTo(w*.12,-h*.52);g.lineTo(w*.92,-h*.52);g.stroke();g.setLineDash([])}
+  else{g.fillStyle='#6d4a34';g.fillRect(0,-h,w,h);g.save();g.translate(w*.5,-h*.5);g.rotate(-.06);g.fillStyle='#fffdf6';g.fillRect(-w*.4,-h*.33,w*.8,h*.66);g.strokeStyle='#dfe6ee';g.lineWidth=u;g.strokeRect(-w*.36,-h*.3,w*.72,h*.6);[['14 December 2000',9.5,-.16],['Lionel',19,-.02],['Messi',19,.1],['C. Rexach',10,.23]].forEach(([s,z,y])=>T(s,0,h*y,u*z,'#24406f',{f:'Hand',w:700,max:w*.7}));g.restore()}
+  g.restore();if(PH[i]===null&&i!==4){T('Illustration',w*.5,-u*8,u*5.2,i?'#24406f':'rgba(255,255,255,.85)',{f:'Int',w:500})}};
+const ang=(b,i)=>{if(i===6){const q=b-40.1;return q>0&&q<3?.035*Math.sin(q*9)*Math.exp(-q*1.8):0}const t=b-F[i];if(t<=0)return 0;const hit=.95;return t<hit?TH*Math.pow(t/hit,2.4):TH+.10*out(P(t,hit,1.2))};
+const view=i=>{const s=690/HH[i];return [X[i]+WW[i]*.5+(i<6?GAP[i]*.7:0),s]},ALL=[(X[6]+WW[6])/2,1000/(X[6]+WW[6]+90)];
+REELS[id]={title:'One small push',full:1,imgs:{newells:'album/newells.jpg',smile:'album/smile.jpg',m2005:'bio/img/m2005.jpg',kiss:'album/kiss.jpg'},hits:[...F.map((f,i)=>[f+.85,i===5?'goal':'thud']),[END,'whoosh']],
+draw(b){const G0=g.createLinearGradient(0,-70,0,1400);G0.addColorStop(0,'#0a1b38');G0.addColorStop(1,'#1d4279');g.fillStyle=G0;g.fillRect(0,-70,W,H);
+  let v=ALL.slice();const seq=[[3.4,0],...AT.slice(1).map((a,i)=>[a-.6,i+1])];for(const [a,i] of seq){const p=io(P(b,a,1.5)),n=view(i);v=[lerp(v[0],n[0],p),Math.exp(lerp(Math.log(v[1]),Math.log(n[1]),p))]}
+  {const p=io(P(b,END-.4,2)),q=io(P(b,51,2.2)),n=view(0);v=[lerp(v[0],ALL[0],p),Math.exp(lerp(Math.log(v[1]),Math.log(ALL[1]),p))];v=[lerp(v[0],n[0],q),Math.exp(lerp(Math.log(v[1]),Math.log(n[1]),q))]}
+  const Y=1330;g.fillStyle='#071225';g.fillRect(0,Y,W,H);g.fillStyle='rgba(116,170,222,.5)';g.fillRect(0,Y,W,4);
+  if(b>40&&b<END+1){const k=P(b,40,.8)*(1-P(b,END,1)),R=g.createRadialGradient(540,Y-350,0,540,Y-350,800);R.addColorStop(0,`rgba(233,185,46,${.5*k})`);R.addColorStop(1,'rgba(233,185,46,0)');g.fillStyle=R;g.fillRect(0,-70,W,Y+70)}
+  g.save();g.translate(540-v[0]*v[1],Y);g.scale(v[1],v[1]);for(let i=0;i<7;i++){const sx=540+(X[i]-v[0])*v[1];if(sx>1500||sx+WW[i]*v[1]*2.2<-300)continue;const a=ang(b,i);g.save();g.translate(X[i]+WW[i],0);g.rotate(a);g.translate(-WW[i],0);g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=30;g.shadowOffsetX=8;face(i,WW[i],HH[i]);g.restore()}
+  // the finger that gives the first push
+  if(b>8.6&&b<11.5){const p=b<10?out(P(b,8.6,1.3)):1-inn(P(b,10.3,1)),x=X[0]-140+130*p;g.fillStyle='#f0c9a4';g.beginPath();g.roundRect(x-240,-HH[0]*.86,240,44,22);g.fill();g.fillStyle='#ffe3cb';g.beginPath();g.roundRect(x-34,-HH[0]*.86+6,30,24,11);g.fill()}
+  g.restore();
+  hook(b,['One small push','changed football.'],'Watch the first domino',4.2,{y:330,size:112});
+  C.forEach((c,i)=>{const a=AT[i]+(i?.3:.2),e=i<6?AT[i+1]-.7:END-.3;rise(b,a,c[0],540,300,i===6?100:96,i===6?GOLD:WHITE,{end:e});rise(b,a+.4,c[1],540,405,62,i===6?WHITE:GOLD,{end:e,w:700})});
+  if(b>=END){rise(b,48.8,'It all began here.',540,270,104,WHITE,{end:56.3});rise(b,52.2,'Celia died in 1998.',540,385,64,SKY,{w:700,end:56.3});rise(b,53,'He still points to the sky for her.',540,465,58,GOLD,{w:700,end:56.3})}
+  flash(b,40.2,.5);stripe();outro(b,['Who gave you','your first push?'],'Tag them',NAVY,'circle')}};})();

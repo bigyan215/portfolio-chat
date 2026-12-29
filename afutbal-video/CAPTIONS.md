@@ -1,6 +1,6 @@
 # Captions
 
-Keep the music line: it is the condition of the free licence.
+The versions in `out/own-music/` use our own music: replace the music line with "🎵 Original music by AFutbal". The older versions need their music line, it is the condition of the free licence.
 Goal and trophy totals are as of December 2026.
 
 ## 01-13-touches
@@ -386,6 +386,40 @@ Which day was his best? Give us the number 👇
 📷 2005 photo: Josep Tomàs (CC BY-SA 4.0). 2014 photo: Danilo Borges/copa2014.gov.br (CC BY 3.0 br). Both via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
 
 🎵 "Newer Wave" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 42-one-small-push
+
+"Put him on." A grandmother says three words, and football changes. 🧡
+
+Who gave you your first push? Tag them 👇
+
+#Messi #Newells #Barcelona #Argentina #AFutbal
+
+📷 2005 photo: Josep Tomàs (CC BY-SA 4.0), via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal
+
+## 43-the-bill
+
+Messi asks for the bill. 🧾 Total: priceless.
+
+What is missing? 👇 (Main titles only, as of December 2026)
+
+#Messi #GOAT #WorldCup #Barcelona #AFutbal
+
+🎵 Original music by AFutbal
+
+## 44-going-up
+
+Going up? 🛗 Every floor is a shirt number.
+
+Which floor is home: 30, 19 or 10? 👇
+
+#Messi #Barcelona #InterMiami #Argentina #AFutbal
+
+📷 Wikimedia Commons, cropped: Josep Tomàs, Liondartois, Bryan Berlin (CC BY-SA 4.0); Darz Mol (CC BY-SA 2.5 es). Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal
 
 # Messi's 40th birthday: post on Thursday 24 June 2027
 

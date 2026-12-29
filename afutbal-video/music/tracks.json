@@ -404,5 +404,35 @@
   "seconds": 34.9,
   "beat_confidence": 10.2,
   "credit": "\"Newer Wave\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "42-one-small-push": {
+  "title": "Original music",
+  "file": "own/42-one-small-push.wav",
+  "url": "",
+  "bpm": 100.0,
+  "start": 0.0,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "43-the-bill": {
+  "title": "Original music",
+  "file": "own/43-the-bill.wav",
+  "url": "",
+  "bpm": 112.0,
+  "start": 0.0,
+  "seconds": 34.29,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "44-going-up": {
+  "title": "Original music",
+  "file": "own/44-going-up.wav",
+  "url": "",
+  "bpm": 118.0,
+  "start": 0.0,
+  "seconds": 32.54,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

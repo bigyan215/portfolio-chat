@@ -1,9 +1,9 @@
 """python3 mix.py <id> <hits.json> <out.wav>: the licensed track cut to 64 beats, plus light original effects on the story beats."""
 import json, subprocess, sys, wave, pathlib
 import numpy as np
-D = pathlib.Path(__file__).parent; rid, hits, out = sys.argv[1:4]
+D = pathlib.Path(__file__).parent; rid, hits, out = sys.argv[1:4]; own = sys.argv[4:]   # 4th argument: our own track from music/own.py instead of the licensed one
 m = json.loads((D / "music/tracks.json").read_text())[rid]; SR = 48000; N = int(m["seconds"] * SR); beat = 60 / m["bpm"]
-raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(m["start"]), "-t", str(m["seconds"]), "-i", str(D / "music" / m["file"]), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+raw = subprocess.run(["ffmpeg", "-v", "error", *([] if own else ["-ss", str(m["start"])]), "-t", str(m["seconds"]), "-i", own[0] if own else str(D / "music" / m["file"]), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
 x = np.frombuffer(raw, np.float32).reshape(-1, 2)[:N].astype(float); x = np.pad(x, ((0, N - len(x)), (0, 0)))
 x *= .17 / np.sqrt(np.mean(x ** 2)); fx = np.zeros((N, 2)); duck = np.ones(N); rng = np.random.default_rng(10)
 T = lambda d: np.arange(int(SR * d)) / SR

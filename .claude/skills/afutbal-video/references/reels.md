@@ -9,7 +9,7 @@ Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 
 ## Steps (run in the engine folder)
 
 1. Copy `assets/reel-template.js` from this skill to `reels/<nn-name>.js` and set the same id inside.
-2. Add `"<nn-name>": ("Track Title", bpm)` to `PICK` in `music/pick.py`, then `python3 music/pick.py <nn-name>`. It downloads the track, finds the exact tempo and strongest 64 beats, and adds it to `music/tracks.json`. A `beat_confidence` below 4 (earlier tracks were 4 to 24) means cuts may miss the beat: choose another track and delete `music/<nn-name>.mp3` first, or the old song is measured again.
+2. Our own music (default): add the reel to `SONG` and `NEW` in `music/own.py`, run it, and skip to step 3. A licensed track instead: add `"<nn-name>": ("Track Title", bpm)` to `PICK` in `music/pick.py`, then `python3 music/pick.py <nn-name>`. It downloads the track, finds the exact tempo and strongest 64 beats, and adds it to `music/tracks.json`. A `beat_confidence` below 4 (earlier tracks were 4 to 24) means cuts may miss the beat: choose another track and delete `music/<nn-name>.mp3` first, or the old song is measured again.
 3. `node stills.js <nn-name>` writes `out/check-<nn-name>.jpg`. Pass beats to look closer: `node stills.js <nn-name> 8 8.5 9`.
 4. `node build.js <nn-name>` writes the MP4, already levelled to -14 LUFS. Give several ids to build three at a time.
 5. The first time on a new machine, tracks of older reels are not there. Only fetch what you build: `python3 music/pick.py <id>`.
@@ -74,6 +74,8 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 36 | Court case, lost finals against trophies, gavel verdict | 37 | Passport, ten stamps for ten trophies in ten countries |
 | 38 | Career as a TV weather forecast over a satellite flight, space to stadium | 39 | Barber-shop quiz, guess the year by his hair |
 | 40 | One tackle, a day counter, the same two men again | 41 | A dot for every day of his life, photos open from their dots |
+| 42 | Growing dominoes, grandmother to World Cup | 43 | Career as a restaurant receipt |
+| 44 | Lift ride, every floor a shirt number | | |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 
