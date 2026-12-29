@@ -434,5 +434,35 @@
   "seconds": 32.54,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "45-lights-on": {
+  "title": "Original music",
+  "file": "own/45-lights-on.wav",
+  "url": "",
+  "bpm": 104.0,
+  "start": 0.0,
+  "seconds": 36.92,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "46-the-empty-chair": {
+  "title": "Original music",
+  "file": "own/46-the-empty-chair.wav",
+  "url": "",
+  "bpm": 100.0,
+  "start": 0.0,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "47-one-line": {
+  "title": "Original music",
+  "file": "own/47-one-line.wav",
+  "url": "",
+  "bpm": 124.0,
+  "start": 0.0,
+  "seconds": 30.97,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

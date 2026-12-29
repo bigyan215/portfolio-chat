@@ -483,3 +483,33 @@ Which page is your favourite? 👇
 📷 Add the photographer or source of each photo if you know it.
 
 🎵 "Happy Birthday to You" (public domain), our own arrangement
+
+## 45-lights-on
+
+Nobody is in the stadium. But the screen is still on. 🏟️
+
+Barcelona made him. Argentina waited for him. Which Messi do you keep? 👇
+
+#Messi #Barcelona #Argentina #Football #AFutbal
+
+🎵 Original music by AFutbal
+
+## 46-the-empty-chair
+
+Rosario, 18 December 2022. One old TV, one final, and nobody can sit down. 🇦🇷
+
+Where were you for this final? 👇
+
+#Messi #Argentina #WorldCup2022 #Rosario #AFutbal
+
+🎵 Original music by AFutbal. The room is a 3D illustration.
+
+## 47-one-line
+
+1987 to 2022, on one white line. ⚽ Watch it all the way to the net.
+
+Which year is your favourite? 👇
+
+#Messi #Barcelona #Argentina #WorldCup2022 #AFutbal
+
+🎵 Original music by AFutbal. 3D animation.

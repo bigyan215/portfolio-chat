@@ -75,7 +75,8 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 38 | Career as a TV weather forecast over a satellite flight, space to stadium | 39 | Barber-shop quiz, guess the year by his hair |
 | 40 | One tackle, a day counter, the same two men again | 41 | A dot for every day of his life, photos open from their dots |
 | 42 | Growing dominoes, grandmother to World Cup | 43 | Career as a restaurant receipt |
-| 44 | Lift ride, every floor a shirt number | | |
+| 44 | Lift ride, every floor a shirt number | 45 | Empty 3D stadium, clips on the big screen, floodlights come on |
+| 46 | 3D living room in Rosario, the 2022 final on an old TV | 47 | 3D ball rolls up a line past eight years into the net |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 
@@ -109,3 +110,11 @@ Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. A
 - Generated pictures (Higgsfield) are for things without people: cake, gift box, empty stadium. Ask for a dark empty area where the headline goes, and for lid and box as separate pieces so they can move. Say in the caption that they were made with AI.
 - Higgsfield results are served from `d8j0ntlcm91z4.cloudfront.net`; the environment must allow that host. In December 2026 a 2k image cost 0.75 credits and a 5 second video 35, so check the balance first.
 - Birthday music: `python3 music/birthday.py` writes a light music-box "Happy Birthday to You" (public domain melody, our own arrangement) for reels 30 and 32, and puts its last line on the end of 31. Run it after `pick.py`. The line "happy birthday to you" starts on beat 48, so put the big moment there.
+
+## Realistic 3D (free, no Higgsfield credits)
+
+`pip install bpy` gives Blender without a window; rendering is on the processor. `three/kit.py` has the building blocks (football, boxes, text, lights, camera, depth).
+
+- **A place with a screen** (`stadium.py`, `room.py`): each light is rendered once as its own still, then `comp.py` plays the owner's clips on the screen, tints the room with their colour, mixes the lights over time and pushes the camera using the depth. About a minute per still, then four minutes per reel. Try frames first: `python3 three/comp.py <id> stills x.jpg 1 10 20`. Keep camera moves small (under a tenth of the distance to the nearest object) or edges tear; render another view for a bigger move.
+- **A moving scene** (`roll.py`): every frame is rendered, about 4 s each at half size. Preview every 48th frame at scale .2 before the full run. Build with `FPS=24 node build.js 47`; a clip's seconds are then frame number / 30.
+- Real people only appear as real footage on a screen. Do not model or generate them. Label an invented room "Illustration".

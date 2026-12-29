@@ -1,6 +1,6 @@
 // node build.js <id-prefix | all>  -> out/<id>.mp4   (run music/pick.py first)
 const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path');
-const D=__dirname,O=path.join(D,'out'),FPS=30,tracks=JSON.parse(fs.readFileSync(D+'/music/tracks.json'));
+const D=__dirname,O=path.join(D,'out'),FPS=+process.env.FPS||30,tracks=JSON.parse(fs.readFileSync(D+'/music/tracks.json'));
 async function make(b,id){const tr=tracks[id],N=Math.floor(tr.seconds*FPS),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(id,e);process.exit(1)});
   await p.goto('file://'+D+'/reels.html');await require('./photos.js')(p);await require('./clips.js')(p);await p.addScriptTag({path:`${D}/reels/${id}.js`});
   const hits=await p.evaluate(async id=>{await Promise.all(['800 50px Mont','600 50px Int','600 50px Hand','600 50px Mono'].map(f=>document.fonts.load(f)));return REELS[id].hits},id);

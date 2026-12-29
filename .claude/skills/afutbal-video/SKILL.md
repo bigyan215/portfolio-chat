@@ -12,6 +12,7 @@ The page owner wants finished MP4s they can post, not plans. Work through the st
 | Ask | Format | Read |
 |---|---|---|
 | reel, short, edit, "make more", viral | 30-40 s, 64 beats, cut to music | `references/reels.md` |
+| realistic, 3D, animation | a real-looking 3D place playing the owner's clips, or an animated scene | `references/reels.md`, last section |
 | biography, life story, documentary | narrated, 90 s to 3 min, real photos and places | `references/biography.md` |
 
 For either, use `references/sources.md` before researching (facts already checked, with links, and which ones are disputed) and `references/lessons.md` before the first render (mistakes that already cost time).
