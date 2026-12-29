@@ -314,5 +314,35 @@
   "seconds": 34.29,
   "beat_confidence": null,
   "credit": "Music: \"Happy Birthday to You\" (public domain), arranged by AFutbal"
+ },
+ "33-goal-600": {
+  "title": "Long Time Coming",
+  "file": "33-goal-600.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Time%20Coming.mp3",
+  "bpm": 120.0,
+  "start": 218.429,
+  "seconds": 32.0,
+  "beat_confidence": 4.5,
+  "credit": "\"Long Time Coming\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "34-hat-trick-recipe": {
+  "title": "Electro Cabello",
+  "file": "34-hat-trick-recipe.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Electro%20Cabello.mp3",
+  "bpm": 116.98,
+  "start": 87.709,
+  "seconds": 32.83,
+  "beat_confidence": 8.5,
+  "credit": "\"Electro Cabello\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "35-next-stop-madrid": {
+  "title": "Iron Horse",
+  "file": "35-next-stop-madrid.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Iron%20Horse.mp3",
+  "bpm": 111.06,
+  "start": 32.561,
+  "seconds": 34.58,
+  "beat_confidence": 5.5,
+  "credit": "\"Iron Horse\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
  }
 }

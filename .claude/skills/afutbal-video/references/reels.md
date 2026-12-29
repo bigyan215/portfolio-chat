@@ -69,9 +69,10 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 13 | Camera tours one photo, five details | 28 | Shirts on a rail, guess the goals |
 | 14 | A trophy weighed and measured | 29 | Narrated biography |
 | 30 | Forty candles, a real photo at each age | 31 | Gift boxes: he already has them all |
-| 32 | Family photo album, pages turning, last page blank | | |
+| 32 | Family photo album, pages turning, last page blank | 33 | Wall calendar tears from goal 1 to goal 600, same date |
+| 34 | Hat-trick as a recipe card | 35 | A season as a train line that closes before the final |
 
-Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a train line map, a recipe card, a courtroom verdict.
+Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a courtroom verdict.
 
 ## The owner's clips
 
@@ -87,6 +88,7 @@ Unused directions: a passport stamped per country, a chess board, a phone call l
 | barca | Barcelona | 1.8-4.9 and 45-47 celebration, 82-86 cup final run |
 | qatar | 2022 World Cup | 91-92 v Mexico, 476-483 trophy. Low quality, another editor's mark: show small |
 | runs, crowd | 2026 dribbles, fans | all |
+| camp19 | FC Barcelona's own video, home Champions League goals 2018-19. 688x384: show it full width at 16:9 with the club badge, never cropped to full height | PSV 0-38.6, Inter 39-54, Tottenham 55-71, Lyon 72-125 (Panenka 75.7-81.8), Man United 126-157, Liverpool 158-192.8 (face 178.2-179.9, free kick 182.4-188.8) |
 
 Headlights (owner's song, commercial): 100 bpm, drops at 52.29 s and 109.89 s. Already used from 37.89, 85.89, 95.49 and 117.09 s. Use it for some reels, not all.
 

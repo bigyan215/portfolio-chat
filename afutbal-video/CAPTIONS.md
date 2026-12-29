@@ -279,6 +279,44 @@ What is your first Messi memory? Tell us below. 👇
 
 Narration: computer voice.
 
+## 33-goal-600
+
+1 May 2005: goal 1. 1 May 2019: goal 600. 🗓️
+
+Fourteen years to the day, and he chose this free kick for it.
+
+Is this his best free kick? 👇
+
+#Messi #Barcelona #ChampionsLeague #FreeKick #AFutbal
+
+🎥 Footage: FC Barcelona
+
+🎵 "Long Time Coming" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 34-hat-trick-recipe
+
+How to cook a hat-trick, by Leo Messi. 👨‍🍳
+
+Barcelona 4-0 PSV, 18 September 2018. Which goal tastes best: 1, 2 or 3? 👇
+
+#Messi #Barcelona #HatTrick #ChampionsLeague #AFutbal
+
+🎥 Footage: FC Barcelona
+
+🎵 "Electro Cabello" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 35-next-stop-madrid
+
+Six home games. 18 goals. One wrong stop. 🚆
+
+Barcelona's 2018-19 Champions League, and the final they never reached. What went wrong at Anfield? 👇
+
+#Messi #Barcelona #ChampionsLeague #Anfield #AFutbal
+
+🎥 Footage: FC Barcelona
+
+🎵 "Iron Horse" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
 # Messi's 40th birthday: post on Thursday 24 June 2027
 
 Check the news that week before posting: his club, his fitness, anything that changes the mood.
