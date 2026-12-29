@@ -325,6 +325,8 @@ Barcelona's 2018-19 Champions League, and the final they never reached. What wen
 
 #Messi #Argentina #WorldCup #CopaAmerica #AFutbal
 
+📷 2014 photo: Agência Brasil (CC BY 3.0 BR), via Wikimedia Commons, cropped.
+
 🎵 "Spy Groove" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 
 ## 37-ten-stamps
