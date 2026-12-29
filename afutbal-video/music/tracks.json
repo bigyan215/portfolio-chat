@@ -344,5 +344,45 @@
   "seconds": 34.58,
   "beat_confidence": 5.5,
   "credit": "\"Iron Horse\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "36-messi-on-trial": {
+  "title": "Spy Groove",
+  "file": "36-messi-on-trial.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spy%20Groove.mp3",
+  "bpm": 115.0,
+  "start": 106.976,
+  "seconds": 33.39,
+  "beat_confidence": 5.5,
+  "credit": "\"Spy Groove\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "37-ten-stamps": {
+  "title": "Loopster",
+  "file": "37-ten-stamps.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Loopster.mp3",
+  "bpm": 108.02,
+  "start": 60.01,
+  "seconds": 35.55,
+  "beat_confidence": 7.4,
+  "credit": "\"Loopster\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "38-weather-forecast": {
+  "title": "Radio Martini",
+  "file": "38-weather-forecast.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Radio%20Martini.mp3",
+  "bpm": 118.0,
+  "start": 92.047,
+  "seconds": 32.54,
+  "beat_confidence": 9.2,
+  "credit": "\"Radio Martini\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
+ },
+ "39-guess-the-hair": {
+  "title": "Hand Trolley",
+  "file": "39-guess-the-hair.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hand%20Trolley.mp3",
+  "bpm": 105.02,
+  "start": 56.034,
+  "seconds": 36.56,
+  "beat_confidence": 6.5,
+  "credit": "\"Hand Trolley\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/"
  }
 }

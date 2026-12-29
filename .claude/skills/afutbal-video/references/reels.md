@@ -71,8 +71,10 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 30 | Forty candles, a real photo at each age | 31 | Gift boxes: he already has them all |
 | 32 | Family photo album, pages turning, last page blank | 33 | Wall calendar tears from goal 1 to goal 600, same date |
 | 34 | Hat-trick as a recipe card | 35 | A season as a train line that closes before the final |
+| 36 | Court case, lost finals against trophies, gavel verdict | 37 | Passport, ten stamps for ten trophies in ten countries |
+| 38 | Career as a TV weather forecast on a map | 39 | Barber-shop quiz, guess the year by his hair |
 
-Unused directions: a passport stamped per country, a chess board, a phone call log, a vinyl record of a season, a weather forecast, a courtroom verdict.
+Unused directions: a chess board, a phone call log, a vinyl record of a season.
 
 ## The owner's clips
 

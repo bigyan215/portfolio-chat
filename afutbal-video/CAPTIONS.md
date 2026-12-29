@@ -317,6 +317,50 @@ Barcelona's 2018-19 Champions League, and the final they never reached. What wen
 
 🎵 "Iron Horse" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 
+## 36-messi-on-trial
+
+"He never did it for Argentina." The court has heard the evidence. ⚖️
+
+208 games, 126 goals and one World Cup later (final totals, October 2026), what is your verdict? 👇
+
+#Messi #Argentina #WorldCup #CopaAmerica #AFutbal
+
+🎵 "Spy Groove" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 37-ten-stamps
+
+10 trophies in 10 different countries. 🛂
+
+Which stamp is the best one? Name the city 👇
+
+#Messi #Argentina #Barcelona #WorldCup #AFutbal
+
+🎵 "Loopster" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 38-weather-forecast
+
+Messi's career, as a weather forecast. ☀️⛈️🌧️🔥🎉
+
+What is your forecast for 2027? 👇
+
+#Messi #Barcelona #Argentina #InterMiami #AFutbal
+
+🗺️ Map: Natural Earth
+
+🎵 "Radio Martini" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
+## 39-guess-the-hair
+
+5 haircuts, 5 years. How many did you get? 💈
+
+Post your score out of 5 👇
+
+#Messi #FootballQuiz #Barcelona #Argentina #AFutbal
+
+📷 2005 photo: Josep Tomàs (CC BY-SA 4.0). 2018 photo: Кирилл Венедиктов (CC BY-SA 3.0). Both via Wikimedia Commons, cropped.
+
+🎵 "Hand Trolley" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
+
 # Messi's 40th birthday: post on Thursday 24 June 2027
 
 Check the news that week before posting: his club, his fitness, anything that changes the mood.
