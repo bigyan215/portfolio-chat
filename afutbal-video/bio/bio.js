@@ -59,21 +59,22 @@ function sparks(t,a,n=90){const q=t-a;if(q<0)return;for(let i=0;i<n;i++){const d
 // ---------- the shots: [start, draw(progress, t, start, end), {place, date, k: photo key for the credit, tr: how it arrives}]
 const S=[
  [0,(p,t)=>{photo('e26c',p,{f:[.5,.27,.5,.24],z:[1.02,1.3],y:.34,cut:1,dark:.25})},{k:'e26c'}],
- [I('mute-1',-.1),(p,t)=>{photo('m2005',p,{f:[.42,.12,.42,.1],z:[2.1,2.35],y:.36,bw:1,cut:1,dark:.3})},{k:'m2005',tr:'fade'}],
+ [I('mute-1',-.1),(p,t)=>photo('u_smile',p,{f:[.44,.33,.44,.31],z:[1.02,1.16],y:.4,bw:1}),{tr:'fade'}],
  [I('mute-2',-.1),(p,t,a)=>clip('dallas',8,t-a),{tr:'flash'}],
  [I('mute-2',.5),(p)=>photo('poy',p,{f:[.45,.3],z:[1.05,1.15],cut:1,drop:120}),{k:'poy',tr:'whip'}],
  [I('mute-2',1.1),(p)=>photo('f14b',p,{f:[.58,.5],z:[1.3,1.5],cut:1}),{k:'f14b',tr:'whip'}],
- [I('mute-2',1.7),(p)=>photo('team',p,{f:[.49,.35],z:[1.02,1.12]}),{tr:'whip'}],
+ [I('mute-2',1.7),(p)=>photo('u_kiss',p,{f:[.5,.35],z:[1.02,1.12]}),{tr:'whip'}],
  [I('mute-2',2.55),(p,t,a,b)=>{dusk(p,{dark:.15});person('boy',540,1325,330,null);const u=((t-a)*1.5)%1;ball(610,1300-Math.sin(u*Math.PI)*150,24,t*5,'#050b16','#e6a35a');
    sec(t,a+.15,'LIONEL MESSI',540,470,118,WHITE,{end:b,max:960});sec(t,a+.4,'The boy who didn’t speak',540,560,62,GOLD,{end:b,w:700});sec(t,a+.6,'1987 – today',540,640,46,WHITE,{end:b,w:600})},{k:'sunset',tr:'fade'}],
  [I('rosario-0',-.35),(p,t,a)=>{map.t=t;const e=io(seg(t,a+.1,3.4)),q=map([-20,15],CITY.Rosario,1.9,15,e,{lab:0,hot:['ar'],dots:[['Rosario',seg(t,a+1,1)]],y:860});cityName(t,a+1.7,'Rosario','Argentina · 24 June 1987',540,640)},{tr:'fade'}],
- [I('rosario-1',-.1),(p)=>photo('rosario',p,{f:[.36,.5,.6,.5],z:[1,1.05],lin:1}),{k:'rosario',place:'Rosario, Argentina',date:'on the Paraná river',tr:'fade'}],
+ [I('rosario-1',-.1),(p)=>photo('u_baby',p,{f:[.52,.42,.52,.38],z:[1.02,1.12]}),{place:'Baby Leo',date:'Rosario, Argentina',tr:'fade'}],
  [I('rosario-2',-.1),(p)=>photo('casa3',p,{f:[.33,.45,.5,.45],z:[1.04,1.12],lin:1}),{k:'casa3',place:'His childhood home',date:'Las Heras, Rosario',tr:'fade'}],
- [I('grandma-0',-.15),(p)=>photo('casa1',p,{f:[.28,.6,.31,.6],z:[1,1.07],y:.5}),{k:'casa1',place:'His street today',date:'“LEO” and “10” painted on the kerb',tr:'whip'}],
+ [I('grandma-0',-.15),(p)=>photo('u_orange',p,{f:[.55,.4,.55,.45],z:[1.02,1.12]}),{place:'Leo and the ball',date:'Rosario',tr:'whip'}],
  [I('grandma-1',-.15),(p,t,a)=>{dusk(p);const x=lerp(330,560,p),w=t*5.2;person('gran',x,1330,430,w,{hand:[.3,-.47]});person('boy',x+170,1330,285,w*1.25,{flip:1,hand:[.143,-.71]});ball(x+300+p*30,1306,24,t*6,'#050b16','#e6a35a')},{k:'sunset',place:'With grandmother Celia',date:'Illustration',tr:'fade'}],
  [I('grandma-2',-.05),(p,t)=>{dusk(lerp(.6,1,p),{dark:.12+.25*p});const f=1-ease(seg(p,.12,.6));person('gran',560,1330,430,null,{al:f,hand:[.3,-.47]});person('boy',730,1330,285,null,f>.5?{flip:1,hand:[.143,-.71]}:{flip:1});ball(890,1306,24,2,'#050b16','#e6a35a')},{k:'sunset',place:'With grandmother Celia',date:'Illustration'}],
  [I('grandma-3',-.25),(p,t)=>photo('nga2',p,{f:[.46,.42,.44,.34],z:[1.02,1.22],y:.42}),{k:'nga2',place:'Looking up, after a goal',date:'World Cup, June 2018',tr:'fade'}],
- [I('newells-0',-.15),(p,t,a)=>{photo('newells87',p,{f:[.35,.5,.6,.5],z:[1,1.06],lin:1,dark:.25});count(t,a+1.6,2,500,540,800,330,WHITE);sec(t,a+1.4,'almost',540,520,70,GOLD,{w:700});sec(t,a+2,'goals in six years',540,900,64,WHITE,{w:700})},{k:'newells87',place:'Newell’s Old Boys stadium',date:'photographed in 1987, the year he was born',tr:'whip'}],
+ [I('newells-0',-.15),(p)=>photo('u_newells',p,{f:[.47,.42],z:[1.02,1.1]}),{place:'Newell’s Old Boys',date:'Rosario',tr:'whip'}],
+ [I('newells-0',1.5),(p,t,a)=>{photo('newells87',p,{f:[.35,.5,.6,.5],z:[1,1.06],lin:1,dark:.25});count(t,a+.1,1.8,500,540,800,330,WHITE);sec(t,a+.05,'almost',540,520,70,GOLD,{w:700});sec(t,a+.4,'goals in six years',540,900,64,WHITE,{w:700})},{k:'newells87',place:'Newell’s Old Boys stadium',date:'photographed in 1987, the year he was born',tr:'fade'}],
  [I('newells-1',-.1),(p,t,a)=>{photo('newells',lerp(0,.5,p),{f:[.7,.5],z:[1.02,1.2],dark:.72});card(t,a+.2,null,['He is ten.'],{y:720,s:150})},{k:'newells',place:'Newell’s Old Boys, Rosario',date:'photo: 2017',tr:'fade'}],
  [I('newells-2',-.1),(p,t,a)=>{photo('newells',lerp(.5,.8,p),{f:[.7,.5],z:[1.02,1.2],dark:.72});const y=1180;[-1,0,1,2].forEach((i,n)=>{const me=i===0,x=270+n*180,h=me?300:430+rnd(n+3)*26;person('boy',x,y,h*ease(seg(t,a+.1+n*.1,.5)),null,{c:me?GOLD:'#7f9cc0'})});
    const q=seg(t,a+.9,.6);if(q>0){g.strokeStyle=WHITE;g.lineWidth=5;g.setLineDash([16,14]);g.beginPath();g.moveTo(180,y-455);g.lineTo(180+720*q,y-455);g.stroke();g.setLineDash([])}sec(t,a+.5,'Growth hormone',540,560,88,WHITE);sec(t,a+.7,'deficiency',540,650,88,GOLD)},{k:'newells',place:'The diagnosis',date:'Illustration, not to scale'}],
@@ -85,11 +86,11 @@ const S=[
    ink(t,w-1.2,.9,'14 December 2000',0,-240,100);ink(t,w-.1,.8,'Barcelona will sign',0,-60,100);ink(t,w+.8,.7,'Lionel Messi',0,120,170);ink(t,w+1.6,.5,'C. Rexach',150,300,96);g.restore()},{place:'The napkin contract',date:'Our drawing, not the original',tr:'fade'}],
  [I('home-0',-.2),(p,t,a)=>{map.t=t;map([-20,0],[-34,-10],3.7,3.7,p,{hot:['ar','es'],from:'Barcelona',to:'Rosario',go:io(seg(t,a+.2,2)),y:840});},{tr:'fade'}],
  [I('home-1',-.15),(p,t,a)=>{photo('eixample',p,{f:[.5,.5,.45,.45],z:[1.02,1.16],dark:.35});},{k:'eixample',place:'Barcelona, from above',date:'about 10,000 km from home',tr:'fade'}],
- [I('rise-0',-.35),(p,t)=>photo('poy',p,{f:[.6,.88,.55,.8],z:[2,1.7],y:.45}),{k:'poy',tr:'flash'}],
+ [I('rise-0',-.35),(p,t)=>photo('u_header',p,{f:[.5,.42,.5,.45],z:[1.02,1.12]}),{place:'FC Barcelona academy',date:'',tr:'flash'}],
  [I('rise-1',-.1),(p,t,a)=>photo('m2005',p,{f:[.45,.3],z:[1.02,1.08],cut:1,dark:.35,drop:150,behind:()=>{big(t,a,'1',165,760,520);big(t,a+.12,'7',905,760,520)}}),{k:'m2005',place:'FC Barcelona',date:'photo: October 2005',tr:'whip'}],
  [I('rise-2',-.1),(p,t,a)=>photo('getafe',p,{f:[.3,.45,.45,.45],z:[1.02,1.06],lin:1}),{k:'getafe',place:'v Getafe, Camp Nou',date:'the very match: 18 April 2007',tr:'whip'}],
  [I('rise-3',-.1),(p,t,a)=>photo('rome4',p,{f:[.42,.45],z:[1.03,1.12]}),{k:'rome4',place:'Champions League final, Rome',date:'27 May 2009',tr:'whip'}],
- [I('rise-3',1.15),(p,t,a)=>photo('rome2',p,{f:[.45,.5,.6,.5],z:[1,1.06],lin:1}),{k:'rome2',place:'Stadio Olimpico, Rome',date:'27 May 2009',tr:'whip'}],
+ [I('rise-3',1.15),(p,t,a)=>photo('u_rome',p,{f:[.52,.52],z:[1.28,1.4],y:.4}),{place:'He scored in the final',date:'Rome, 27 May 2009',tr:'whip'}],
  [I('rise-4',-.1),(p,t,a)=>{photo('poy',p,{f:[.43,.4],z:[1.02,1.1],cut:1,dark:.45,drop:170,behind:()=>{{const n=String(Math.round(91*out(seg(t,a+.9,1.5)))).padStart(2,'0');if(t>a+.9){T(n[0],170,620,430,GOLD);T(n[1],915,620,430,GOLD)}}}});sec(t,a+2.2,'goals in 2012',540,1270,84,WHITE)},{k:'poy',place:'FC Barcelona',date:'photo: December 2011',tr:'whip'}],
  [I('pain-0',-.4),(p)=>photo('close',p,{f:[.45,.38,.42,.35],z:[1.02,1.14],y:.42,bw:1}),{k:'close',place:'With Argentina',date:'',tr:'fade'}],
  [I('pain-1',-.1),(p)=>photo('f14b',p,{f:[.56,.52,.6,.5],z:[1.15,1.24],cut:1}),{k:'f14b',place:'World Cup final, Maracanã',date:'13 July 2014',tr:'whip'}],
@@ -101,7 +102,7 @@ const S=[
  [I('pain-5',-.35),(p,t)=>photo('pen18',p,{f:[.3,.13,.62,.13],z:[2.1,2],y:.42,lin:1}),{k:'pen18',place:'Argentina fans',date:'photo: World Cup 2018',tr:'fade'}],
  [I('pain-5',2),(p,t)=>photo('m18',p,{f:[.5,.36],z:[1.02,1.1],y:.4,drop:120}),{k:'m18',place:'Back in the shirt',date:'photo: June 2018',tr:'flash'}],
  [I('copa-0',-.4),(p)=>photo('maracana',p,{f:[.6,.45,.62,.32],z:[1.35,1.05]}),{k:'maracana',place:'Maracanã, Rio de Janeiro',date:'10 July 2021',tr:'fade'}],
- [I('copa-1',-.1),(p,t,a)=>{photo('mar21',p,{f:[.42,.52],z:[1.3,1.15],dark:.3});count(t,a+.2,1.2,28,540,700,440,GOLD,'years of waiting. Over.')},{k:'mar21',place:'Maracanã',date:'Argentina 1-0 Brazil',tr:'fade'}],
+ [I('copa-1',-.1),(p,t,a)=>{photo('u_copa21',p,{f:[.5,.36],z:[1.0,1.08],y:.33,dark:.08});count(t,a+.2,1.2,28,540,1110,330,GOLD,'years of waiting. Over.')},{place:'Copa América champion',date:'Maracanã, 10 July 2021',tr:'flash'}],
  [I('copa-2',-.1),(p)=>photo('campnou',p,{f:[.35,.5,.6,.5],z:[1.04,1.1],lin:1,bw:1}),{k:'campnou',place:'Camp Nou, Barcelona',date:'August 2021',tr:'fade'}],
  [I('copa-3',-.1),(p)=>photo('psg',p,{f:[.3,.35],z:[1.35,1.45]}),{k:'psg',place:'Next stop: Paris',date:'photo: August 2022',tr:'fade'}],
  [I('qatar-0',-.4),(p,t,a)=>{map.t=t;const e=io(seg(t,a+.1,1.9));map([18,38],CITY.Doha,5,15,e,{hot:['fr','qa'],from:'Paris',to:'Doha',go:io(seg(t,a+.1,1.6)),y:840})},{tr:'fade'}],
@@ -110,10 +111,10 @@ const S=[
  [I('qatar-2',-.15),(p,t,a)=>{photo('trophy',p,{f:[.5,.35],z:[1.25,1.1],dark:.35});const dots=(y,n,r)=>{T(n,200,y+22,58,WHITE,{a:'left',max:330});r.forEach((ok,i)=>{const s=back(seg(t,a+.45+i*.4+(y>1000?.2:0),.3));if(t<a+.45+i*.4+(y>1000?.2:0))return;g.fillStyle=ok?GOLD:RED;g.beginPath();g.arc(600+i*96,y,34*Math.max(0,s),0,7);g.fill()})};g.fillStyle='rgba(5,12,26,.75)';g.beginPath();g.roundRect(130,890,820,290,34);g.fill();dots(965,'Argentina',[1,1,1,1]);dots(1105,'France',[1,0,0,1])},{place:'Penalties',date:'4-2',tr:'whip'}],
  [I('champion-0',-.12),(p,t,a)=>{photo('team',p,{f:[.485,.3,.485,.36],z:[1.35,1.02]});sparks(t,a,110)},{tr:'flash'}],
  [I('champion-0',3.1),(p,t)=>{photo('obel1',p,{f:[.5,.7,.5,.5],z:[1.25,1.04]});sparks(t,I('champion-0'),110)},{k:'obel1',place:'The Obelisco, Buenos Aires',date:'20 December 2022',tr:'whip'}],
- [I('champion-0',5.2),(p,t)=>{photo('obel2',p,{f:[.4,.5,.55,.5],z:[1.02,1.12]});sparks(t,I('champion-0'),110)},{k:'obel2',place:'The Obelisco, Buenos Aires',date:'20 December 2022',tr:'whip'}],
+ [I('champion-0',5.2),(p,t)=>photo('u_sleep',p,{f:[.45,.5,.42,.5],z:[1.02,1.14]}),{place:'He took it to bed',date:'December 2022',tr:'whip'}],
  [I('miami-0',-.4),(p)=>photo('miami',p,{f:[.45,.5,.7,.5],z:[1.02,1.08],lin:1}),{k:'miami',place:'Miami, Florida',date:'since July 2023',tr:'fade'}],
- [I('miami-0',1.25),(p,t,a)=>clip('miami',17.4,t-a),{place:'Inter Miami',date:'Leagues Cup, 2026',tr:'whip'}],
- [I('miami-0',2.35),(p,t,a)=>photo('mia3',p,{f:[.5,.3],z:[1.02,1.1],cut:1,dark:.1,drop:130}),{k:'mia3',place:'Inter Miami',date:'photo: July 2025',tr:'whip'}],
+ [I('miami-0',1.25),(p)=>{photo('u_mls',p,{f:[.5,.47,.51,.5],z:[1.24,1.32],y:.4})},{place:'MLS Cup champion',date:'Miami, 6 December 2025',tr:'whip'}],
+ [I('miami-0',2.6),(p)=>photo('u_beck',p,{f:[.36,.4,.42,.38],z:[1.0,1.06]}),{place:'With David Beckham',date:'the club’s co-owner',tr:'whip'}],
  [I('miami-1',-.1),(p,t,a)=>{photo('mia4',p,{f:[.5,.28],z:[1.0,1.06],cut:1,dark:.2,y:.4,drop:150});['2024','2025','2026'].forEach((y,i)=>{const s=seg(t,a+.25+i*.45,.35);if(s<=0)return;scaled(230+i*310,1180,Math.max(0,back(s)),()=>{g.fillStyle=GOLD;g.beginPath();g.roundRect(-135,-86,270,150,24);g.fill();T('MVP',0,-12,62,INK);T(y,0,42,46,INK,{w:700})})})},{k:'mia4',place:'Inter Miami',date:'photo: September 2025',tr:'whip'}],
  [I('last-0',-.4),(p,t,a)=>clip('england',32.5,t-a),{place:'World Cup semi-final v England',date:'July 2026',tr:'fade'}],
  [I('last-0',1.35),(p)=>photo('s26a',p,{f:[.6,.42,.58,.45],z:[1.35,1.2],cut:0}),{k:'s26a',place:'World Cup final, New Jersey',date:'19 July 2026',tr:'fade'}],
@@ -138,7 +139,7 @@ function tag(m,t,a){if(m.outro)return;const p=out(seg(t,a+.1,.4));if(m.place){g.
 const X=document.createElement('canvas');X.width=W;X.height=H;const main=g.canvas,xg=X.getContext('2d');let grain=[];
 function shot(i,t){const s=S[i],b=S[i+1]?.[0]??A.end;g.globalAlpha=1;g.fillStyle=INK;g.fillRect(0,0,W,H);s[1](clamp((t-s[0])/(b-s[0]+.35)),t,s[0],b)}
 function bioFrame(t){let i=S.length-1;while(S[i][0]>t)i--;const [a,,m]=S[i],q=t-a,tr=i?m.tr:null;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';
-  if(m.outro){shot(i-1,t);const k=out(seg(t,a,.8));g.fillStyle=NAVY;g.globalAlpha=k;g.fillRect(0,0,W,H);g.globalAlpha=1;outro(56.4+(t-a)*2.3,['What is your first','Messi memory?'],'Tell us below',NAVY,'circle');T('Photos: Wikimedia Commons contributors',540,1700,28,'rgba(255,255,255,.75)',{f:'Int',w:500,al:seg(t,a+1.2,.5)});T('Full credits in the caption',540,1742,28,'rgba(255,255,255,.75)',{f:'Int',w:500,al:seg(t,a+1.2,.5)});stripes();return}
+  if(m.outro){shot(i-1,t);const k=out(seg(t,a,.8));g.fillStyle=NAVY;g.globalAlpha=k;g.fillRect(0,0,W,H);g.globalAlpha=1;outro(56.4+(t-a)*2.3,['What is your first','Messi memory?'],'Tell us below',NAVY,'circle');T('Photos: Wikimedia Commons contributors and others',540,1700,28,'rgba(255,255,255,.75)',{f:'Int',w:500,al:seg(t,a+1.2,.5)});T('Full credits in the caption',540,1742,28,'rgba(255,255,255,.75)',{f:'Int',w:500,al:seg(t,a+1.2,.5)});stripes();return}
   if(tr==='fade'&&q<.35){shot(i-1,t);xg.drawImage(main,0,0);shot(i,t);g.globalAlpha=1-q/.35;g.drawImage(X,0,0);g.globalAlpha=1}
   else if(tr==='whip'&&q<.2){const u=out(q/.2);shot(i,t);xg.drawImage(main,0,0);g.fillStyle=INK;g.fillRect(0,0,W,H);for(let j=5;j>=0;j--){g.globalAlpha=1/(j+1);g.drawImage(X,(1-u)*(560+j*70),0)}g.globalAlpha=1}
   else shot(i,t);
@@ -152,6 +153,6 @@ function stripes(){g.fillStyle=SKY;g.fillRect(0,0,W,48);g.fillStyle=WHITE;g.fill
 window.bioReady=async()=>{const need=new Set();S.forEach(s=>{const c=s[1].toString();for(const m of c.matchAll(/(?:photo|print)\('(\w+)'/g))need.add(m[1]+(/bw:1/.test(c)?'~bw':'')+(/cut:1/.test(c)?'!':''));if(/dusk/.test(c))need.add('sunset')});
   const load=async u=>{const i=new Image();i.src=u;await i.decode();return i},grey=i=>{const c=document.createElement('canvas');c.width=i.width;c.height=i.height;const q=c.getContext('2d');q.filter='grayscale(1) contrast(1.12)';q.drawImage(i,0,0);return c};
   for(const n of need){const k=n.replace(/~bw|!/g,''),o=['team','trophy'].includes(k);if(o){pic[k]=IMG[k];continue}pic[k]??=await load(`out/bio/img/${k}.jpg`);const bw=n.includes('~bw');if(bw)pic[k+'~bw']=grey(pic[k]);if(n.includes('!')){pic[k+'!']??=await load(`out/bio/img/${k}.png`);pic[k+'-bg']??=await load(`out/bio/img/${k}-bg.jpg`);if(bw){pic[k+'!~bw']=grey(pic[k+'!']);pic[k+'~bw-bg']=grey(pic[k+'-bg'])}}}
-  for(const [n,from,d] of [['dallas',8,1.2],['miami',17.4,1.6],['england',32.5,2.4]])CLIP[n]=await Promise.all(Array.from({length:Math.ceil(d*30)},(_,i)=>load(`out/clips/${n}/${String(Math.round(from*30)+i).padStart(5,'0')}.jpg`)));
+  for(const [n,from,d] of [['dallas',8,1.2],['england',32.5,2.4]])CLIP[n]=await Promise.all(Array.from({length:Math.ceil(d*30)},(_,i)=>load(`out/clips/${n}/${String(Math.round(from*30)+i).padStart(5,'0')}.jpg`)));
   for(const k in MAPS)LAND[k]=new Path2D(MAPS[k]);for(let n=0;n<4;n++){const c=document.createElement('canvas');c.width=540;c.height=960;const q=c.getContext('2d'),d=q.createImageData(540,960);for(let i=0;i<d.data.length;i+=4){const v=rnd(i*.37+n*991)*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}q.putImageData(d,0,0);grain.push(c)}
   return {end:A.end,shots:S.map(s=>s[0]),whips:S.filter(s=>s[2].tr==='whip').map(s=>s[0]),flashes:S.filter(s=>s[2].tr==='flash').map(s=>s[0]),used:[...new Set(S.map(s=>s[2].k).filter(Boolean))]}};
