@@ -275,6 +275,8 @@ What is your first Messi memory? Tell us below. 👇
 
 📷 Wikimedia Commons: Bryan Berlin (CC BY-SA 4.0); Christopher Johnson (CC BY-SA 2.0); Danilo Borges (CC BY 3.0 br, CC BY 3.0); Belgrano (Public domain); TitiNicola (CC BY-SA 4.0); Кирилл Венедиктов (CC BY-SA 3.0); PitchdGroundhopping (CC BY-SA 4.0); JaflaumS05 (CC BY-SA 4.0); Alhzeiia (CC BY-SA 2.0); Josep Tomàs (CC BY-SA 4.0); Darz Mol (CC BY-SA 2.5 es); funnydae (CC BY 2.0); Fanny Schertzer (CC BY-SA 3.0); Francisco Javier Gutierrez Zuñiga (CC BY-SA 2.0); Agência Brasil (CC BY 3.0 br); Voltmetro (CC BY-SA 4.0); Daniel Basil (CC BY 3.0 br); Sarmad Yaseen (CC BY-SA 4.0); Liondartois (CC BY-SA 4.0); Djawed_vlog (CC BY 3.0); Sebas (CC BY 3.0); Adriel Rivera (CC BY-SA 4.0); Wilfredo Rodríguez (Wilfredor) (CC0); Py4nf (CC BY 4.0). Photos cropped and animated. Add the source of the other photos if you know it.
 
+🛰️ Satellite pictures: NASA Blue Marble. Contains modified Copernicus Sentinel data (2017-2023).
+
 🎵 "Despair and Triumph" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/
 
 Narration: computer voice.

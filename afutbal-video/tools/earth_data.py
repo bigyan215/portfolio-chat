@@ -12,6 +12,7 @@ OUT = os.path.dirname(__file__) + "/../out/earth/"; COG = "https://sentinel-cogs
 # place: lat, lon, month of the mosaic, mosaic zones, scene (or tile and months to search)
 P = {"barcelona": (41.3809, 2.1228, "7/12", ["31T", "30T", "31S", "30S", "32T"], "31/T/DF/2020/7/S2B_31TDF_20200711_1_L2A"),
      "argentina": (-34.5453, -58.4498, "12/22", ["21H", "20H", "21J", "20J"], "21/H/UB/2017/5/S2A_21HUB_20170504_0_L2A"),
+     "rosario": (-32.947, -60.640, "12/22", ["20H", "21H", "20J", "21J"], ("20/H/QJ", [(y, m) for y in (2022, 2023) for m in (1, 2, 3, 10, 11, 12)])),
      "paris": (48.8414, 2.2530, "7/12", ["31U", "30U", "31T", "30T", "32U"], "31/U/DQ/2022/7/S2A_31UDQ_20220719_0_L2A"),
      "qatar": (25.4207, 51.4904, "12/12", ["39R", "38R", "40R", "39Q", "38Q", "40Q"], "39/R/WJ/2022/11/S2B_39RWJ_20221125_0_L2A"),
      "miami": (25.785, -80.185, "2/21", ["17R", "16R", "17Q", "18R"], ("17/R/NJ", [(2025, m) for m in (1, 2, 3, 4, 11, 12)]))}

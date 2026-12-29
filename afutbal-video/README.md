@@ -20,7 +20,7 @@ Each is 1080x1920 and exactly 64 beats long, so any track between 96 and 128 bpm
 `bio/` makes a narrated life of Messi in under three minutes, timed in seconds from the voice. Pictures come from Wikimedia Commons ([credits](bio/CREDITS.md)); photos, footage, music and output stay in `out/` and are not in git.
 
 1. `python3 bio/voice.py <Kokoro model folder> am_michael`: records `bio/script.json`.
-2. `node bio/map.js <folder with world-atlas and topojson-client>`: map outlines.
+2. `setup.sh <engine> map` (in the skill), `node bio/build.js lengths`, then `python3 tools/earth_bio.py`: flights over real satellite pictures.
 3. `node bio/build.js stills 24`: contact sheets. `node bio/build.js info > out/bio/info.json`, then `python3 bio/mix.py`: sound.
 4. `node bio/build.js render <part> <parts>` for each part, then join the parts with `out/bio/mix.wav` in ffmpeg.
 

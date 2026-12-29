@@ -1,6 +1,6 @@
 # Photo credits for the biography
 
-All from Wikimedia Commons. They were cropped, animated and in places turned black and white. Map outlines: Natural Earth (public domain).
+All from Wikimedia Commons. They were cropped, animated and in places turned black and white. Satellite pictures of the Earth: NASA Blue Marble (public domain); contains modified Copernicus Sentinel data (2017-2023).
 
 | Photo | By | Licence | Source |
 |---|---|---|---|

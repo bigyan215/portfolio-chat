@@ -2,8 +2,9 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');const D=path.join(__dirname,'..'),B=D+'/out/bio/',FPS=30;
 (async()=>{const [,,mode,...a]=process.argv,b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(e.message);process.exit(1)});
   await p.goto('file://'+D+'/reels.html');await require('../photos.js')(p);const J=f=>fs.readFileSync(f,'utf8');
-  await p.addScriptTag({content:`window.VO=${J(B+'vo.json')};window.MAPS=${J(B+'map.json')};window.CRED=${J(__dirname+'/credits.json')}`});await p.addScriptTag({path:__dirname+'/plan.js'});await p.addScriptTag({path:__dirname+'/bio.js'});
+  await p.addScriptTag({content:`window.VO=${J(B+'vo.json')};window.FLIGHTS=${mode==='lengths'?'{}':J(B+'flights.json')};window.CRED=${J(__dirname+'/credits.json')}`});await p.addScriptTag({path:__dirname+'/plan.js'});await p.addScriptTag({path:__dirname+'/bio.js'});
   const info=await p.evaluate(async()=>{await Promise.all(['800 50px Mont','600 50px Int','600 50px Hand'].map(f=>document.fonts.load(f)));return bioReady()});
+  if(mode==='lengths'){fs.writeFileSync(B+'lengths.json',JSON.stringify(info.fly));console.log(info.fly)}
   if(mode==='info')console.log(JSON.stringify(info));
   if(mode==='stills'){const ts=a[1]?a.slice(1).map(Number):info.shots.map((s,i)=>s+((info.shots[i+1]??info.end)-s)*.75),per=+a[0]||12;for(let n=0;n*per<ts.length;n++){const u=await p.evaluate(([ts])=>{const c=6,s=document.createElement('canvas');s.width=c*340;s.height=Math.ceil(ts.length/c)*606;const q=s.getContext('2d');ts.forEach((t,i)=>{bioFrame(t);q.drawImage(document.getElementById('c'),i%c*340,Math.floor(i/c)*606,336,598)});return s.toDataURL('image/jpeg',.9)},[ts.slice(n*per,n*per+per)]);fs.writeFileSync(B+`check-${n}.jpg`,Buffer.from(u.split(',')[1],'base64'))}}
   if(mode==='render'){const [k,n]=a.map(Number),N=Math.round(info.end*FPS),i0=Math.floor(N*k/n),i1=Math.floor(N*(k+1)/n);

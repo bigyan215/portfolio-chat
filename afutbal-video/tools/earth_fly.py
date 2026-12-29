@@ -32,7 +32,7 @@ def load():
     T["globe"] = mips(g ** .92 * m + sea * (1 - m), 2); T["cloud"] = mips(al, 2)
 def place(n):
     if n in T: return T[n]
-    for k in [k for k in T if k in [s[3] for s in S]]: del T[k]
+    for k in [k for k in T if k not in ("globe", "cloud", "mask")]: del T[k]
     z = np.load(E + f"mid_{n}.npz"); y = np.load(E + f"near_{n}.npz"); a, b = z["a"].astype("f4"), y["a"].astype("f4"); k = np.percentile(b.max(2), 98.5) * 1.08
     tone = lambda q: (c01(q / k) ** .62)[:, :, ::-1].astype("f4")
     va = cv2.erode((a.max(2) > 0).astype("uint8"), np.ones((9, 9))).astype("f4"); w, s, e, nn = z["box"]; hh, ww = va.shape
@@ -46,8 +46,9 @@ def tex(L, x, y, lv, wrap=False):
     lv = int(np.clip(lv, 0, len(L) - 1)); k = 2 ** lv
     return cv2.remap(L[lv], ((x + .5) / k - .5).astype("f4"), ((y + .5) / k - .5).astype("f4"), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP if wrap else cv2.BORDER_CONSTANT)
 YY, XX = np.mgrid[0:H, 0:W].astype("f8"); rs = np.random.RandomState(4); STARS = [(rs.randint(0, W), rs.randint(0, H), rs.rand()) for _ in range(420)]
-def frame(b):
-    la, lo, h, n = cam(b); D = 1 + h; dx, dy = (XX - CX) / F, (YY - CY) / F; q = dx * dx + dy * dy + 1; dc = D * D - q * (D * D - 1); hit = dc > 0
+def frame(b, c=None, cy=CY):
+    """one picture; c = (latitude, longitude, height, place) overrides the reel's own camera, cy = where it points on screen"""
+    la, lo, h, n = c or cam(b); D = 1 + h; dx, dy = (XX - CX) / F, (YY - cy) / F; q = dx * dx + dy * dy + 1; dc = D * D - q * (D * D - 1); hit = dc > 0
     t = np.where(hit, h * (D + 1) / (D + np.sqrt(np.maximum(dc, 0))), 1.); e, no = dx * t, -dy * t; up = D - t; r0 = D * np.sqrt((dx * dx + dy * dy) / q)
     a, sl, cl = 0, np.sin(np.radians(la)), np.cos(np.radians(la)); z = np.clip(no * cl + up * sl, -1, 1); xx = up * cl - no * sl; LA, LO = np.degrees(np.arcsin(z)), lo + np.degrees(np.arctan2(e, xx)); LO = (LO + 180) % 360 - 180
     px = h / F * 6371e3; g = T["globe"][0]; k = g.shape[1] / 360; gx, gy = (LO + 180) * k - .5, (90 - LA) * k - .5; im = tex(T["globe"], gx, gy, round(np.log2(max(1, px / 10400))), True)

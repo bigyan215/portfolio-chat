@@ -5,7 +5,7 @@
 #   clip <name> <video>        turn one new clip into 30 fps frames: out/clips/<name>/
 #   voice [model folder]       narrator model, about 350 MB (biography only)
 #   cutout [model folder]      cut-out model, about 180 MB (biography only)
-#   map [folder]               map outlines (biography only)
+#   map                        satellite pictures of the Earth and the cities (maps in any video)
 set -euo pipefail
 E=$(cd "$1" && pwd); step=${2:-check}; shift; shift || true
 frames(){ mkdir -p "$E/out/clips/$1"; ffmpeg -v error -y -i "$2" -an -vf fps=30 -q:v 3 -start_number 0 "$E/out/clips/$1/%05d.jpg" </dev/null; echo "clip $1: $(ls "$E/out/clips/$1" | wc -l) frames"; }
@@ -34,6 +34,8 @@ cutout)
   d=${1:-$E/out/models}; mkdir -p "$d"; pip install -q onnxruntime opencv-python-headless
   get https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx "$d/isnet-general-use.onnx" ;;
 map)
-  d=${1:-$E/out/models}; mkdir -p "$d" "$E/out/bio"; npm i --silent --no-save --prefix "$d" world-atlas@2.0.2 topojson-client@3; node "$E/bio/map.js" "$d"; ls -la "$E/out/bio/map.json" ;;
+  mkdir -p "$E/out/earth" "$E/out/bio"; pip install -q opencv-python-headless rasterio; w=https://upload.wikimedia.org/wikipedia/commons/thumb
+  get "$w/9/91/Land_shallow_topo_2048.jpg/3840px-Land_shallow_topo_2048.jpg" "$E/out/earth/land.jpg"; get "$w/6/6b/Land_ocean_ice_cloud_hires.jpg/3840px-Land_ocean_ice_cloud_hires.jpg" "$E/out/earth/cloud8.jpg"
+  for k in barcelona argentina rosario paris qatar miami; do python3 "$E/tools/earth_data.py" $k & done; wait; ls -la "$E/out/earth" ;;
 *) sed -n 2,9p "$0"; exit 1 ;;
 esac

@@ -29,7 +29,7 @@ Where no free photo exists, draw it: silhouettes for family, a map journey, a na
 
 1. `setup.sh <engine> voice`, then `python3 bio/voice.py <model folder> am_michael`. Kokoro, free to use, takes about 45 s. State in the caption that it is a computer voice. Never imitate a real person's voice.
 2. `bio/plan.js` turns the length of each line into the timeline. Pauses before a chapter are in `pre`, before a line in `line`. Leave air before the summit.
-3. `setup.sh <engine> map` for the map outlines. Add cities and country codes at the top of the map section in `bio/bio.js` and the codes in `bio/map.js`.
+3. The map is a flight over real satellite pictures. Add the city to `P` in `tools/earth_data.py` and run it, add the flight to `FL` in `tools/earth_bio.py`, call `fly('<flight>', t-a, {...})` in `bio/bio.js`, then run `node bio/build.js lengths` and `python3 tools/earth_bio.py` (about 90 s). See "Real Earth" in `reels.md`.
 
 ## 4. Shots
 
