@@ -464,5 +464,45 @@
   "seconds": 30.97,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "48-leo-stock": {
+  "title": "Original music",
+  "file": "own/48-leo-stock.wav",
+  "url": "",
+  "bpm": 108.0,
+  "start": 0.0,
+  "seconds": 35.56,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "49-photo-in-photo": {
+  "title": "Original music",
+  "file": "own/49-photo-in-photo.wav",
+  "url": "",
+  "bpm": 106.0,
+  "start": 0.0,
+  "seconds": 36.23,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "50-blind-ranking": {
+  "title": "Original music",
+  "file": "own/50-blind-ranking.wav",
+  "url": "",
+  "bpm": 104.0,
+  "start": 0.0,
+  "seconds": 36.92,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "51-leaving-in-2026": {
+  "title": "Original music",
+  "file": "own/51-leaving-in-2026.wav",
+  "url": "",
+  "bpm": 110.0,
+  "start": 0.0,
+  "seconds": 34.91,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

@@ -19,8 +19,9 @@ SONG = {"01-13-touches": ("latin", MIN, 57, 41), "02-91-in-a-year": ("house", MI
  "33-goal-600": ("synth", MIN, 55, 40), "34-hat-trick-recipe": ("latin", MIN, 55, 40), "35-next-stop-madrid": ("epic", MIN, 51, 47), "36-messi-on-trial": ("funk", MIN, 52, 48), "37-ten-stamps": ("latin", MAJ, 52, 32),
  "38-weather-forecast": ("funk", MAJ, 58, 40), "39-guess-the-hair": ("lofi", MAJ, 55, 31), "40-279-days": ("phonk", MIN, 51, 32), "41-every-dot": ("synth", MAJ, 57, 42),
  "42-one-small-push": ("epic", MAJ, 50, 40), "43-the-bill": ("funk", MIN, 55, 40), "44-going-up": ("house", MAJ, 55, 44),
- "45-lights-on": ("epic", MIN, 52, 42), "46-the-empty-chair": ("phonk", MIN, 50, 44), "47-one-line": ("synth", MAJ, 53, 50)}
-NEW = {"42-one-small-push": 100., "43-the-bill": 112., "44-going-up": 118., "45-lights-on": 104., "46-the-empty-chair": 100., "47-one-line": 124.}   # reels that never had a licensed track: tempo is ours to choose
+ "45-lights-on": ("epic", MIN, 52, 42), "46-the-empty-chair": ("phonk", MIN, 50, 44), "47-one-line": ("synth", MAJ, 53, 50),
+ "48-leo-stock": ("phonk", MIN, 53, 36), "49-photo-in-photo": ("epic", MAJ, 55, 47), "50-blind-ranking": ("funk", MAJ, 50, 40), "51-leaving-in-2026": ("latin", MAJ, 57, 46)}
+NEW = {"42-one-small-push": 100., "43-the-bill": 112., "44-going-up": 118., "45-lights-on": 104., "46-the-empty-chair": 100., "47-one-line": 124., "48-leo-stock": 108., "49-photo-in-photo": 106., "50-blind-ranking": 104., "51-leaving-in-2026": 110.}   # reels that never had a licensed track: tempo is ours to choose
 PROG = {MIN: [(0,5,2,6),(0,3,5,4),(0,6,5,6),(5,6,0,0),(0,2,6,3),(0,5,3,4),(3,0,5,6),(0,4,5,3)], MAJ: [(0,4,5,3),(0,3,5,4),(5,3,0,4),(0,5,1,4),(3,4,0,5),(0,2,3,4),(3,0,4,5)]}
 TR = json.loads((D / "tracks.json").read_text())
 for k, v in NEW.items(): TR[k] = dict(title="Original music", file=f"own/{k}.wav", url="", bpm=v, start=0.0, seconds=round(64*60/v, 2), beat_confidence=None, credit="Music: original, AFutbal")

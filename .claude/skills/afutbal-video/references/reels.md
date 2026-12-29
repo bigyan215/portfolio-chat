@@ -77,6 +77,8 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 42 | Growing dominoes, grandmother to World Cup | 43 | Career as a restaurant receipt |
 | 44 | Lift ride, every floor a shirt number | 45 | Empty 3D stadium, clips on the big screen, floodlights come on |
 | 46 | 3D living room in Rosario, the 2022 final on an old TV | 47 | 3D ball rolls up a line past eight years into the net |
+| 48 | Club goals per season as a live stock chart | 49 | Photo inside a photo, zoom from 2026 to the baby and back |
+| 50 | Blind ranking of five trophies, World Cup stuck in third | 51 | Year-end "leaving in 2026" list, crossed out by photos |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 

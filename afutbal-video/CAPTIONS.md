@@ -513,3 +513,49 @@ Which year is your favourite? 👇
 #Messi #Barcelona #Argentina #WorldCup2022 #AFutbal
 
 🎵 Original music by AFutbal. 3D animation.
+
+## 48-leo-stock
+
+If Messi was a stock, when would you have bought? 📈 One candle for every season of club goals.
+
+Buy, hold or sell? 👇
+
+#Messi #Barcelona #InterMiami #Football #AFutbal
+
+🎵 Original music by AFutbal. Fan chart of real club goals (as of December 2026). Not a real share and not financial advice.
+
+## 49-photo-in-photo
+
+Every photo hides an older one. 🔍 Keep watching until the last.
+
+Which photo would you frame? 👇
+
+#Messi #PhotoDump #Barcelona #Argentina #AFutbal
+
+📷 Wikimedia Commons, cropped: Bryan Berlin, Josep Tomàs (CC BY-SA 4.0); Christopher Johnson (CC BY-SA 2.0); Кирилл Венедиктов (CC BY-SA 3.0). Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal.
+
+## 50-blind-ranking
+
+Five trophies, one look, no going back. We made a big mistake. 😅
+
+Fix our list: write yours from 1 to 5 👇
+
+#Messi #BlindRanking #WorldCup #CopaAmerica #AFutbal
+
+📷 Add the source of the photos if you know it.
+
+🎵 Original music by AFutbal.
+
+## 51-leaving-in-2026
+
+Four things football is not taking to 2027. ✍️
+
+What are you leaving in 2026? 👇
+
+#Messi #Goodbye2026 #Football #NewYear #AFutbal
+
+📷 2026 photos: Bryan Berlin (CC BY-SA 4.0), via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal.

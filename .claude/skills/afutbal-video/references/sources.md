@@ -92,3 +92,11 @@ Credit line: `🎵 "TITLE" Kevin MacLeod (incompetech.com). Licensed under Creat
 | world-atlas, topojson-client | map | Natural Earth, public domain, from npm |
 | Montserrat, Inter, Caveat, Roboto Mono | type | open fonts, licences in the engine's `assets/` |
 | Playwright, ffmpeg | drawing and export | |
+
+## Club goals per season (Wikipedia career table, read 29 December 2026, matches to 27 November 2026)
+
+2004-05 to 2020-21 (Barcelona): 1, 8, 17, 16, 38, 47, 53, 73, 60, 41, 58, 41, 54, 45, 51, 31, 38. PSG: 11, 21. Miami 2023 to 2026: 11, 23, 43, 30 (107 in 126 games).
+
+## Reel trends, December 2026
+
+Search summaries of Chatfuel (15 December) and Newengen: year-end "leaving in 2026" lists, "photo inside a photo" recaps, photo-grid recaps, New Year transitions. The pages themselves were blocked from the session, so the exact style was not seen. Trends change weekly: search again.
