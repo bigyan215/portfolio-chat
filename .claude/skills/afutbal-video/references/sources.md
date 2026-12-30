@@ -100,3 +100,11 @@ Credit line: `🎵 "TITLE" Kevin MacLeod (incompetech.com). Licensed under Creat
 ## Reel trends, December 2026
 
 Search summaries of Chatfuel (15 December) and Newengen: year-end "leaving in 2026" lists, "photo inside a photo" recaps, photo-grid recaps, New Year transitions. The pages themselves were blocked from the session, so the exact style was not seen. Trends change weekly: search again.
+
+## His 2026 and 2016 (checked 30 December 2026)
+
+- 2026: 50 games, 41 goals (30 in 38 for Miami, 11 in 12 for Argentina: Wikipedia table) and 21 assists (search summaries of two late-December articles; an older ESPN tracker had 19). Goal 900 on 18 March v Nashville, 100th Miami goal 16 September, Silver Ball at the World Cup.
+- 2016: said he was done with Argentina after the final on 26 June, reversed on 12 August ([Al Jazeera](https://www.aljazeera.com/sports/2016/8/12/lionel-messi-reverses-decision-to-quit-argentina-team)). 55 Argentina goals at that point, 71 after ([goal list](https://en.wikipedia.org/wiki/List_of_international_goals_scored_by_Lionel_Messi)). Trophies after: Copa 2021 and 2024, Finalissima 2022, World Cup 2022.
+- Five goals v Leverkusen, 7 March 2012 ([UEFA](https://www.uefa.com/uefachampionsleague/news/01fb-0e7c4364f288-34adad46f792-1000/)). `m2012.jpg` is from that night: Shai Pal, CC BY-SA 3.0, Commons has a whole set.
+- `m2016.jpg`: Commons "Leo Messi 2016.PNG", December 2016, Save the Dream, CC BY 2.0.
+- Trends seen in summaries: stat-card and film-credits recaps, New Year number transitions, "2026 is the new 2016".

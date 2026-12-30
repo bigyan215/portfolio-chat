@@ -559,3 +559,51 @@ What are you leaving in 2026? 👇
 📷 2026 photos: Bryan Berlin (CC BY-SA 4.0), via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
 
 🎵 Original music by AFutbal.
+
+## 52-ten-to-midnight
+
+10, 9, 8... every number is true. 🎆 Count down to 2027 with Leo.
+
+Which number is your favourite? 👇
+
+#Messi #HappyNewYear #2027 #Football #AFutbal
+
+📷 Wikimedia Commons, cropped: Bryan Berlin (CC BY-SA 4.0); Shai Pal (CC BY-SA 3.0). Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal.
+
+## 53-leo-2026-recap
+
+Leo's 2026 in seven numbers. One of them ends an era. 🇦🇷
+
+What was your moment of his year? 👇
+
+#Messi #2026Recap #InterMiami #Argentina #AFutbal
+
+📷 Bryan Berlin (CC BY-SA 4.0), via Wikimedia Commons, cut out and cropped.
+
+🎵 Original music by AFutbal. Numbers as of December 2026, club and country.
+
+## 54-end-credits
+
+If his life was a film, these are the credits. 🎬 Stay for the last scene.
+
+What should the film be called? 👇
+
+#Messi #EndCredits #Rosario #WorldCup2022 #AFutbal
+
+📷 Wikimedia Commons, cropped: Pablo D. Flores (CC BY-SA 3.0); funnydae (CC BY 2.0); Agência Brasil (CC BY 3.0 br); Djawed_vlog (CC BY 3.0); Adriel Rivera, Bryan Berlin (CC BY-SA 4.0). Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal.
+
+## 55-2016-vs-2026
+
+In June 2016 he quit Argentina. 47 days later he changed his mind. The rest is history. 💙
+
+2016 Leo or 2026 Leo? 👇
+
+#Messi #2016vs2026 #Argentina #CopaAmerica #AFutbal
+
+📷 Wikimedia Commons, cropped and coloured: Save the Dream (CC BY 2.0); Bryan Berlin (CC BY-SA 4.0). Add the source of the other photos if you know it.
+
+🎵 Original music by AFutbal.

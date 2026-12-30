@@ -504,5 +504,45 @@
   "seconds": 34.91,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "52-ten-to-midnight": {
+  "title": "Original music",
+  "file": "own/52-ten-to-midnight.wav",
+  "url": "",
+  "bpm": 120.0,
+  "start": 0.0,
+  "seconds": 32.0,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "53-leo-2026-recap": {
+  "title": "Original music",
+  "file": "own/53-leo-2026-recap.wav",
+  "url": "",
+  "bpm": 112.0,
+  "start": 0.0,
+  "seconds": 34.29,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "54-end-credits": {
+  "title": "Original music",
+  "file": "own/54-end-credits.wav",
+  "url": "",
+  "bpm": 104.0,
+  "start": 0.0,
+  "seconds": 36.92,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "55-2016-vs-2026": {
+  "title": "Original music",
+  "file": "own/55-2016-vs-2026.wav",
+  "url": "",
+  "bpm": 102.0,
+  "start": 0.0,
+  "seconds": 37.65,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

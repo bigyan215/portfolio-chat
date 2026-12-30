@@ -79,6 +79,8 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 46 | 3D living room in Rosario, the 2022 final on an old TV | 47 | 3D ball rolls up a line past eight years into the net |
 | 48 | Club goals per season as a live stock chart | 49 | Photo inside a photo, zoom from 2026 to the baby and back |
 | 50 | Blind ranking of five trophies, World Cup stuck in third | 51 | Year-end "leaving in 2026" list, crossed out by photos |
+| 52 | New Year countdown, each photo opens through a giant number | 53 | Year recap as bright story cards, one number each |
+| 54 | Life as film end credits with a post-credits scene | 55 | 2016 against 2026 split screen, 47 days retired |
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 
