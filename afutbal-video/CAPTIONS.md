@@ -607,3 +607,45 @@ In June 2016 he quit Argentina. 47 days later he changed his mind. The rest is h
 📷 Wikimedia Commons, cropped and coloured: Save the Dream (CC BY 2.0); Bryan Berlin (CC BY-SA 4.0). Add the source of the other photos if you know it.
 
 🎵 Original music by AFutbal.
+
+## 56-new-year-sky
+
+1,300 lights, one stadium, one message: thank you. ✨ Happy New Year from all of us at AFutbal!
+
+What is your wish for 2027? 👇
+
+#HappyNewYear #2027 #Football #Messi #AFutbal
+
+🎵 Original music by AFutbal. The light show is an animation. Stadium background made with AI.
+
+## 57-your-2027-results
+
+Your 2027 results are already in. 📋 You 5-0 Mondays. Happy New Year!
+
+Who do you want to beat in 2027? Give us the score 👇
+
+#HappyNewYear #2027 #Football #Motivation #AFutbal
+
+📷 Hug photo: Кирилл Венедиктов (CC BY-SA 3.0), via Wikimedia Commons, cropped. Add the source of the other photos if you know it. Stadium background made with AI.
+
+🎵 Original music by AFutbal.
+
+## Photo post: 2027 in four pictures (new-year-2027-digits)
+
+2027. 🎆 Happy New Year, and thank you for being with us.
+
+Which of the four photos is your favourite: 1, 2, 3 or 4? 👇
+
+#HappyNewYear #2027 #Messi #Football #AFutbal
+
+📷 2025 and 2026 photos: Bryan Berlin (CC BY-SA 4.0), via Wikimedia Commons, cropped. Add the source of the other photos if you know it.
+
+## Photo post: the team (new-year-2027-team)
+
+May your team lift something too. 🏆 Happy New Year from AFutbal!
+
+Which team will win something in 2027? 👇
+
+#HappyNewYear #2027 #Argentina #Football #AFutbal
+
+📷 Add the source of the photo if you know it.

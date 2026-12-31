@@ -81,6 +81,9 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 50 | Blind ranking of five trophies, World Cup stuck in third | 51 | Year-end "leaving in 2026" list, crossed out by photos |
 | 52 | New Year countdown, each photo opens through a giant number | 53 | Year recap as bright story cards, one number each |
 | 54 | Life as film end credits with a post-credits scene | 55 | 2016 against 2026 split screen, 47 days retired |
+| 56 | Drone light show over a stadium, page says thank you | 57 | New Year wishes as scores on a stadium scoreboard |
+
+Photo posts: `node posts/render.js` draws `posts/new-year-2027.html` as a post (2160x2700) and a story (2160x3840), two designs: photos inside the digits, and the team photo with gold digits.
 
 Unused directions: a chess board, a phone call log, a vinyl record of a season.
 

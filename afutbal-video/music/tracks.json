@@ -544,5 +544,25 @@
   "seconds": 37.65,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "56-new-year-sky": {
+  "title": "Original music",
+  "file": "own/56-new-year-sky.wav",
+  "url": "",
+  "bpm": 108.0,
+  "start": 0.0,
+  "seconds": 35.56,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "57-your-2027-results": {
+  "title": "Original music",
+  "file": "own/57-your-2027-results.wav",
+  "url": "",
+  "bpm": 116.0,
+  "start": 0.0,
+  "seconds": 33.1,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }
