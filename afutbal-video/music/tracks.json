@@ -604,5 +604,15 @@
   "seconds": 36.23,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "62-the-wall": {
+  "title": "Original music",
+  "file": "own/62-the-wall.wav",
+  "url": "",
+  "bpm": 112.0,
+  "start": 0.0,
+  "seconds": 34.29,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

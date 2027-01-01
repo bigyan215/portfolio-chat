@@ -84,6 +84,7 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 56 | Drone light show over a stadium, page says thank you | 57 | New Year wishes as scores on a stadium scoreboard |
 | 58 | Cartoon: his life in seven drawn scenes | 59 | Cartoon: side-on Getafe run, one defender at a time |
 | 60 | Cartoon: a boy's wall turns into a portal, big Leo steps out | 61 | Cartoon: the 2022 final under a live scoreboard, kick by kick |
+| 62 | Cartoon: the 6-1 v PSG as a wall, one block per goal still needed | | |
 
 Cartoon reels use `toon.js`: `toon({x,y,s,age:"kid|young|adult",kit,pose,face,flip})` draws Leo, `who:"gen"` any other player with a made-up face, `runPose(phase)` the run cycle, plus `crowd`, `grass`, `goalNet`, `cup`, `confetti` and `cap` (outlined caption). Keep him clearly a cartoon, never a realistic fake. He kicks with his left: leg `hr` when facing right, `hl` with `flip`.
 

@@ -109,3 +109,4 @@ Search summaries of Chatfuel (15 December) and Newengen: year-end "leaving in 20
 - `m2016.jpg`: Commons "Leo Messi 2016.PNG", December 2016, Save the Dream, CC BY 2.0.
 - Trends seen in summaries: stat-card and film-credits recaps, New Year number transitions, "2026 is the new 2016".
 - 2022 final, minute by minute ([Wikipedia](https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final)): Messi 23 (pen), Di María 36, Mbappé 80 (pen) and 81 (97 seconds apart), Messi 108, Mbappé 118 (pen). Shoot-out: Coman saved, Tchouaméni wide, Montiel scored the last. Argentina wore white shorts.
+- Barcelona 6-1 PSG, 8 March 2017 ([Wikipedia](https://en.wikipedia.org/wiki/FC_Barcelona_6%E2%80%931_Paris_Saint-Germain_FC)): Suárez 3, Kurzawa 40 (own goal), Messi 50 (pen), Cavani 62, Neymar 88 and 90+1 (pen), Sergi Roberto 90+5. First leg 0-4, 6-5 overall, largest comeback in Champions League history. Away goals counted, so 3-1 meant three more.
