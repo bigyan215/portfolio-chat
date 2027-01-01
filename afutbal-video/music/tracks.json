@@ -594,5 +594,15 @@
   "seconds": 36.92,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "61-the-final": {
+  "title": "Original music",
+  "file": "own/61-the-final.wav",
+  "url": "",
+  "bpm": 106.0,
+  "start": 0.0,
+  "seconds": 36.23,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

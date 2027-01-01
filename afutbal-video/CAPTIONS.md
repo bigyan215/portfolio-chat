@@ -679,3 +679,13 @@ What would you tell your younger self? One line 👇
 #Messi #Cartoon #NeverGiveUp #Football #AFutbal
 
 🎨 Fan-made cartoon by AFutbal. The story is made up. 🎵 Original music by AFutbal.
+
+## 61-the-final
+
+2-0. 2-2. 3-2. 3-3. Then penalties. 🏆 The 2022 World Cup final, as a cartoon.
+
+Is it the best final you ever saw? If not, name a better one 👇
+
+#Messi #WorldCup #Argentina #Animation #AFutbal
+
+🎨 Fan-made cartoon by AFutbal. Goals and minutes are real, the moves are simplified. 🎵 Original music by AFutbal.

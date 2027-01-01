@@ -108,3 +108,4 @@ Search summaries of Chatfuel (15 December) and Newengen: year-end "leaving in 20
 - Five goals v Leverkusen, 7 March 2012 ([UEFA](https://www.uefa.com/uefachampionsleague/news/01fb-0e7c4364f288-34adad46f792-1000/)). `m2012.jpg` is from that night: Shai Pal, CC BY-SA 3.0, Commons has a whole set.
 - `m2016.jpg`: Commons "Leo Messi 2016.PNG", December 2016, Save the Dream, CC BY 2.0.
 - Trends seen in summaries: stat-card and film-credits recaps, New Year number transitions, "2026 is the new 2016".
+- 2022 final, minute by minute ([Wikipedia](https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final)): Messi 23 (pen), Di María 36, Mbappé 80 (pen) and 81 (97 seconds apart), Messi 108, Mbappé 118 (pen). Shoot-out: Coman saved, Tchouaméni wide, Montiel scored the last. Argentina wore white shorts.
