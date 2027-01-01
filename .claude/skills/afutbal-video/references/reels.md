@@ -27,6 +27,8 @@ Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 
 
 A reel's own pictures go in `imgs: {name: 'path under out/'}` and are then `IMG.name`.
 
+`ball.py` follows the ball in a shot, and `raw(id,b,layer)` in `clips.js` gives the plain frame, so a shot can be framed on the ball (reel 68).
+
 `photos.js` adds `IMG.team`, `IMG.trophy`, `IMG.emblem`, `IMG.wordmark`, `cam` (window on a photo) and `soft` (blurred copy). `clips.js` adds `foot` (footage), `backdrop`, `shade`, `cap`, `ring`, `flash`, `board` (scoreboard) and `jersey`.
 
 Sounds in `hits`: goal, thud, touch, tick, whoosh, flap, write, flat. Use few: they mark story beats.
@@ -88,6 +90,9 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 63 | Cartoon frame wipes into the real photo of the same pose, six moments | | |
 | 65 | Real photos of his street: one long zoom from the house to LEO on the kerb | | |
 | 66 | Quiz: guess the country from a real mural, figure or ceiling, then fly there on the map | | |
+| 67 | Real footage freezes before each move: you are the defender, choose left, right, legs or over | | |
+| 68 | Real footage re-framed so the ball never moves on screen, ends with three shots on one line | | |
+| 69 | Why he points to the sky: grandmother Celia, ends on his words before the last 2022 penalty | | |
 
 Cartoon reels use `toon.js`: `toon({x,y,s,age:"kid|young|adult",kit,pose,face,flip})` draws Leo, `who:"gen"` any other player with a made-up face, `runPose(phase)` the run cycle, plus `crowd`, `grass`, `goalNet`, `cup`, `confetti` and `cap` (outlined caption). Keep him clearly a cartoon, never a realistic fake. He kicks with his left: leg `hr` when facing right, `hl` with `flip`.
 
@@ -110,7 +115,7 @@ The owner asked for the real globe, so use satellite pictures for any map or pla
 | dallas | v Austria 2026 | 6-11.4 run, 12.4-18 celebration |
 | miami | Inter Miami | 10-15 goal, 16-21 celebration |
 | mvp | MVP gallery | all |
-| barca | Barcelona | 1.8-4.9 and 45-47 celebration, 82-86 cup final run |
+| barca | Barcelona 2014-15, sharp 1056x592 | 0.5-1.7 and 1.9-2.9 pointing to the sky, 1.8-4.9 and 45-47 celebration, 77.3-78.9 smile, 82-86 cup final run. Dribbles with the ball tracked by `ball.py` (start frames there): boots 155, cup 468, Almeria 884, Boateng 968, City 1140 and 1208 (nutmeg on Fernandinho), Espanyol 1453, flick over a man 1501-1598, Bayern 1633, boots 1698 |
 | qatar | 2022 World Cup | 91-92 v Mexico, 322-353 semi-final v Croatia (322-322.8 with Modrić, 324-326 penalty, 341.6-347.1 Gvardiol run and assist), 476-483 trophy. Low quality, another editor's mark: show small |
 | runs, crowd | 2026 dribbles, fans | all |
 | camp19 | FC Barcelona's own video, home Champions League goals 2018-19. 688x384: show it full width at 16:9 with the club badge, never cropped to full height | PSV 0-38.6, Inter 39-54, Tottenham 55-71, Lyon 72-125 (Panenka 75.7-81.8), Man United 126-157, Liverpool 158-192.8 (face 178.2-179.9, free kick 182.4-188.8) |

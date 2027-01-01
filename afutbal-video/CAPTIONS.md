@@ -729,3 +729,33 @@ How many did you get right? Be honest 👇
 #Messi #Quiz #StreetArt #Football #AFutbal
 
 📷 Pitxiquin (CC BY-SA 4.0), Stress 043 (CC BY-SA 4.0), Q139555801 (CC BY-SA 4.0), Juano Tesone (CC BY-SA 4.0), Ministry of Sport of Tatarstan (CC BY 4.0), via Wikimedia Commons, cropped. Map: NASA. 🎵 Original music by AFutbal.
+
+## 67-you-are-the-defender
+
+You are the defender. He is running at you. Left, right, or through your legs? 😅
+
+Be honest: how many times did you stop him? 👇
+
+#Messi #Barcelona #Football #Skills #AFutbal
+
+🎵 Original music by AFutbal.
+
+## 68-locked-on-the-ball
+
+Look only at the ball. It never moves. Everyone else does. ⚽
+
+Which move was the best? Pick a number from 1 to 8 👇
+
+#Messi #Barcelona #Football #Skills #AFutbal
+
+🎵 Original music by AFutbal.
+
+## 69-why-the-sky
+
+His grandmother Celia fought for him to play. She died in 1998. He still looks up. 🤍
+
+Who do you look up for? Write their name 👇
+
+#Messi #Argentina #Family #Football #AFutbal
+
+The 2022 words were lip-read from video. 📷 Belgrano (public domain), Кирилл Венедиктов (CC BY-SA 3.0), via Wikimedia Commons, cropped. 🎵 Original music by AFutbal.

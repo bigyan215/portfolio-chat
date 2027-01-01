@@ -12,6 +12,8 @@ module.exports=p=>p.evaluate(()=>{const C=new Map();window.CUT=null;
     const o=q.c[5]||{},fx=Array.isArray(o.x)?lerp(o.x[0],o.x[1],io(q.k)):o.x??.5,S=Math.max(w/a.width,h/a.height)*z*(o.z||1),sw=w/S,sh=h/S,sx=clamp(fx*a.width-sw/2,0,a.width-sw),sy=clamp((o.y??.5)*a.height-sh/2,0,a.height-sh);
     g.imageSmoothingQuality='high';g.drawImage(a,sx,sy,sw,sh,x,y,w,h);if(n&&q.r>.12&&(q.c[4]-q.c[3])/(q.c[1]-q.c[0])<.4){g.save();g.globalAlpha*=q.r;g.drawImage(n,sx,sy,sw,sh,x,y,w,h);g.restore();}
     return (u,v)=>[x+(u*a.width-sx)*S,y+(v*a.height-sy)*S]};
+  // the raw frame pair of a layer: [image, next image, frame number, blend]
+  window.raw=(id,b,layer=0)=>{const q=at(REELS[id],b,layer);return q&&[C.get(q.c[2]+'/'+q.i),C.get(q.c[2]+'/'+(q.i+1)),q.i,q.r]};
   window.backdrop=(id,b,dark=.7)=>{const q=at(REELS[id],b),a=q&&C.get(q.c[2]+'/'+q.i);bg(INK);if(!a)return;tq.drawImage(a,a.width*.25,0,a.width*.5,a.height,0,0,18,32);g.drawImage(tiny,-60,-130,W+120,H+120);g.fillStyle=`rgba(7,18,37,${dark})`;g.fillRect(0,-70,W,H)};
   window.shade=(y=960,a=.6)=>{const G=g.createLinearGradient(0,y,0,y+260);G.addColorStop(0,'rgba(5,12,26,0)');G.addColorStop(1,`rgba(5,12,26,${a})`);g.fillStyle=G;g.fillRect(0,y,W,260);g.fillStyle=`rgba(5,12,26,${a})`;g.fillRect(0,y+260,W,H)};
   window.cap=(b,a,end,big,sub,{y=1300,c=GOLD,s=112}={})=>{rise(b,a,big,540,y,s,c,{end});if(sub)rise(b,a+.4,sub,540,y+92,60,WHITE,{end,w:700})};

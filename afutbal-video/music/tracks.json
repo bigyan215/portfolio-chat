@@ -654,5 +654,35 @@
   "seconds": 33.1,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "67-you-are-the-defender": {
+  "title": "Original music",
+  "file": "own/67-you-are-the-defender.wav",
+  "url": "",
+  "bpm": 112.0,
+  "start": 0.0,
+  "seconds": 34.29,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "68-locked-on-the-ball": {
+  "title": "Original music",
+  "file": "own/68-locked-on-the-ball.wav",
+  "url": "",
+  "bpm": 108.0,
+  "start": 0.0,
+  "seconds": 35.56,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "69-why-the-sky": {
+  "title": "Original music",
+  "file": "own/69-why-the-sky.wav",
+  "url": "",
+  "bpm": 98.0,
+  "start": 0.0,
+  "seconds": 39.18,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }
