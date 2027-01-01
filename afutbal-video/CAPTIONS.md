@@ -649,3 +649,33 @@ Which team will win something in 2027? 👇
 #HappyNewYear #2027 #Argentina #Football #AFutbal
 
 📷 Add the source of the photo if you know it.
+
+## 58-leo-the-cartoon
+
+From a street in Rosario to world champion, in one cartoon. 🎬
+
+Which Leo is your favourite: the kid, the star or the champion? 👇
+
+#Messi #Cartoon #Animation #Football #AFutbal
+
+🎨 Fan-made cartoon by AFutbal. 🎵 Original music by AFutbal.
+
+## 59-the-run
+
+He was 19. One, two, three, four... and the keeper. 🤯 Barcelona v Getafe, 18 April 2007, as a cartoon.
+
+Is it his best solo goal? Name a better one 👇
+
+#Messi #Barcelona #Animation #Football #AFutbal
+
+🎨 Fan-made cartoon by AFutbal, not an exact copy of the play. 🎵 Original music by AFutbal.
+
+## 60-little-leo-big-leo
+
+What if little Leo met big Leo? 🥹
+
+What would you tell your younger self? One line 👇
+
+#Messi #Cartoon #NeverGiveUp #Football #AFutbal
+
+🎨 Fan-made cartoon by AFutbal. The story is made up. 🎵 Original music by AFutbal.

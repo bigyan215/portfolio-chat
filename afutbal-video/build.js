@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path');
 const D=__dirname,O=path.join(D,'out'),FPS=+process.env.FPS||30,tracks=JSON.parse(fs.readFileSync(D+'/music/tracks.json'));
 async function make(b,id){const tr=tracks[id],N=Math.floor(tr.seconds*FPS),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(id,e);process.exit(1)});
-  await p.goto('file://'+D+'/reels.html');await require('./photos.js')(p);await require('./clips.js')(p);await p.addScriptTag({path:`${D}/reels/${id}.js`});
+  await p.goto('file://'+D+'/reels.html');await require('./photos.js')(p);await require('./clips.js')(p);await require('./toon.js')(p);await p.addScriptTag({path:`${D}/reels/${id}.js`});
   const hits=await p.evaluate(async id=>{await Promise.all(['800 50px Mont','600 50px Int','600 50px Hand','600 50px Mono'].map(f=>document.fonts.load(f)));return REELS[id].hits},id);
   fs.writeFileSync(`${O}/${id}.hits.json`,JSON.stringify(hits));execFileSync('python3',[D+'/mix.py',id,`${O}/${id}.hits.json`,`${O}/${id}.wav`],{stdio:'inherit'});
   const ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-r',FPS,'-i','-','-i',`${O}/${id}.wav`,'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-crf','19','-preset','veryfast','-af','loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,lowpass=f=16500,alimiter=limit=0.7:level=false','-ar','48000','-c:a','aac','-b:a','256k','-shortest','-metadata','comment='+tr.credit,'-movflags','+faststart',`${O}/${id}.mp4`],{stdio:['pipe','inherit','inherit']});

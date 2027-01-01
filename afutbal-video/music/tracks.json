@@ -564,5 +564,35 @@
   "seconds": 33.1,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "58-leo-the-cartoon": {
+  "title": "Original music",
+  "file": "own/58-leo-the-cartoon.wav",
+  "url": "",
+  "bpm": 108.0,
+  "start": 0.0,
+  "seconds": 35.56,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "59-the-run": {
+  "title": "Original music",
+  "file": "own/59-the-run.wav",
+  "url": "",
+  "bpm": 122.0,
+  "start": 0.0,
+  "seconds": 31.48,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "60-little-leo-big-leo": {
+  "title": "Original music",
+  "file": "own/60-little-leo-big-leo.wav",
+  "url": "",
+  "bpm": 104.0,
+  "start": 0.0,
+  "seconds": 36.92,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }
