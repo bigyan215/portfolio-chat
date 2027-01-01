@@ -699,3 +699,33 @@ Is it the best comeback ever? If not, name a bigger one 👇
 #Messi #Barcelona #ChampionsLeague #Animation #AFutbal
 
 🎨 Fan-made cartoon by AFutbal. Goals and minutes are real, the moves are simplified. 🎵 Original music by AFutbal.
+
+## 63-cartoon-to-real
+
+First the cartoon. Then the real photo. 🎨📸 One boy from Rosario, in six moments.
+
+Kid, run, pain, copa, cup or today: which one is your favourite? 👇
+
+#Messi #Argentina #Barcelona #Football #AFutbal
+
+📷 Darz Mol (CC BY-SA 2.5 es), Agência Brasil (CC BY 3.0 br), Bryan Berlin (CC BY-SA 4.0), via Wikimedia Commons, cropped. 🎵 Original music by AFutbal.
+
+## 65-his-street
+
+You would walk past this house. Then you look at the kerb. 🏠 Messi's childhood street in Rosario, in real photos.
+
+Would you visit it? Yes or no 👇
+
+#Messi #Rosario #Argentina #Football #AFutbal
+
+Crowd figure: local media estimate. 📷 TitiNicola (CC BY-SA 4.0), Pablo D. Flores (CC BY-SA 3.0), PitchdGroundhopping (CC BY-SA 4.0), Belgrano (Public domain), Adriel Rivera (CC BY-SA 4.0), via Wikimedia Commons, cropped. 🎵 Original music by AFutbal.
+
+## 66-guess-the-country
+
+Four pictures of Messi. Four countries. 🌍 Three seconds each.
+
+How many did you get right? Be honest 👇
+
+#Messi #Quiz #StreetArt #Football #AFutbal
+
+📷 Pitxiquin (CC BY-SA 4.0), Stress 043 (CC BY-SA 4.0), Q139555801 (CC BY-SA 4.0), Juano Tesone (CC BY-SA 4.0), Ministry of Sport of Tatarstan (CC BY 4.0), via Wikimedia Commons, cropped. Map: NASA. 🎵 Original music by AFutbal.

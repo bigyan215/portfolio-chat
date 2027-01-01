@@ -110,3 +110,20 @@ Search summaries of Chatfuel (15 December) and Newengen: year-end "leaving in 20
 - Trends seen in summaries: stat-card and film-credits recaps, New Year number transitions, "2026 is the new 2016".
 - 2022 final, minute by minute ([Wikipedia](https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final)): Messi 23 (pen), Di María 36, Mbappé 80 (pen) and 81 (97 seconds apart), Messi 108, Mbappé 118 (pen). Shoot-out: Coman saved, Tchouaméni wide, Montiel scored the last. Argentina wore white shorts.
 - Barcelona 6-1 PSG, 8 March 2017 ([Wikipedia](https://en.wikipedia.org/wiki/FC_Barcelona_6%E2%80%931_Paris_Saint-Germain_FC)): Suárez 3, Kurzawa 40 (own goal), Messi 50 (pen), Cavani 62, Neymar 88 and 90+1 (pen), Sergi Roberto 90+5. First leg 0-4, 6-5 overall, largest comeback in Champions League history. Away goals counted, so 3-1 meant three more.
+
+## Real visuals found 1 January 2027
+
+- Commons category "Lionel Messi in art" (from there, used in reel 66):
+  - `santa`: Graffitis al costat de l'Ateneu de Santa Margarida de Montbui 3.jpg, Pitxiquin, CC BY-SA 4.0
+  - `statue`: Malaysia Heritage Studios Messi statue.jpg, Stress 043, CC BY-SA 4.0
+  - `kaz1`: Казань. Улица Гаяза Исхаки, 13. Мурал «Лионель Месси».JPG, Q139555801, CC BY-SA 4.0
+  - `kaz2`: Казань. Улица Гаяза Исхаки, 13. Муралы «Лионель Месси» и «Лука Модрич».JPG, Q139555801, CC BY-SA 4.0
+  - `capilla`: La Capilla Sixtina del Fútbol.jpg, Juano Tesone, CC BY-SA 4.0
+  - `adan`: Maradona messi creacion adan.jpg, Photograph by Juano Tesone, CC BY-SA 4.0
+  - `fr18`: Argentina vs France 2018 World Cup 22.jpg, Министерство спорта Республики Татарстан, CC BY 4.0
+  - `si`: 256 Messi, mural de Si Beriana, c. Agullers 19 (Barcelona).jpg, Enric, CC BY 4.0
+  - `stbcn`: Street art of Lionel Messi in Barcelona (2023).jpg, Rosiestep, CC BY-SA 4.0
+  - `maciel`: Isla Maciel, Dock Sud, Avellaneda 07.jpg, Roberto Fiadone, CC BY-SA 4.0
+- Childhood house: Estado de Israel street, La Bajada, Rosario. Sources give different house numbers, so show none. The fence carries flags left by visitors ([NPR, August 2026](https://www.npr.org/2026/08/04/nx-s1-5915787/lionel-messis-rosario-argentina), [ESPN](https://www.espn.com/soccer/story/38166457/); both read through search summaries only).
+- Parade of 20 December 2022: about four million people, a local media estimate ([NBC](https://www.nbcnews.com/news/world/argentina-world-cup-heroes-airlifted-helicopters-street-party-overflow-rcna62707)).
+- If `upload.wikimedia.org/.../thumb/` refuses, the same path on `thumb.wikimedia.org` is the address Commons now serves resized pictures from. Strip `?utm_...` from file addresses first. When Commons search is too busy, list a category instead.

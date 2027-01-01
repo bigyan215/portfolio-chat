@@ -614,5 +614,45 @@
   "seconds": 34.29,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "63-cartoon-to-real": {
+  "title": "Original music",
+  "file": "own/63-cartoon-to-real.wav",
+  "url": "",
+  "bpm": 114.0,
+  "start": 0.0,
+  "seconds": 33.68,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "64-the-last-penalty": {
+  "title": "Original music",
+  "file": "own/64-the-last-penalty.wav",
+  "url": "",
+  "bpm": 100.0,
+  "start": 0.0,
+  "seconds": 38.4,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "65-his-street": {
+  "title": "Original music",
+  "file": "own/65-his-street.wav",
+  "url": "",
+  "bpm": 98.0,
+  "start": 0.0,
+  "seconds": 39.18,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "66-guess-the-country": {
+  "title": "Original music",
+  "file": "own/66-guess-the-country.wav",
+  "url": "",
+  "bpm": 116.0,
+  "start": 0.0,
+  "seconds": 33.1,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }
