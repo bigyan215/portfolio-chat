@@ -759,3 +759,43 @@ Who do you look up for? Write their name 👇
 #Messi #Argentina #Family #Football #AFutbal
 
 The 2022 words were lip-read from video. 📷 Belgrano (public domain), Кирилл Венедиктов (CC BY-SA 3.0), via Wikimedia Commons, cropped. 🎵 Original music by AFutbal.
+
+## 70-forty-two-pictures
+
+One Messi run. 1.4 seconds. 42 pictures. See every one of them. 🎞️
+
+Which picture is the best? Pause and write the number 👇
+
+#Messi #Barcelona #Dribbling #Football #AFutbal
+
+🎵 Original music by AFutbal.
+
+## 71-one-against
+
+1 v 1. 1 v 2. 1 v 3. 1 v 4. How many men does it take? 😅
+
+How many would you send? 👇
+
+#Messi #Dribbling #Skills #Football #AFutbal
+
+🎵 Original music by AFutbal.
+
+## 72-find-messi
+
+You have 3 seconds. Find him before the light does. 🔦
+
+How many times did you find him: 0, 1, 2 or 3? 👇
+
+#Messi #Argentina #WorldCup2026 #Dribbling #AFutbal
+
+🎵 Original music by AFutbal.
+
+## 73-three-lessons
+
+Wait. Keep it close. Let it go. Three lessons from Leo for your next game. ⚽
+
+Which one is the hardest? Send this to a teammate 👇
+
+#Messi #FootballTraining #Dribbling #Skills #AFutbal
+
+🎵 Original music by AFutbal.

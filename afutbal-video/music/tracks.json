@@ -684,5 +684,45 @@
   "seconds": 39.18,
   "beat_confidence": null,
   "credit": "Music: original, AFutbal"
+ },
+ "70-forty-two-pictures": {
+  "title": "Original music",
+  "file": "own/70-forty-two-pictures.wav",
+  "url": "",
+  "bpm": 120.0,
+  "start": 0.0,
+  "seconds": 32.0,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "71-one-against": {
+  "title": "Original music",
+  "file": "own/71-one-against.wav",
+  "url": "",
+  "bpm": 112.0,
+  "start": 0.0,
+  "seconds": 34.29,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "72-find-messi": {
+  "title": "Original music",
+  "file": "own/72-find-messi.wav",
+  "url": "",
+  "bpm": 106.0,
+  "start": 0.0,
+  "seconds": 36.23,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
+ },
+ "73-three-lessons": {
+  "title": "Original music",
+  "file": "own/73-three-lessons.wav",
+  "url": "",
+  "bpm": 104.0,
+  "start": 0.0,
+  "seconds": 36.92,
+  "beat_confidence": null,
+  "credit": "Music: original, AFutbal"
  }
 }

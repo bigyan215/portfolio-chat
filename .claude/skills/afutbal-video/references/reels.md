@@ -27,6 +27,8 @@ Every reel is exactly 64 beats, so any track between 96 and 128 bpm gives 30 to 
 
 A reel's own pictures go in `imgs: {name: 'path under out/'}` and are then `IMG.name`.
 
+`slow.py` makes a slow-motion copy of a shot (good when the camera moves little; on fast pans it ghosts, so use N=1 and `step:1` in the cut to show plain frames). `man.py` follows one player (reel 72).
+
 `ball.py` follows the ball in a shot, and `raw(id,b,layer)` in `clips.js` gives the plain frame, so a shot can be framed on the ball (reel 68).
 
 `photos.js` adds `IMG.team`, `IMG.trophy`, `IMG.emblem`, `IMG.wordmark`, `cam` (window on a photo) and `soft` (blurred copy). `clips.js` adds `foot` (footage), `backdrop`, `shade`, `cap`, `ring`, `flash`, `board` (scoreboard) and `jersey`.
@@ -93,6 +95,8 @@ Instagram covers the bottom of the screen. Keep key text above about y 1500 and 
 | 67 | Real footage freezes before each move: you are the defender, choose left, right, legs or over | | |
 | 68 | Real footage re-framed so the ball never moves on screen, ends with three shots on one line | | |
 | 69 | Why he points to the sky: grandmother Celia, ends on his words before the last 2022 penalty | | |
+| 70 | One 1.4-second run as 42 pictures on a film strip | 71 | 1 v 1 to 1 v 4: the sum under the footage grows |
+| 72 | "Where is Messi?" wide shot, then a spotlight follows him | 73 | Training board: three lessons, footage stops and chalk marks it |
 
 Cartoon reels use `toon.js`: `toon({x,y,s,age:"kid|young|adult",kit,pose,face,flip})` draws Leo, `who:"gen"` any other player with a made-up face, `runPose(phase)` the run cycle, plus `crowd`, `grass`, `goalNet`, `cup`, `confetti` and `cap` (outlined caption). Keep him clearly a cartoon, never a realistic fake. He kicks with his left: leg `hr` when facing right, `hl` with `flip`.
 
@@ -117,7 +121,8 @@ The owner asked for the real globe, so use satellite pictures for any map or pla
 | mvp | MVP gallery | all |
 | barca | Barcelona 2014-15, sharp 1056x592 | 0.5-1.7 and 1.9-2.9 pointing to the sky, 1.8-4.9 and 45-47 celebration, 77.3-78.9 smile, 82-86 cup final run. Dribbles with the ball tracked by `ball.py` (start frames there): boots 155, cup 468, Almeria 884, Boateng 968, City 1140 and 1208 (nutmeg on Fernandinho), Espanyol 1453, flick over a man 1501-1598, Bayern 1633, boots 1698 |
 | qatar | 2022 World Cup | 91-92 v Mexico, 322-353 semi-final v Croatia (322-322.8 with Modrić, 324-326 penalty, 341.6-347.1 Gvardiol run and assist), 476-483 trophy. Low quality, another editor's mark: show small |
-| runs, crowd | 2026 dribbles, fans | all |
+| runs, crowd | 2026 dribbles, fans | all. Frames: v Austria 728-778 (close) and 1670-1848, v Egypt 1541-1636, v England 1126-1284 |
+| used in 70-73 | do not repeat these frames soon | barca 380-396, 541-598, 1598-1630, 1865-1906, 1957-1980; qatar 931-956, 5600-5711, 4646-4661; camp19 3405-3455 |
 | camp19 | FC Barcelona's own video, home Champions League goals 2018-19. 688x384: show it full width at 16:9 with the club badge, never cropped to full height | PSV 0-38.6, Inter 39-54, Tottenham 55-71, Lyon 72-125 (Panenka 75.7-81.8), Man United 126-157, Liverpool 158-192.8 (face 178.2-179.9, free kick 182.4-188.8) |
 | modric | Modrić tackle on Messi, Real Madrid v PSG, 9 March 2022. Sharp, already vertical | 0-3.2 run, 3.3-4.95 tackle, 5.85-7.75 face, 8-13.8 replay from behind |
 

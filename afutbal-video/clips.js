@@ -10,7 +10,7 @@ module.exports=p=>p.evaluate(()=>{const C=new Map();window.CUT=null;
   // draw the current shot to fill a window; returns a function mapping a point in the shot (0-1) to the screen
   window.foot=(id,b,{x=0,y=-70,w=W,h=H,z=1,layer=0}={})=>{const q=at(REELS[id],b,layer);if(!q)return null;const a=C.get(q.c[2]+'/'+q.i),n=C.get(q.c[2]+'/'+(q.i+1));if(!a)throw Error('no frame '+q.c[2]+' '+q.i);
     const o=q.c[5]||{},fx=Array.isArray(o.x)?lerp(o.x[0],o.x[1],io(q.k)):o.x??.5,S=Math.max(w/a.width,h/a.height)*z*(o.z||1),sw=w/S,sh=h/S,sx=clamp(fx*a.width-sw/2,0,a.width-sw),sy=clamp((o.y??.5)*a.height-sh/2,0,a.height-sh);
-    g.imageSmoothingQuality='high';g.drawImage(a,sx,sy,sw,sh,x,y,w,h);if(n&&q.r>.12&&(q.c[4]-q.c[3])/(q.c[1]-q.c[0])<.4){g.save();g.globalAlpha*=q.r;g.drawImage(n,sx,sy,sw,sh,x,y,w,h);g.restore();}
+    g.imageSmoothingQuality='high';g.drawImage(a,sx,sy,sw,sh,x,y,w,h);if(n&&!o.step&&q.r>.12&&(q.c[4]-q.c[3])/(q.c[1]-q.c[0])<.4){g.save();g.globalAlpha*=q.r;g.drawImage(n,sx,sy,sw,sh,x,y,w,h);g.restore();}
     return (u,v)=>[x+(u*a.width-sx)*S,y+(v*a.height-sy)*S]};
   // the raw frame pair of a layer: [image, next image, frame number, blend]
   window.raw=(id,b,layer=0)=>{const q=at(REELS[id],b,layer);return q&&[C.get(q.c[2]+'/'+q.i),C.get(q.c[2]+'/'+(q.i+1)),q.i,q.r]};
